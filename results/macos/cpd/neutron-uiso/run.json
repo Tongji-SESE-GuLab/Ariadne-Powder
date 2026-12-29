@@ -1,0 +1,15 @@
+{
+  "points": 2919,
+  "rwp_percent": 6.136644167477245,
+  "converged": true,
+  "evaluations": 18,
+  "at_bound": [
+    "instrument.Y"
+  ],
+  "task": "refine",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 2.0873265840054955,
+  "config_file": "neutron-uiso.json"
+}

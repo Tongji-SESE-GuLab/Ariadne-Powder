@@ -1,0 +1,13 @@
+{
+  "rwp_percent": 4.018104610604509,
+  "points": 258,
+  "converged": true,
+  "evaluations": 30,
+  "at_bound": [],
+  "task": "saxs",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.011371957982191816,
+  "config_file": "ludox-hard-sphere.json"
+}

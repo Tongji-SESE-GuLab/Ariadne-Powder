@@ -1,0 +1,14 @@
+{
+  "points": 3831,
+  "Rw_percent": 13.572938895027766,
+  "evaluations": 9,
+  "converged": true,
+  "at_bound": [],
+  "pair_rows": 3929,
+  "task": "pdf-fit",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 1.534314374992391,
+  "config_file": "cdse-bulk.json"
+}

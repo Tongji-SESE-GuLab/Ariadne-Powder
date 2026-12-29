@@ -1,0 +1,6 @@
+{
+  "task": "bragg-pdf",
+  "backend": "cuda",
+  "wall_seconds": 0.09772380790673196,
+  "converged": true
+}

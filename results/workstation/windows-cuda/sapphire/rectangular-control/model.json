@@ -1,0 +1,58 @@
+{
+  "model": "pairs",
+  "cif": "alumina.cif",
+  "range": [
+    1.55,
+    19.5
+  ],
+  "pdf": {
+    "radiation": "neutron",
+    "qmax": 11.195680114251253,
+    "qdamp": 0.035,
+    "qbroad": 0.006,
+    "delta2": 1.0,
+    "window": "none",
+    "qmin": 0.0
+  },
+  "variables": {
+    "cell.a": [
+      4.64,
+      4.88
+    ],
+    "cell.c": [
+      12.7,
+      13.32
+    ],
+    "Al1.z": [
+      0.33,
+      0.37
+    ],
+    "O1.x": [
+      0.28,
+      0.33
+    ],
+    "Al1.Uiso": [
+      0.0001,
+      0.04
+    ],
+    "O1.Uiso": [
+      0.0001,
+      0.04
+    ],
+    "pdf.qdamp": [
+      0.0,
+      0.2
+    ],
+    "pdf.qbroad": [
+      0.0,
+      0.12
+    ],
+    "pdf.delta2": [
+      0.0,
+      2.9
+    ]
+  },
+  "coordination": {
+    "Al-O": 2.3
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "task": "solve",
+  "data": "Quinoli.gda",
+  "unit": "cdeg",
+  "instrument": "BNL-I.instprm",
+  "space_group": "P 21 21 21",
+  "peaks": {
+    "snr": 6.0,
+    "separation": 0.045
+  },
+  "index": {
+    "tolerance": 0.035,
+    "seed_count": 8
+  },
+  "range": [
+    7.5,
+    36.94
+  ],
+  "terms": 6,
+  "pawley": {
+    "cell_variables": [
+      "a",
+      "b",
+      "c"
+    ],
+    "instrument_variables": {
+      "zero": [
+        -0.05,
+        0.05
+      ],
+      "X": [
+        -1.0,
+        4.0
+      ],
+      "Y": [
+        0.0,
+        35.0
+      ],
+      "W": [
+        0.005,
+        2.0
+      ],
+      "U": [
+        0.0,
+        120.0
+      ],
+      "V": [
+        -25.0,
+        10.0
+      ]
+    }
+  },
+  "solution": {
+    "method": "fragment",
+    "xyz": "aminoquinoline.xyz",
+    "stages": [
+      23.5,
+      30.0
+    ],
+    "min_contact": 2.65,
+    "uiso": 0.04,
+    "search": {
+      "count": 65536,
+      "keep": 96,
+      "seed": 238,
+      "iterations": 35
+    }
+  },
+  "broad_background": [
+    [
+      19.0,
+      3.16
+    ]
+  ]
+}

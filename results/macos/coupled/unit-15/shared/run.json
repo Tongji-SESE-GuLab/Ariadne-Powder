@@ -1,0 +1,6 @@
+{
+  "task": "bragg-pdf",
+  "backend": "cpu",
+  "wall_seconds": 0.2677990419906564,
+  "converged": true
+}

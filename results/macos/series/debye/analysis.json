@@ -1,0 +1,11 @@
+{
+  "method": "moments",
+  "atoms": 19,
+  "q_points": 3201,
+  "pair_types": 6,
+  "fft_length": 25920,
+  "order": 13,
+  "radial_step_A": 0.0242406840554768,
+  "per_pair_sinc_error_bound": 1.860792424804841e-15,
+  "backend": "cpu"
+}

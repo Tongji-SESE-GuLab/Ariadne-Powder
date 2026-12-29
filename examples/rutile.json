@@ -1,0 +1,61 @@
+{
+  "task": "refine",
+  "cif": "rutile.cif",
+  "data": "d5_05005.RAW",
+  "instrument": {
+    "wavelength": 1.54056,
+    "wavelength2": 1.54439,
+    "ratio": 0.5,
+    "U": 10,
+    "V": -10,
+    "W": 6,
+    "X": 3,
+    "Y": 5,
+    "radius_mm": 200.5,
+    "displacement_mm": -0.07,
+    "polarization": 0.5557062756756856,
+    "shl": 0.05
+  },
+  "variables": {
+    "Ti1.Uiso": [
+      0,
+      0.05
+    ],
+    "O1.Uiso": [
+      0,
+      0.05
+    ],
+    "cell.a": [
+      4.58,
+      4.61
+    ],
+    "cell.c": [
+      2.94,
+      2.98
+    ],
+    "instrument.displacement_mm": [
+      -0.2,
+      0.2
+    ],
+    "instrument.W": [
+      0.01,
+      30
+    ],
+    "instrument.X": [
+      0,
+      15
+    ],
+    "instrument.U": [
+      0,
+      120
+    ],
+    "instrument.V": [
+      -100,
+      50
+    ],
+    "instrument.Y": [
+      0,
+      30
+    ]
+  }
+}

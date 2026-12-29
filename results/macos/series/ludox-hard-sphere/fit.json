@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "median_radius_A": 138.32795714045787,
+    "log_sigma": 0.10129346754089621,
+    "effective_hard_sphere_radius_A": 298.8925100810369,
+    "effective_volume_fraction": 0.02723462602973262,
+    "power_exponent": 5.371835711733985,
+    "unmodulated_I0": 941.2831516207115,
+    "low_q_amplitude": 1136012.1316172553,
+    "background": 0.24039394152104238
+  },
+  "reference_q_A_inverse": 0.0001255625379321336,
+  "rwp_percent": 4.018104610604509,
+  "points": 258,
+  "backend": "cpu",
+  "q_range_A_inverse": [
+    0.0001255625379321336,
+    0.1950786840879379
+  ],
+  "weighted_sse": 928.3945082856928,
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 30,
+  "at_bound": [],
+  "model": "lognormal_spheres_Percus_Yevick_and_power_law",
+  "conditional_esd": {
+    "median_radius_A": 0.27556133686807804,
+    "log_sigma": 0.0018977995895961457,
+    "effective_hard_sphere_radius_A": 9.83638932195847,
+    "effective_volume_fraction": 0.0009909409197865944,
+    "power_exponent": 0.05629821912669819,
+    "unmodulated_I0": 4.91225396044086,
+    "low_q_amplitude": 59784.05071093481,
+    "background": 0.004528492826176775
+  }
+}

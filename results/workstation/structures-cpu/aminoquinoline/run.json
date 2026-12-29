@@ -1,0 +1,15 @@
+{
+  "points": 7361,
+  "rwp_percent": 7.3430890758451675,
+  "converged": true,
+  "evaluations": 8,
+  "at_bound": [],
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 6.90880180408016,
+  "task": "solve",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 1.3469648249447346,
+  "config_file": "aminoquinoline.json"
+}

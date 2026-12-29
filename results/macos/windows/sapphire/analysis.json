@@ -1,0 +1,43 @@
+{
+  "backend": "cpu",
+  "mode": "neutron",
+  "table": null,
+  "q_points": 1531,
+  "r_points": 2001,
+  "Q_range_A_inverse": [
+    0.0,
+    11.195680114251253
+  ],
+  "Qinst_sampled_A_inverse": 11.195680114251253,
+  "Qstep_A_inverse": 0.0073174379831707536,
+  "Qmeasured_A_inverse": [
+    1.0925869445437482,
+    11.250473901214754
+  ],
+  "low_Q_constant_points": 150,
+  "R_nyquist_A": 429.3295906046743,
+  "r_above_nyquist_points": 0,
+  "polynomial_degree_F": 3.207326096625701,
+  "rpoly_A": 0.9,
+  "window": "lorch",
+  "transform": "chirp",
+  "fft_length": 3564,
+  "transform_dq": 0.0073174379831707536,
+  "backgrounds": 0,
+  "composition": {
+    "Al": 2,
+    "O": 3
+  },
+  "scale": 96.01855437339374,
+  "transfer": {},
+  "Rw_percent": 4.692890882420504,
+  "converged": true,
+  "cell_A_deg": [
+    4.751073159148425,
+    4.751073159148425,
+    12.968634026114326,
+    90.0,
+    90.0,
+    120.0
+  ]
+}

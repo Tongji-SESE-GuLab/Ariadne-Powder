@@ -1,0 +1,15 @@
+{
+  "points": 7699,
+  "rwp_percent": 8.125862022232717,
+  "converged": true,
+  "evaluations": 5,
+  "at_bound": [],
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 5.46279519073285,
+  "task": "solve",
+  "version": "0.1.0",
+  "backend": "cuda",
+  "cpu_threads": 6,
+  "wall_seconds": 2.666171984979883,
+  "config_file": "cimetidine.json"
+}

@@ -1,0 +1,27 @@
+{
+  "task": "pdf-scan",
+  "model": "pairs",
+  "cif": "cdse.cif",
+  "data": "CdSe-3nm.gr",
+  "range": [
+    1.7,
+    40
+  ],
+  "pdf": {
+    "termination": "pdffit",
+    "radiation": "xray",
+    "qmax": 14,
+    "qbroad": 0.003,
+    "delta2": 1.2
+  },
+  "qdamp_grid": [
+    0.02,
+    0.06,
+    16
+  ],
+  "diameter_grid": [
+    20,
+    40,
+    16
+  ]
+}

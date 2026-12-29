@@ -1,0 +1,93 @@
+{
+  "backend": "cuda",
+  "optimizer": "projected_nnls_lm",
+  "parameters": {
+    "reduced.Si.cell.a": 5.42964386217658,
+    "reduced.Si.Si1.Uiso": 0.006601785745379003,
+    "@qdamp": 0.04649490266756603,
+    "@qbroad": 0.02436165871164477,
+    "reduced.Si.pdf.delta2": 4.141832219420782,
+    "reduced.Ni.cell.a": 3.5225421619537345,
+    "reduced.Ni.Ni1.Uiso": 0.003463333641392078,
+    "reduced.Ni.pdf.delta2": 5.0
+  },
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 6,
+  "at_bound": [
+    "reduced.Ni.pdf.delta2"
+  ],
+  "datasets": {
+    "reduced": {
+      "Rw_percent": 7.51007757039296,
+      "phases": {
+        "Si": {
+          "amplitude": 0.1078400749407879,
+          "active": true,
+          "parameters": {
+            "cell.a": 5.42964386217658,
+            "Si1.Uiso": 0.006601785745379003,
+            "pdf.qdamp": 0.04649490266756603,
+            "pdf.qbroad": 0.02436165871164477,
+            "pdf.delta2": 4.141832219420782
+          },
+          "radiation": "xray",
+          "Q_range_A_inverse": [
+            0.0,
+            25.999416593549423
+          ],
+          "window": "lorch",
+          "pair_rows": 311,
+          "cell_A_deg": [
+            5.42964386217658,
+            5.42964386217658,
+            5.42964386217658,
+            90.0,
+            90.0,
+            90.0
+          ],
+          "space_group": "F d -3 m:2"
+        },
+        "Ni": {
+          "amplitude": 0.02639426848093447,
+          "active": true,
+          "parameters": {
+            "cell.a": 3.5225421619537345,
+            "Ni1.Uiso": 0.003463333641392078,
+            "pdf.qdamp": 0.04649490266756603,
+            "pdf.qbroad": 0.02436165871164477,
+            "pdf.delta2": 5.0
+          },
+          "radiation": "xray",
+          "Q_range_A_inverse": [
+            0.0,
+            25.999416593549423
+          ],
+          "window": "lorch",
+          "pair_rows": 359,
+          "cell_A_deg": [
+            3.5225421619537345,
+            3.5225421619537345,
+            3.5225421619537345,
+            90.0,
+            90.0,
+            90.0
+          ],
+          "space_group": "F m -3 m"
+        }
+      },
+      "weight": 1.0,
+      "weighting": "unit",
+      "points": 2346,
+      "r_range_A": [
+        1.55,
+        25.0
+      ]
+    }
+  },
+  "inactive_variables": [],
+  "points": 2346,
+  "amplitude_convention": "nonnegative coefficients of phase G(r) curves",
+  "gram_bytes_to_host_per_evaluation": 1352,
+  "Rw_percent": 7.51007757039296
+}

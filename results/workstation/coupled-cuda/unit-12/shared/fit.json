@@ -1,0 +1,547 @@
+{
+  "backend": "cuda",
+  "converged": true,
+  "evaluations": 6,
+  "message": "objective converged",
+  "shared": [
+    "cell.a",
+    "Ni1.Uiso"
+  ],
+  "parameters": {
+    "cell.a": 3.529485783792535,
+    "Ni1.Uiso": 0.004237315363119421,
+    "bragg.instrument.zero": 0.004119674113138917,
+    "bragg.instrument.W": 31.71139030418026,
+    "bragg.instrument.Y": 44.13707878715317,
+    "gr.pdf.qdamp": 0.009721491254076786,
+    "gr.pdf.qbroad": 0.03748995721737267,
+    "gr.pdf.delta2": 1.9080619404605137
+  },
+  "at_bound": [],
+  "Rw_percent": 4.242823828932766,
+  "points": 3467,
+  "objective": "weighted mean of independently normalized squared residuals",
+  "weights": {
+    "bragg": 0.5,
+    "gr": 0.5
+  },
+  "bragg": {
+    "rwp_percent": 2.992051947115063,
+    "points": 2416,
+    "instrument": {
+      "wavelength": 0.142774,
+      "U": 0.0,
+      "V": 0.0,
+      "W": 31.71139030418026,
+      "X": 0,
+      "Y": 44.13707878715317,
+      "Z": 0.0,
+      "zero": 0.004119674113138917,
+      "shl": 0.0,
+      "polarization": 0.5,
+      "azimuth": 0.0,
+      "size_um": null,
+      "microstrain": 0.0,
+      "radiation": "xray",
+      "wavelength2": null,
+      "ratio": 0.5,
+      "md": 1.0,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "anomalous": true,
+      "full_tails": false,
+      "axial_rule": "integral",
+      "displacement_mm": 0.0,
+      "radius_mm": 200.0,
+      "variable_slit": false
+    },
+    "parameters": {
+      "cell.a": 3.529485783792535,
+      "Ni1.Uiso": 0.004237315363119421,
+      "instrument.zero": 0.004119674113138917,
+      "instrument.W": 31.71139030418026,
+      "instrument.Y": 44.13707878715317,
+      "scale": 0.05876583039692776,
+      "bg0": 2261.505875741268,
+      "bg1": -182.17836836657835,
+      "bg2": 36.27233138900841,
+      "bg3": -44.15573241197863,
+      "bg4": -54.69323216584716,
+      "bg5": 117.00385354393043,
+      "bg6": -131.73554724608616,
+      "bg7": 104.71879599186072,
+      "bg8": -69.11238781835101
+    },
+    "coordination": [
+      {
+        "site": "Ni1",
+        "coordination_number": 12,
+        "contacts": [
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              -1,
+              -1
+            ],
+            "xyz": [
+              0.0,
+              -0.5,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              -1,
+              0
+            ],
+            "xyz": [
+              0.0,
+              -0.5,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              0,
+              -1
+            ],
+            "xyz": [
+              0.0,
+              0.5,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              0,
+              0
+            ],
+            "xyz": [
+              0.0,
+              0.5,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              -1,
+              0,
+              -1
+            ],
+            "xyz": [
+              -0.5,
+              0.0,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.5,
+              0.0,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              0,
+              0,
+              -1
+            ],
+            "xyz": [
+              0.5,
+              0.0,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              0,
+              0,
+              0
+            ],
+            "xyz": [
+              0.5,
+              0.0,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              -1,
+              -1,
+              0
+            ],
+            "xyz": [
+              -0.5,
+              -0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.5,
+              0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              0,
+              -1,
+              0
+            ],
+            "xyz": [
+              0.5,
+              -0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              0,
+              0,
+              0
+            ],
+            "xyz": [
+              0.5,
+              0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          }
+        ]
+      }
+    ]
+  },
+  "gr": {
+    "Rw_percent": 5.201031939190949,
+    "scale": 0.9610200365045976,
+    "points": 1801,
+    "fit_points": 1051,
+    "fit_range_A": [
+      1.5,
+      12.0
+    ],
+    "r_range_A": [
+      1.5,
+      19.5
+    ],
+    "Q_range_A_inverse": [
+      0.95,
+      27.0
+    ],
+    "radiation": "neutron",
+    "termination": "sine",
+    "window": "none",
+    "resolution": {
+      "qdamp": 0.009721491254076786,
+      "delta2": 1.9080619404605137,
+      "qbroad": 0.03748995721737267,
+      "diameter": 0.0
+    },
+    "weighting": "unit",
+    "parameters": {
+      "cell.a": 3.529485783792535,
+      "Ni1.Uiso": 0.004237315363119421,
+      "pdf.qdamp": 0.009721491254076786,
+      "pdf.qbroad": 0.03748995721737267,
+      "pdf.delta2": 1.9080619404605137
+    },
+    "cell_A_deg": [
+      3.529485783792535,
+      3.529485783792535,
+      3.529485783792535,
+      90.0,
+      90.0,
+      90.0
+    ],
+    "at_bound": [],
+    "backend": "cuda",
+    "converged": true,
+    "evaluations": 6,
+    "message": "objective converged",
+    "space_group": "F m -3 m",
+    "coordination": [
+      {
+        "site": "Ni1",
+        "coordination_number": 12,
+        "contacts": [
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              -1,
+              -1
+            ],
+            "xyz": [
+              0.0,
+              -0.5,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              -1,
+              0
+            ],
+            "xyz": [
+              0.0,
+              -0.5,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              0,
+              -1
+            ],
+            "xyz": [
+              0.0,
+              0.5,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x,y+1/2,z+1/2",
+            "image": [
+              0,
+              0,
+              0
+            ],
+            "xyz": [
+              0.0,
+              0.5,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              -1,
+              0,
+              -1
+            ],
+            "xyz": [
+              -0.5,
+              0.0,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.5,
+              0.0,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              0,
+              0,
+              -1
+            ],
+            "xyz": [
+              0.5,
+              0.0,
+              -0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y,z+1/2",
+            "image": [
+              0,
+              0,
+              0
+            ],
+            "xyz": [
+              0.5,
+              0.0,
+              0.5
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              -1,
+              -1,
+              0
+            ],
+            "xyz": [
+              -0.5,
+              -0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.5,
+              0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              0,
+              -1,
+              0
+            ],
+            "xyz": [
+              0.5,
+              -0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          },
+          {
+            "label": "Ni1",
+            "element": "Ni",
+            "operation": "x+1/2,y+1/2,z",
+            "image": [
+              0,
+              0,
+              0
+            ],
+            "xyz": [
+              0.5,
+              0.5,
+              0.0
+            ],
+            "distance_A": 2.4957233318212184
+          }
+        ]
+      }
+    ],
+    "holdout": {
+      "points": 701,
+      "range_A": [
+        12.5,
+        19.5
+      ],
+      "Rw_percent": 9.273904718254048
+    }
+  },
+  "cuda": {
+    "pdf_observation_bytes": 28816,
+    "pdf_parameters_per_step_bytes": 40,
+    "pdf_normal_per_step_bytes": 216,
+    "pdf_partitions": 0,
+    "final_pdf_bytes": 14408,
+    "bragg_parameters_per_step_bytes": 856,
+    "bragg_normal_per_step_bytes": 648,
+    "final_bragg_bytes": 19328,
+    "streams": 2
+  }
+}

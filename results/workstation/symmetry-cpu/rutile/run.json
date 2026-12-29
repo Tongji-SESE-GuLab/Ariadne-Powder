@@ -1,0 +1,22 @@
+{
+  "candidate_count": 93,
+  "first_groups": [
+    "P 42 n m",
+    "P -4 n 2",
+    "P 42/m n m"
+  ],
+  "first_cell": [
+    4.590977960182926,
+    4.590977960182926,
+    2.9566873014029786,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 1.823184926994145,
+  "config_file": "rutile.json"
+}

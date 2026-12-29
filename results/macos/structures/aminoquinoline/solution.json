@@ -1,0 +1,131 @@
+{
+  "method": "molecular_search",
+  "input_xyz": "aminoquinoline.xyz",
+  "stages": [
+    23.5,
+    30.0
+  ],
+  "search": {
+    "count": 65536,
+    "keep": 96,
+    "seed": 238,
+    "iterations": 35
+  },
+  "torsions": [],
+  "initial_rwp_percent": 16.97051961179288,
+  "first_stage_rwp_percent": 6.8809839425203165,
+  "second_stage_rwp_percent": 7.04278480835262,
+  "full_profile_pose_rwp_percent": 7.39804003458149,
+  "pose": [
+    0.6925432529526436,
+    0.8310609474128312,
+    0.7446958013297538,
+    5.40627927242454,
+    0.7161144639695206,
+    0.7912823291756909
+  ],
+  "contacts": [
+    {
+      "first": "N11",
+      "second": "N10",
+      "operation": "x+1/2,-y+1/2,-z",
+      "translation": [
+        -1,
+        1,
+        1
+      ],
+      "distance_A": 3.1383141390787164
+    },
+    {
+      "first": "N11",
+      "second": "C9",
+      "operation": "x+1/2,-y+1/2,-z",
+      "translation": [
+        -1,
+        1,
+        1
+      ],
+      "distance_A": 3.3477911695436484
+    },
+    {
+      "first": "N11",
+      "second": "C4",
+      "operation": "x,y,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.515639322187112
+    },
+    {
+      "first": "C5",
+      "second": "N11",
+      "operation": "-x,y+1/2,-z+1/2",
+      "translation": [
+        1,
+        -1,
+        1
+      ],
+      "distance_A": 3.5962983438265916
+    }
+  ],
+  "final_contacts": [
+    {
+      "first": "N11",
+      "second": "N10",
+      "operation": "x+1/2,-y+1/2,-z",
+      "translation": [
+        -1,
+        1,
+        1
+      ],
+      "distance_A": 3.1383141390787164
+    },
+    {
+      "first": "N11",
+      "second": "C9",
+      "operation": "x+1/2,-y+1/2,-z",
+      "translation": [
+        -1,
+        1,
+        1
+      ],
+      "distance_A": 3.3477911695436484
+    },
+    {
+      "first": "N11",
+      "second": "C4",
+      "operation": "x,y,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.515639322187112
+    },
+    {
+      "first": "C5",
+      "second": "N11",
+      "operation": "-x,y+1/2,-z+1/2",
+      "translation": [
+        1,
+        -1,
+        1
+      ],
+      "distance_A": 3.5962983438265916
+    }
+  ],
+  "timings_seconds": {
+    "index": 0.057822708011372015,
+    "pawley": 0.1087339170044288,
+    "search_and_first_fit": 0.4892474999942351,
+    "atomic_refinement_and_checks": 0.0005482909909915179
+  },
+  "backend": "cpu",
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 6.90880180408011,
+  "pawley_converged": true,
+  "final_rwp_percent": 7.343089075846524,
+  "final_converged": true
+}

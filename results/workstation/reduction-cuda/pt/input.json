@@ -1,0 +1,63 @@
+{
+  "task": "pdf-reduce",
+  "data": "Pt_bulk-00055.chi",
+  "r_grid": [
+    0,
+    30,
+    3001
+  ],
+  "reduction": {
+    "mode": "xray",
+    "axis": "twotheta",
+    "wavelength": 0.2128,
+    "composition": {
+      "Pt": 1
+    },
+    "qmaxinst": 28,
+    "qmax": 27,
+    "rpoly": 0.9
+  },
+  "backgrounds": [
+    {
+      "data": "empty_capillary-00032.chi",
+      "scale": 1.0
+    }
+  ],
+  "fit": {
+    "model": "pairs",
+    "cif": "pt.cif",
+    "range": [
+      1.55,
+      25
+    ],
+    "pdf": {
+      "radiation": "xray",
+      "qmax": 27,
+      "qdamp": 0.04,
+      "qbroad": 0.004,
+      "delta2": 1.2
+    },
+    "variables": {
+      "cell.a": [
+        3.85,
+        4.0
+      ],
+      "Pt1.Uiso": [
+        0.0001,
+        0.04
+      ],
+      "pdf.qdamp": [
+        0,
+        0.2
+      ],
+      "pdf.qbroad": [
+        0,
+        0.09
+      ],
+      "pdf.delta2": [
+        0,
+        7.2
+      ]
+    }
+  }
+}

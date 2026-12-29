@@ -1,0 +1,30 @@
+{
+  "data": "../structure/x3lactos.xye",
+  "unit": "deg",
+  "instrument": "../structure/BNL-II.instprm",
+  "peaks": {
+    "snr": 10.0,
+    "separation": 0.03
+  },
+  "index": {
+    "tolerance": 0.018,
+    "seed_count": 8,
+    "recall_beta": 3.0,
+    "molecular_crystal": {
+      "formula": {
+        "C": 12,
+        "H": 24,
+        "O": 12
+      },
+      "density_g_cm3": [
+        1.0,
+        1.9
+      ],
+      "zprime": 1
+    }
+  },
+  "task": "index",
+  "systems": [
+    "monoclinic"
+  ]
+}

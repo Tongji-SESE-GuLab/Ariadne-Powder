@@ -1,0 +1,542 @@
+{
+  "environment": {
+    "start_utc": "2026-12-29T11:20:43.748331+00:00",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "logical_processors": 20,
+    "omp_num_threads": "1",
+    "blas_threads": 1,
+    "cpu_env": {
+      "powdercore": "0.1.0",
+      "backend": "cpu",
+      "threads": 6,
+      "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "machine": "x86_64",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3",
+      "gemmi": "0.7.5"
+    },
+    "cuda_env": {
+      "powdercore": "0.1.0",
+      "backend": "cuda",
+      "threads": 6,
+      "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "machine": "x86_64",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3",
+      "gemmi": "0.7.5",
+      "cupy": "14.2.0",
+      "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "device_id": 0,
+      "compute_capability": "86",
+      "runtime": 12090,
+      "driver": 13000
+    }
+  },
+  "cases": {
+    "aminoquinoline": {
+      "backend": "cuda",
+      "points": 7361,
+      "cell": [
+        7.651836856574916,
+        7.748900433666233,
+        12.737792791791579,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "C": 36.0,
+        "N": 8.0,
+        "H": 32.0
+      },
+      "space_group": "P 21 21 21",
+      "hypotheses": 123032,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.908801804080039,
+      "rwp_percent": 7.343089075872107,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.X"
+      ],
+      "timings_seconds": {
+        "index": 0.10834443918429315,
+        "pawley": 0.3633926559705287,
+        "search_and_first_fit": 0.28680306882597506,
+        "atomic_refinement_and_checks": 0.000440661096945405
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "heavy_contacts": true
+      },
+      "closest_heavy_contact_A": 3.138314139083421,
+      "passed": true,
+      "total_seconds": 0.9355600220151246
+    },
+    "lactose": {
+      "backend": "cuda",
+      "points": 4776,
+      "cell": [
+        7.771700632726073,
+        21.582779638978614,
+        4.816207005707322,
+        90.0,
+        105.9311618823095,
+        90.0
+      ],
+      "composition": {
+        "C": 24.0,
+        "O": 24.0,
+        "H": 48.0
+      },
+      "space_group": "P 21",
+      "hypotheses": 9122470,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.74941343629009,
+      "rwp_percent": 9.20979164529752,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.U"
+      ],
+      "timings_seconds": {
+        "index": 0.13243091804906726,
+        "pawley": 0.49811529787257314,
+        "search_and_first_fit": 0.8620117951650172,
+        "atomic_refinement_and_checks": 0.4748289198614657
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "heavy_contacts": true,
+        "stereo": true,
+        "protons": true
+      },
+      "before_geometric_h_rwp_percent": 9.458401050181521,
+      "closest_heavy_contact_A": 2.6070834295206673,
+      "passed": true,
+      "total_seconds": 1.9870194969698787
+    },
+    "jadarite": {
+      "backend": "cuda",
+      "points": 22001,
+      "cell": [
+        6.7632257475570094,
+        13.802288622750256,
+        7.688998997139651,
+        90.0,
+        124.0870515766639,
+        90.0
+      ],
+      "composition": {
+        "Si": 4.0,
+        "Na": 4.0,
+        "O": 32.0,
+        "B": 12.0,
+        "Li": 4.0,
+        "H": 4.0
+      },
+      "space_group": "P 21/c",
+      "hypotheses": 576240,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 8.897654726245902,
+      "rwp_percent": 9.99324276575221,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.17935720109380782,
+        "pawley": 1.3638512729667127,
+        "search_and_first_fit": 1.3359022149816155,
+        "atomic_refinement_and_checks": 0.309308870928362
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "coordination": true,
+        "protons": true,
+        "Li": true
+      },
+      "before_geometric_h_rwp_percent": 10.162541486184178,
+      "Li_O_A": [
+        1.8636249723534202,
+        1.8764200952364476,
+        1.9243500715431203,
+        2.0645882057577816
+      ],
+      "difference_peak_sigma": 8.40606597349128,
+      "coordination": {
+        "Si1": [
+          1.6147690851252388,
+          1.6207896002884308,
+          1.6214133847422911,
+          1.6470464968529606
+        ],
+        "Na2": [
+          2.2608647156026267,
+          2.3144840797431567,
+          2.4798209861992,
+          2.59432304729365,
+          2.630481090566528,
+          2.6991220884360043
+        ],
+        "B11": [
+          1.4529204750317464,
+          1.4640327005350162,
+          1.4678655199257686,
+          1.5029809745665483
+        ],
+        "B12": [
+          1.4486999613151375,
+          1.463181630108949,
+          1.4782468368036166,
+          1.5045724468403583
+        ],
+        "B13": [
+          1.3617671105853317,
+          1.3644562996010072,
+          1.395699587583019
+        ],
+        "Li14": [
+          1.863624972353419,
+          1.8764200952364396,
+          1.9243500715431185,
+          2.064588205757785
+        ]
+      },
+      "passed": true,
+      "total_seconds": 3.272841411875561
+    },
+    "sucrose": {
+      "backend": "cuda",
+      "points": 22053,
+      "cell": [
+        10.810235601407943,
+        8.664416454944307,
+        7.715732252880691,
+        90.0,
+        102.9832301503651,
+        90.0
+      ],
+      "composition": {
+        "O": 22.0,
+        "C": 24.0,
+        "H": 44.0
+      },
+      "space_group": "P 21",
+      "hypotheses": 1954815,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.485827991578606,
+      "rwp_percent": 9.919051447223568,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.09162846580147743,
+        "pawley": 0.9224526060279459,
+        "search_and_first_fit": 0.4698056981433183,
+        "atomic_refinement_and_checks": 0.36558955791406333
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "stereo": true
+      },
+      "passed": true,
+      "total_seconds": 1.9327359970193356
+    },
+    "pbso4": {
+      "backend": "cuda",
+      "points": 3400,
+      "cell": [
+        8.482687889778088,
+        6.962069110091984,
+        5.400163238878613,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "Pb": 4.0,
+        "S": 4.0,
+        "O": 16.0
+      },
+      "space_group": "P n a m",
+      "hypotheses": 372680,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.756361287231416,
+      "rwp_percent": 7.8434529120177565,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.10822625597938895,
+        "pawley": 0.10281128692440689,
+        "search_and_first_fit": 0.23796978895552456,
+        "atomic_refinement_and_checks": 0.00042391009628772736
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "coordination": true
+      },
+      "coordination": {
+        "Pb1": [
+          2.587266659412331,
+          2.6019675189360485,
+          2.6864118768041267,
+          2.6864118768041267,
+          2.7120190475405033,
+          2.7120190475405033,
+          2.901079603860698,
+          2.901079603860698,
+          3.035245185356822,
+          3.035245185356822,
+          3.2695597555687614,
+          3.2695597555687614
+        ],
+        "S1": [
+          1.4588179277481648,
+          1.4696712857877519,
+          1.4989075455763157,
+          1.4989075455763157
+        ]
+      },
+      "passed": true,
+      "total_seconds": 0.4591789790429175
+    },
+    "y2o3": {
+      "backend": "cuda",
+      "points": 6751,
+      "cell": [
+        10.60378632789314,
+        10.60378632789314,
+        10.60378632789314,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "Y": 32.0,
+        "O": 48.0
+      },
+      "space_group": "I a -3",
+      "hypotheses": 21,
+      "indexed": 25,
+      "observed": 27,
+      "pawley_percent": 3.770756005056228,
+      "rwp_percent": 3.922371512703731,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.U"
+      ],
+      "timings_seconds": {
+        "index": 0.0073771600145846605,
+        "pawley": 0.16448504501022398,
+        "search_and_first_fit": 0.29809596203267574,
+        "atomic_refinement_and_checks": 0.001371873077005148
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "coordination": true
+      },
+      "coordination": {
+        "Y1": [
+          2.286893675914655,
+          2.286893675914655,
+          2.286893675914655,
+          2.286893675914656,
+          2.286893675914656,
+          2.286893675914656
+        ],
+        "Y2": [
+          2.2389989235299868,
+          2.238998923529987,
+          2.27551546823121,
+          2.27551546823121,
+          2.3314405144336865,
+          2.3314405144336865
+        ]
+      },
+      "passed": true,
+      "total_seconds": 0.48752775485627353
+    },
+    "rutile": {
+      "backend": "cuda",
+      "points": 4001,
+      "cell": [
+        4.593049684278497,
+        4.593049684278497,
+        2.957796899117258,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "Ti": 2.0,
+        "O": 4.0
+      },
+      "space_group": "P 42/m n m",
+      "hypotheses": 4725,
+      "indexed": 15,
+      "observed": 15,
+      "pawley_percent": 13.091911859913875,
+      "rwp_percent": 13.718088828080207,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.06375784310512245,
+        "pawley": 0.08517035795375705,
+        "search_and_first_fit": 0.05558817205019295,
+        "atomic_refinement_and_checks": 0.0003131038974970579
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "coordination": true
+      },
+      "coordination": {
+        "Ti1": [
+          1.9405809512844312,
+          1.9405809512844312,
+          1.9405809512844312,
+          1.9405809512844312,
+          1.991307794392586,
+          1.991307794392586
+        ],
+        "O1": [
+          1.940580951284431,
+          1.940580951284431,
+          1.991307794392586
+        ]
+      },
+      "passed": true,
+      "total_seconds": 0.21502021700143814
+    },
+    "rod": {
+      "backend": "cuda",
+      "points": 2290,
+      "cell": [
+        6.120723611564494,
+        7.470899531154476,
+        32.995592591050546,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "C": 72.0,
+        "N": 4.0,
+        "O": 8.0,
+        "H": 68.0
+      },
+      "space_group": "P n a 21",
+      "hypotheses": 6584640,
+      "indexed": 18,
+      "observed": 18,
+      "pawley_percent": 5.0567930033708155,
+      "rwp_percent": 5.4288654776684675,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.V",
+        "instrument.X"
+      ],
+      "timings_seconds": {
+        "index": 0.2392208711244166,
+        "pawley": 0.14591324096545577,
+        "search_and_first_fit": 0.5505696989130229,
+        "atomic_refinement_and_checks": 0.38253411115147173
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "heavy_contacts": true,
+        "reference_rms": true
+      },
+      "heavy_atom_rms_A": 0.09338657582361404,
+      "heavy_atom_max_A": 0.1668844771909737,
+      "closest_heavy_contact_A": 3.4196409306172164,
+      "passed": true,
+      "total_seconds": 1.328915606951341
+    },
+    "cimetidine": {
+      "backend": "cuda",
+      "points": 7699,
+      "cell": [
+        10.395273751530068,
+        18.821306918158303,
+        6.825668640160639,
+        90.0,
+        106.43733764933012,
+        90.0
+      ],
+      "composition": {
+        "C": 40.0,
+        "N": 24.0,
+        "S": 4.0,
+        "H": 64.0
+      },
+      "space_group": "P 1 21/a 1",
+      "hypotheses": 2689120,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 5.46279519073285,
+      "rwp_percent": 8.125862022232717,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.11329348501749337,
+        "pawley": 0.9916385619435459,
+        "search_and_first_fit": 0.8890676549635828,
+        "atomic_refinement_and_checks": 0.6482902949210256
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "heavy_contacts": true,
+        "reference_rms": true
+      },
+      "heavy_atom_rms_A": 0.0909838781339476,
+      "heavy_atom_max_A": 0.1776802840394196,
+      "closest_heavy_contact_A": 2.876941662327381,
+      "passed": true,
+      "total_seconds": 2.666171984979883
+    }
+  }
+}

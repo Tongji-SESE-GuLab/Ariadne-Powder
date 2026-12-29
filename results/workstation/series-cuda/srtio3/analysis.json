@@ -1,0 +1,75 @@
+{
+  "backend": "cuda",
+  "input_kind": "RMCProfile neutron interference",
+  "fq_title": "rmc S(Q)SrTiO3 5K",
+  "q_points": 1963,
+  "Q_range_A_inverse": [
+    0.691,
+    39.931
+  ],
+  "low_q": "constant",
+  "r_points": 2500,
+  "r_range_A": [
+    0.02,
+    50.0
+  ],
+  "bbar2_barn": 0.176248832,
+  "number_density_A_minus3": 0.08435508429181798,
+  "window": "none",
+  "gr_title": "rmc G(r)SrTiO3 5K",
+  "compare_points": 1176,
+  "compare_range_A": [
+    1.5,
+    25.0
+  ],
+  "measured_interval_only_l2": 0.012390919370432367,
+  "relative_l2": 0.007919630209112532,
+  "correlation": 0.9999703875338776,
+  "reference_zero_pair_intervals_A": [
+    [
+      0.02,
+      1.78
+    ],
+    [
+      2.1,
+      2.44
+    ]
+  ],
+  "by_distance": [
+    {
+      "low_A": 1.5,
+      "high_A": 3.2,
+      "relative_l2": 0.03223161620972139,
+      "largest_error_r_A": 2.24
+    },
+    {
+      "low_A": 3.2,
+      "high_A": 6.0,
+      "relative_l2": 0.003421477215332854,
+      "largest_error_r_A": 4.36
+    },
+    {
+      "low_A": 6.0,
+      "high_A": 12.0,
+      "relative_l2": 0.0020558310386002586,
+      "largest_error_r_A": 9.92
+    },
+    {
+      "low_A": 12.0,
+      "high_A": 25.0,
+      "relative_l2": 0.0019988267780590386,
+      "largest_error_r_A": 12.0
+    }
+  ],
+  "relative_l2_from_3p2_A": 0.0022186763097227493,
+  "Rw_percent": 8.018930172656582,
+  "converged": true,
+  "cell_A_deg": [
+    5.497987237221999,
+    5.497987237221999,
+    7.810702741701643,
+    90.0,
+    90.0,
+    90.0
+  ]
+}

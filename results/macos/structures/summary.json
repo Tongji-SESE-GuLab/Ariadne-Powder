@@ -1,0 +1,525 @@
+{
+  "environment": {
+    "start_utc": "2026-12-29T11:20:34.236104+00:00",
+    "cpu": "Apple M5",
+    "logical_processors": 10,
+    "omp_num_threads": "1",
+    "blas_threads": 1,
+    "cpu_env": {
+      "powdercore": "0.1.0",
+      "backend": "cpu",
+      "threads": 6,
+      "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+      "python": "3.13.14",
+      "machine": "arm64",
+      "numpy": "2.6.0",
+      "scipy": "1.18.1",
+      "gemmi": "0.7.5"
+    }
+  },
+  "cases": {
+    "aminoquinoline": {
+      "backend": "cpu",
+      "points": 7361,
+      "cell": [
+        7.651836856572084,
+        7.748900433664413,
+        12.737792791787196,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "C": 36.0,
+        "N": 8.0,
+        "H": 32.0
+      },
+      "space_group": "P 21 21 21",
+      "hypotheses": 123032,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.90880180408011,
+      "rwp_percent": 7.343089075846524,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.X"
+      ],
+      "timings_seconds": {
+        "index": 0.057822708011372015,
+        "pawley": 0.1087339170044288,
+        "search_and_first_fit": 0.4892474999942351,
+        "atomic_refinement_and_checks": 0.0005482909909915179
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "heavy_contacts": true
+      },
+      "closest_heavy_contact_A": 3.1383141390787164,
+      "passed": true,
+      "total_seconds": 1.000657875003526
+    },
+    "lactose": {
+      "backend": "cpu",
+      "points": 4776,
+      "cell": [
+        7.771700632723829,
+        21.58277963897244,
+        4.816207005705796,
+        90.0,
+        105.93116188230873,
+        90.0
+      ],
+      "composition": {
+        "C": 24.0,
+        "O": 24.0,
+        "H": 48.0
+      },
+      "space_group": "P 21",
+      "hypotheses": 9122470,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.749413436289807,
+      "rwp_percent": 9.209791645425673,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.U"
+      ],
+      "timings_seconds": {
+        "index": 0.9141053750063293,
+        "pawley": 0.8800695840036497,
+        "search_and_first_fit": 4.69055204099277,
+        "atomic_refinement_and_checks": 0.7789201670093462
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "heavy_contacts": true,
+        "stereo": true,
+        "protons": true
+      },
+      "before_geometric_h_rwp_percent": 9.458401050312965,
+      "closest_heavy_contact_A": 2.6070834295151295,
+      "passed": true,
+      "total_seconds": 7.287908416998107
+    },
+    "jadarite": {
+      "backend": "cpu",
+      "points": 22001,
+      "cell": [
+        6.763225747557716,
+        13.802288622751924,
+        7.688998997140551,
+        90.0,
+        124.08705157666455,
+        90.0
+      ],
+      "composition": {
+        "Si": 4.0,
+        "Na": 4.0,
+        "O": 32.0,
+        "B": 12.0,
+        "Li": 4.0,
+        "H": 4.0
+      },
+      "space_group": "P 21/c",
+      "hypotheses": 576240,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 8.897654726233135,
+      "rwp_percent": 9.993242765616737,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.2612731670087669,
+        "pawley": 1.3149932919768617,
+        "search_and_first_fit": 1.2061820829985663,
+        "atomic_refinement_and_checks": 0.33871875001932494
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "coordination": true,
+        "protons": true,
+        "Li": true
+      },
+      "before_geometric_h_rwp_percent": 10.162541486037442,
+      "Li_O_A": [
+        1.8636249723570057,
+        1.8764200952421957,
+        1.9243500715398683,
+        2.064588205755298
+      ],
+      "difference_peak_sigma": 8.406066586024792,
+      "coordination": {
+        "Si1": [
+          1.614769085125825,
+          1.6207896002896083,
+          1.6214133847436338,
+          1.647046496854234
+        ],
+        "Na2": [
+          2.2608647156050137,
+          2.3144840797414656,
+          2.4798209861989977,
+          2.5943230472907697,
+          2.630481090567325,
+          2.699122088439614
+        ],
+        "B11": [
+          1.4529204750372406,
+          1.464032700533669,
+          1.4678655199227297,
+          1.5029809745627096
+        ],
+        "B12": [
+          1.4486999613126796,
+          1.4631816301115017,
+          1.4782468368058557,
+          1.5045724468388129
+        ],
+        "B13": [
+          1.361767110586138,
+          1.364456299599707,
+          1.3956995875822298
+        ],
+        "Li14": [
+          1.8636249723570038,
+          1.876420095242199,
+          1.9243500715398802,
+          2.0645882057552973
+        ]
+      },
+      "passed": true,
+      "total_seconds": 3.238808916998096
+    },
+    "sucrose": {
+      "backend": "cpu",
+      "points": 22053,
+      "cell": [
+        10.81023560106189,
+        8.664416454617903,
+        7.715732252723784,
+        90.0,
+        102.98323014949712,
+        90.0
+      ],
+      "composition": {
+        "O": 22.0,
+        "C": 24.0,
+        "H": 44.0
+      },
+      "space_group": "P 21",
+      "hypotheses": 1954815,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.485827991582196,
+      "rwp_percent": 9.91905147290911,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.21753654201165773,
+        "pawley": 2.3662199579994194,
+        "search_and_first_fit": 0.962068916996941,
+        "atomic_refinement_and_checks": 0.2952702080074232
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "stereo": true
+      },
+      "passed": true,
+      "total_seconds": 3.9549884169828147
+    },
+    "pbso4": {
+      "backend": "cpu",
+      "points": 3400,
+      "cell": [
+        8.482687889768185,
+        6.9620691100832985,
+        5.400163238871877,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "Pb": 4.0,
+        "S": 4.0,
+        "O": 16.0
+      },
+      "space_group": "P n a m",
+      "hypotheses": 372680,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 6.756361287231026,
+      "rwp_percent": 7.843452911446391,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.16747949999989942,
+        "pawley": 0.0920480829954613,
+        "search_and_first_fit": 0.45870049999211915,
+        "atomic_refinement_and_checks": 0.0006971250113565475
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "coordination": true
+      },
+      "coordination": {
+        "Pb1": [
+          2.5872666594743166,
+          2.601967518906216,
+          2.686411876756395,
+          2.686411876756395,
+          2.7120190476536825,
+          2.7120190476536825,
+          2.901079603772429,
+          2.901079603772429,
+          3.035245185312424,
+          3.035245185312424,
+          3.2695597555331632,
+          3.2695597555331632
+        ],
+        "S1": [
+          1.4588179277210143,
+          1.46967128584162,
+          1.498907545576797,
+          1.498907545576797
+        ]
+      },
+      "passed": true,
+      "total_seconds": 0.7415670000191312
+    },
+    "y2o3": {
+      "backend": "cpu",
+      "points": 6751,
+      "cell": [
+        10.603786327892948,
+        10.603786327892948,
+        10.603786327892948,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "Y": 32.0,
+        "O": 48.0
+      },
+      "space_group": "I a -3",
+      "hypotheses": 21,
+      "indexed": 25,
+      "observed": 27,
+      "pawley_percent": 3.7707560050559454,
+      "rwp_percent": 3.9223715127028007,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.U"
+      ],
+      "timings_seconds": {
+        "index": 0.010986457986291498,
+        "pawley": 0.21104533300967887,
+        "search_and_first_fit": 1.0522040420037229,
+        "atomic_refinement_and_checks": 0.0034374999813735485
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "coordination": true
+      },
+      "coordination": {
+        "Y1": [
+          2.286893675914578,
+          2.286893675914578,
+          2.286893675914578,
+          2.2868936759145786,
+          2.2868936759145786,
+          2.2868936759145786
+        ],
+        "Y2": [
+          2.238998923529879,
+          2.2389989235298793,
+          2.2755154682312058,
+          2.275515468231206,
+          2.3314405144337766,
+          2.3314405144337766
+        ]
+      },
+      "passed": true,
+      "total_seconds": 1.3176307909889147
+    },
+    "rutile": {
+      "backend": "cpu",
+      "points": 4001,
+      "cell": [
+        4.593049684279844,
+        4.593049684279844,
+        2.957796899117939,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "Ti": 2.0,
+        "O": 4.0
+      },
+      "space_group": "P 42/m n m",
+      "hypotheses": 4725,
+      "indexed": 15,
+      "observed": 15,
+      "pawley_percent": 13.091911858344208,
+      "rwp_percent": 13.718088826554133,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.13430237502325326,
+        "pawley": 0.10044462498626672,
+        "search_and_first_fit": 0.022767167014535517,
+        "atomic_refinement_and_checks": 0.0003497919824440032
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "coordination": true
+      },
+      "coordination": {
+        "Ti1": [
+          1.9405809512832788,
+          1.9405809512832788,
+          1.9405809512832788,
+          1.9405809512832788,
+          1.991307794395719,
+          1.991307794395719
+        ],
+        "O1": [
+          1.940580951283279,
+          1.940580951283279,
+          1.991307794395719
+        ]
+      },
+      "passed": true,
+      "total_seconds": 0.27522462501656264
+    },
+    "rod": {
+      "backend": "cpu",
+      "points": 2290,
+      "cell": [
+        6.12072361156258,
+        7.470899531152449,
+        32.99559259103306,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "composition": {
+        "C": 72.0,
+        "N": 4.0,
+        "O": 8.0,
+        "H": 68.0
+      },
+      "space_group": "P n a 21",
+      "hypotheses": 6584640,
+      "indexed": 18,
+      "observed": 18,
+      "pawley_percent": 5.056793003370711,
+      "rwp_percent": 5.428865477702924,
+      "active_bounds": [],
+      "pawley_active_bounds": [
+        "instrument.V",
+        "instrument.X"
+      ],
+      "timings_seconds": {
+        "index": 0.994803250010591,
+        "pawley": 0.14529637500527315,
+        "search_and_first_fit": 4.033682374982163,
+        "atomic_refinement_and_checks": 0.8796558330068365
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "heavy_contacts": true,
+        "reference_rms": true
+      },
+      "heavy_atom_rms_A": 0.09338657584426538,
+      "heavy_atom_max_A": 0.16688447728614797,
+      "closest_heavy_contact_A": 3.4196409306260405,
+      "passed": true,
+      "total_seconds": 6.070184542011702
+    },
+    "cimetidine": {
+      "backend": "cpu",
+      "points": 7699,
+      "cell": [
+        10.395273751522195,
+        18.821306918143485,
+        6.8256686401550875,
+        90.0,
+        106.43733764932131,
+        90.0
+      ],
+      "composition": {
+        "C": 40.0,
+        "N": 24.0,
+        "S": 4.0,
+        "H": 64.0
+      },
+      "space_group": "P 1 21/a 1",
+      "hypotheses": 2689120,
+      "indexed": 28,
+      "observed": 28,
+      "pawley_percent": 5.462795190733444,
+      "rwp_percent": 8.125864667816634,
+      "active_bounds": [],
+      "pawley_active_bounds": [],
+      "timings_seconds": {
+        "index": 0.5916617909970228,
+        "pawley": 1.6263385839993134,
+        "search_and_first_fit": 2.885885125026107,
+        "atomic_refinement_and_checks": 0.8688813329790719
+      },
+      "checks": {
+        "fit": true,
+        "pawley": true,
+        "indexing": true,
+        "composition": true,
+        "saved_profile": true,
+        "restraints": true,
+        "heavy_contacts": true,
+        "reference_rms": true
+      },
+      "heavy_atom_rms_A": 0.09098378903629581,
+      "heavy_atom_max_A": 0.17768016189721517,
+      "closest_heavy_contact_A": 2.876942004777828,
+      "passed": true,
+      "total_seconds": 6.007044124999084
+    }
+  }
+}

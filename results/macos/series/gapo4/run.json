@@ -1,0 +1,14 @@
+{
+  "q_points": 1698,
+  "r_points": 2000,
+  "relative_l2": 0.0005290316765205699,
+  "correlation": 0.9999999631782904,
+  "Rw_percent": 15.174660296188916,
+  "converged": true,
+  "task": "rmc-transform",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 2.6387087909970433,
+  "config_file": "gapo4.json"
+}

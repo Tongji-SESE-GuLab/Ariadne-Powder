@@ -1,0 +1,64 @@
+{
+  "backend": "cuda",
+  "radiation": "xray",
+  "points": 2346,
+  "parameters": {
+    "amplitude": 0.14340067932131698,
+    "cell.a": 5.407653698555664,
+    "Ce1.Uiso": 0.0059048659242005655,
+    "pdf.qdamp": 0.04528575861450952,
+    "pdf.qbroad": 0.030841021257195834,
+    "pdf.delta2": 2.200421541951823,
+    "O1.Uiso": 0.026095551065602345
+  },
+  "weighted_sse": 12.358994204015968,
+  "Rw_percent": 9.594980873348863,
+  "evaluations": 13,
+  "converged": true,
+  "message": "objective converged",
+  "space_group": "F m -3 m",
+  "conditional_esd": {
+    "amplitude": 0.0006249883989018802,
+    "cell.a": 0.00010408754903456757,
+    "Ce1.Uiso": 5.974937680443178e-05,
+    "pdf.qdamp": 0.0004044086770467791,
+    "pdf.qbroad": 0.0007843773081536675,
+    "pdf.delta2": 0.14262370413819858,
+    "O1.Uiso": 0.00043870189353529697
+  },
+  "weighting": "unit",
+  "at_bound": [],
+  "r_range_A": [
+    1.55,
+    25.0
+  ],
+  "Q_range_A_inverse": [
+    0.0,
+    25.999234491649958
+  ],
+  "optimizer": "cuda_graph_lm",
+  "transfer": {
+    "plan_h2d_bytes": 191712,
+    "h2d_bytes": 37608,
+    "d2h_bytes": 19400,
+    "graphs": 4,
+    "distance_partitions": 0,
+    "device_steps": 13,
+    "slots": 16
+  },
+  "termination": "sine",
+  "window": "none",
+  "cell_A_deg": [
+    5.407653698555664,
+    5.407653698555664,
+    5.407653698555664,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "pair_rows": 707,
+  "fixed_pdf": {
+    "diameter": 0.0
+  },
+  "model": "symmetry_pair_sum"
+}

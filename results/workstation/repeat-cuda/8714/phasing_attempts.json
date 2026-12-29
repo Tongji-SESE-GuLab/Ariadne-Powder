@@ -1,0 +1,12 @@
+[
+  {
+    "seed": 43,
+    "symmetry": 0.8586546426448104,
+    "flip_residual": 0.3817411128435969,
+    "selected_start": 3,
+    "peak_count": 28,
+    "accepted": true,
+    "initial_rwp_percent": 15.44280471175842,
+    "first_fit_rwp_percent": 12.60274320629147
+  }
+]

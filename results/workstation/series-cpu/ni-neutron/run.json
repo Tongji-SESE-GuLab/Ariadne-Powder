@@ -1,0 +1,14 @@
+{
+  "points": 1801,
+  "Rw_percent": 5.669101130882722,
+  "evaluations": 7,
+  "converged": true,
+  "at_bound": [],
+  "pair_rows": 643,
+  "task": "pdf-fit",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.13772026100195944,
+  "config_file": "ni-neutron.json"
+}

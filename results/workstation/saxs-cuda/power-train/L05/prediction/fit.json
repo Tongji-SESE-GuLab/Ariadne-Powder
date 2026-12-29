@@ -1,0 +1,7 @@
+{
+  "rwp_percent": 25.96077144709557,
+  "points": 50,
+  "at_bound": [],
+  "evaluation": "held-out Q, no refit",
+  "backend": "cpu"
+}

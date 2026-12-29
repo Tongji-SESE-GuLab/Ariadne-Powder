@@ -1,0 +1,57 @@
+{
+  "backend": "cpu",
+  "radiation": "neutron",
+  "points": 771,
+  "pairs": [
+    {
+      "name": "S-F",
+      "elements": [
+        "S",
+        "F"
+      ],
+      "multiplicity": 6,
+      "distance_A": 1.5590526525491686,
+      "sigma_A": 0.038182815696667594
+    },
+    {
+      "name": "F-F-cis",
+      "elements": [
+        "F",
+        "F"
+      ],
+      "multiplicity": 12,
+      "distance_A": 2.2012377701466295,
+      "sigma_A": 0.055018048453986584
+    },
+    {
+      "name": "F-F-trans",
+      "elements": [
+        "F",
+        "F"
+      ],
+      "multiplicity": 3,
+      "distance_A": 3.1172485626827364,
+      "sigma_A": 0.048273192860294814
+    }
+  ],
+  "model": "intramolecular Gaussian Debye",
+  "parameters": {
+    "S-F": 1.5590526525491686,
+    "F-F-cis": 2.2012377701466295,
+    "F-F-trans": 3.1172485626827364,
+    "sigma.S-F": 0.038182815696667594,
+    "sigma.F-F-cis": 0.055018048453986584,
+    "sigma.F-F-trans": 0.048273192860294814,
+    "amplitude": 0.9253095977899042
+  },
+  "Q_range_A_inverse": [
+    9.010018,
+    24.41037
+  ],
+  "Rw_percent": 12.973646166745967,
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 7,
+  "at_bound": [],
+  "gram_bytes_to_host_per_evaluation": 0
+}

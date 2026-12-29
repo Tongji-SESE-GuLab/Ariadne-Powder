@@ -1,0 +1,36 @@
+data_LaMnO3-Pbnm
+_cell_length_a 5.59925049332321
+_cell_length_b 5.57225967584069
+_cell_length_c 7.89247408779135
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_IT_number 62
+_space_group_name_H-M_alt 'P b n m'
+_space_group_name_Hall '-P 2c 2ab'
+
+loop_
+_space_group_symop_operation_xyz
+x,y,z
+-x,-y,z+1/2
+x+1/2,-y+1/2,-z
+-x+1/2,y+1/2,-z+1/2
+-x,-y,-z
+x,y,-z+1/2
+-x+1/2,y+1/2,z
+x+1/2,-y+1/2,z+1/2
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_disorder_group
+La2 La 0.49466191174281 0.477394460540886 0.75 1 0.0137475616309482 Uiso .
+Mn1 Mn 0 0.5 0 1 0.0111302933713329 Uiso .
+O1 O 0.0651196093228983 0.485916786247477 0.25 1 0.0198154115407266 Uiso .
+O6 O 0.226393440774659 0.219520394714505 0.960559861099527 1 0.0239093187231877 Uiso .

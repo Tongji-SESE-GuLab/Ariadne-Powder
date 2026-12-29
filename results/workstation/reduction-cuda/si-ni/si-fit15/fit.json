@@ -1,0 +1,62 @@
+{
+  "backend": "cuda",
+  "optimizer": "projected_nnls_lm",
+  "parameters": {
+    "measured.Si.cell.a": 5.429347796907418,
+    "measured.Si.Si1.Uiso": 0.006174389103533434,
+    "@qdamp": 0.07471726245868082,
+    "@qbroad": 0.0,
+    "measured.Si.pdf.delta2": 1.2103955294472288
+  },
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 9,
+  "at_bound": [
+    "@qbroad"
+  ],
+  "datasets": {
+    "measured": {
+      "Rw_percent": 48.27226792648494,
+      "phases": {
+        "Si": {
+          "amplitude": 0.12547969648253773,
+          "active": true,
+          "parameters": {
+            "cell.a": 5.429347796907418,
+            "Si1.Uiso": 0.006174389103533434,
+            "pdf.qdamp": 0.07471726245868082,
+            "pdf.qbroad": 0.0,
+            "pdf.delta2": 1.2103955294472288
+          },
+          "radiation": "xray",
+          "Q_range_A_inverse": [
+            0.0,
+            26.0
+          ],
+          "pair_rows": 162,
+          "cell_A_deg": [
+            5.429347796907418,
+            5.429347796907418,
+            5.429347796907418,
+            90.0,
+            90.0,
+            90.0
+          ],
+          "space_group": "F d -3 m:2"
+        }
+      },
+      "weight": 1.0,
+      "weighting": "unit",
+      "points": 1346,
+      "r_range_A": [
+        1.55,
+        15.0
+      ]
+    }
+  },
+  "inactive_variables": [],
+  "points": 1346,
+  "amplitude_convention": "nonnegative coefficients of phase G(r) curves",
+  "gram_bytes_to_host_per_evaluation": 392,
+  "Rw_percent": 48.27226792648494
+}

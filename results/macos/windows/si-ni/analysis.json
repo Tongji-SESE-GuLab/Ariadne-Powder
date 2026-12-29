@@ -1,0 +1,91 @@
+{
+  "backend": "cpu",
+  "mode": "xray",
+  "table": "wk",
+  "q_points": 2868,
+  "r_points": 3001,
+  "Q_range_A_inverse": [
+    0.0,
+    25.999416593549423
+  ],
+  "Qinst_sampled_A_inverse": 26.996952633064748,
+  "Qstep_A_inverse": 0.009068509450139317,
+  "Qmeasured_A_inverse": [
+    0.004608529809128094,
+    31.10728489415159
+  ],
+  "low_Q_constant_points": 1,
+  "R_nyquist_A": 346.4287787163887,
+  "r_above_nyquist_points": 0,
+  "polynomial_degree_F": 7.734057227946026,
+  "rpoly_A": 0.9,
+  "window": "lorch",
+  "transform": "chirp",
+  "fft_length": 5880,
+  "transform_dq": 0.009068509450139317,
+  "backgrounds": 1,
+  "composition": {
+    "Si": 0.95,
+    "Ni": 0.05
+  },
+  "scale": 0.004420909050663594,
+  "transfer": {},
+  "Rw_percent": 7.51007757039297,
+  "converged": true,
+  "phases": {
+    "Si": {
+      "amplitude": 0.1078400749407879,
+      "active": true,
+      "parameters": {
+        "cell.a": 5.42964386217658,
+        "Si1.Uiso": 0.006601785745378955,
+        "pdf.qdamp": 0.0464949026675659,
+        "pdf.qbroad": 0.02436165871164572,
+        "pdf.delta2": 4.141832219420763
+      },
+      "radiation": "xray",
+      "Q_range_A_inverse": [
+        0.0,
+        25.999416593549423
+      ],
+      "window": "lorch",
+      "pair_rows": 311,
+      "cell_A_deg": [
+        5.42964386217658,
+        5.42964386217658,
+        5.42964386217658,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "space_group": "F d -3 m:2"
+    },
+    "Ni": {
+      "amplitude": 0.026394268480934555,
+      "active": true,
+      "parameters": {
+        "cell.a": 3.5225421619537345,
+        "Ni1.Uiso": 0.0034633336413920973,
+        "pdf.qdamp": 0.0464949026675659,
+        "pdf.qbroad": 0.02436165871164572,
+        "pdf.delta2": 5.0
+      },
+      "radiation": "xray",
+      "Q_range_A_inverse": [
+        0.0,
+        25.999416593549423
+      ],
+      "window": "lorch",
+      "pair_rows": 359,
+      "cell_A_deg": [
+        3.5225421619537345,
+        3.5225421619537345,
+        3.5225421619537345,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "space_group": "F m -3 m"
+    }
+  }
+}

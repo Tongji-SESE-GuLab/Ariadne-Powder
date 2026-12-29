@@ -1,0 +1,7 @@
+{
+  "task": "decompose",
+  "method": "pawley",
+  "cif": "lab6.cif",
+  "data": "lab6.xye",
+  "instrument": "aps.instprm"
+}

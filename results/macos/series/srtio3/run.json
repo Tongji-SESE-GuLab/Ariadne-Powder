@@ -1,0 +1,14 @@
+{
+  "q_points": 1963,
+  "r_points": 2500,
+  "relative_l2": 0.007919630209112509,
+  "correlation": 0.9999703875338773,
+  "Rw_percent": 8.018930172656564,
+  "converged": true,
+  "task": "rmc-transform",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 1.051347208005609,
+  "config_file": "srtio3.json"
+}

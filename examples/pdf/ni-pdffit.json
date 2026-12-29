@@ -1,0 +1,43 @@
+{
+  "task": "pdf-fit",
+  "model": "pairs",
+  "cif": "../ni.cif",
+  "data": "../Ni-neutron.gr",
+  "range": [
+    1.5,
+    19.5
+  ],
+  "pdf": {
+    "termination": "pdffit",
+    "radiation": "neutron",
+    "qmax": 27,
+    "qdamp": 0.03,
+    "delta2": 1.0,
+    "qbroad": 0.003
+  },
+  "variables": {
+    "cell.a": [
+      3.44,
+      3.6
+    ],
+    "Ni1.Uiso": [
+      0.0001,
+      0.04
+    ],
+    "pdf.delta2": [
+      0,
+      5.8
+    ],
+    "pdf.qdamp": [
+      0,
+      0.15
+    ],
+    "pdf.qbroad": [
+      0,
+      0.09
+    ]
+  },
+  "optimizer": {
+    "tol": 1e-10
+  }
+}

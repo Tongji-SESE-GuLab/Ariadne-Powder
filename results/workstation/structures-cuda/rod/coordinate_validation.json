@@ -1,0 +1,119 @@
+{
+  "rms_A": 0.09338657582361404,
+  "max_A": 0.1668844771909737,
+  "operation": "x,y,z",
+  "sign": -1,
+  "origin": [
+    0.5,
+    0.5,
+    1.225209895311347
+  ],
+  "sites": 21,
+  "assignments": [
+    {
+      "label": "C1",
+      "reference": "C3",
+      "distance_A": 0.09030396439250811
+    },
+    {
+      "label": "N2",
+      "reference": "N1",
+      "distance_A": 0.054310578089080276
+    },
+    {
+      "label": "C3",
+      "reference": "C4",
+      "distance_A": 0.09522317693254943
+    },
+    {
+      "label": "C4",
+      "reference": "C14",
+      "distance_A": 0.09235200667630666
+    },
+    {
+      "label": "C5",
+      "reference": "C13",
+      "distance_A": 0.11461535805284476
+    },
+    {
+      "label": "C6",
+      "reference": "C12",
+      "distance_A": 0.12353531853428576
+    },
+    {
+      "label": "C7",
+      "reference": "C11",
+      "distance_A": 0.09338423413382911
+    },
+    {
+      "label": "C8",
+      "reference": "C1",
+      "distance_A": 0.14782620019948176
+    },
+    {
+      "label": "C9",
+      "reference": "C2",
+      "distance_A": 0.08366191161901732
+    },
+    {
+      "label": "C10",
+      "reference": "C21",
+      "distance_A": 0.06391601902248008
+    },
+    {
+      "label": "C11",
+      "reference": "C22",
+      "distance_A": 0.012339105244090435
+    },
+    {
+      "label": "C12",
+      "reference": "C23",
+      "distance_A": 0.023552530008976714
+    },
+    {
+      "label": "C13",
+      "reference": "C24",
+      "distance_A": 0.08785122473824597
+    },
+    {
+      "label": "C14",
+      "reference": "C5",
+      "distance_A": 0.0955958918768685
+    },
+    {
+      "label": "O15",
+      "reference": "O2",
+      "distance_A": 0.11283328179539848
+    },
+    {
+      "label": "O16",
+      "reference": "O1",
+      "distance_A": 0.06124956300603297
+    },
+    {
+      "label": "C17",
+      "reference": "C6",
+      "distance_A": 0.1668844771909737
+    },
+    {
+      "label": "C18",
+      "reference": "C25",
+      "distance_A": 0.043949331575807965
+    },
+    {
+      "label": "C19",
+      "reference": "C26",
+      "distance_A": 0.028658957851673897
+    },
+    {
+      "label": "C20",
+      "reference": "C16",
+      "distance_A": 0.08104256298251611
+    },
+    {
+      "label": "C21",
+      "reference": "C15",
+      "distance_A": 0.11475378835979907
+    }
+  ]
+}

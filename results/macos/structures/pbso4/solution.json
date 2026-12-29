@@ -1,0 +1,376 @@
+{
+  "method": "site_search",
+  "heavy_sample_count": 2048,
+  "best_heavy_screen_rwp_percent": 40.89039817725896,
+  "branches": [
+    {
+      "branch": 0,
+      "converged": true,
+      "heavy_fit_rwp_percent": 40.774277471694745,
+      "heavy_parameters": {
+        "Pb1.x": 0.30805001474332655,
+        "Pb1.y": 0.6639949508278834
+      },
+      "screen_rwp_percent": 12.284457053798711
+    },
+    {
+      "branch": 1,
+      "converged": true,
+      "heavy_fit_rwp_percent": 40.77427747169456,
+      "heavy_parameters": {
+        "Pb1.x": 0.6919500013662493,
+        "Pb1.y": 0.16399494609392226
+      },
+      "screen_rwp_percent": 12.854869060214588
+    }
+  ],
+  "light_sample_count_per_branch": 32768,
+  "free_parameters": [
+    "Pb1.x",
+    "Pb1.y",
+    "S1.x",
+    "S1.y",
+    "O1.x",
+    "O1.y",
+    "O2.x",
+    "O2.y",
+    "O3.x",
+    "O3.y",
+    "O3.z"
+  ],
+  "trials": [
+    {
+      "screen_rwp_percent": 12.284457053798711,
+      "branch": 0,
+      "fit_rwp_percent": 9.318037449245939,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 12.359350287025507,
+      "branch": 0,
+      "fit_rwp_percent": 9.318037631992588,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 12.373703190853707,
+      "branch": 0,
+      "fit_rwp_percent": 9.318037424454213,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 12.854869060214588,
+      "branch": 1,
+      "fit_rwp_percent": 9.318037799176434,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 13.00441382985845,
+      "branch": 1,
+      "fit_rwp_percent": 9.318037649122287,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 13.015066972602144,
+      "branch": 1,
+      "fit_rwp_percent": 9.318037444606071,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    }
+  ],
+  "chosen_branch": 0,
+  "first_fit_rwp_percent": 9.318037424454213,
+  "coordination_pass": true,
+  "coordination": [
+    {
+      "site": "Pb1",
+      "coordination_number": 12,
+      "contacts": [
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            1,
+            0
+          ],
+          "xyz": [
+            0.31269930830800857,
+            1.039011387119388,
+            0.25
+          ],
+          "distance_A": 2.5872666594743166
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x+1/2,-y+1/2,-z+1/2",
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "xyz": [
+            0.09315366177113416,
+            0.40582856611332635,
+            0.25
+          ],
+          "distance_A": 2.601967518906216
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "-x+1/2,y+1/2,-z",
+          "image": [
+            0,
+            0,
+            1
+          ],
+          "xyz": [
+            0.07804141645813306,
+            0.8123009780486001,
+            0.5278812923045879
+          ],
+          "distance_A": 2.686411876756395
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "-x+1/2,y+1/2,z+1/2",
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "xyz": [
+            0.07804141645813306,
+            0.8123009780486001,
+            -0.027881292304587912
+          ],
+          "distance_A": 2.686411876756395
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "-x,-y,z+1/2",
+          "image": [
+            1,
+            1,
+            -1
+          ],
+          "xyz": [
+            0.5780414164581331,
+            0.6876990219513999,
+            -0.027881292304587912
+          ],
+          "distance_A": 2.7120190476536825
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "-x,-y,-z",
+          "image": [
+            1,
+            1,
+            1
+          ],
+          "xyz": [
+            0.5780414164581331,
+            0.6876990219513999,
+            0.5278812923045879
+          ],
+          "distance_A": 2.7120190476536825
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.42195858354186694,
+            0.3123009780486001,
+            0.4721187076954121
+          ],
+          "distance_A": 2.901079603772429
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "x,y,-z+1/2",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.42195858354186694,
+            0.3123009780486001,
+            0.027881292304587912
+          ],
+          "distance_A": 2.901079603772429
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-x+1/2,y+1/2,-z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.18730069169199143,
+            0.5390113871193881,
+            -0.25
+          ],
+          "distance_A": 3.035245185312424
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-x+1/2,y+1/2,-z",
+          "image": [
+            0,
+            0,
+            1
+          ],
+          "xyz": [
+            0.18730069169199143,
+            0.5390113871193881,
+            0.75
+          ],
+          "distance_A": 3.035245185312424
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-x,-y,z+1/2",
+          "image": [
+            1,
+            1,
+            -1
+          ],
+          "xyz": [
+            0.40684633822886584,
+            0.9058285661133264,
+            -0.25
+          ],
+          "distance_A": 3.2695597555331632
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-x,-y,z+1/2",
+          "image": [
+            1,
+            1,
+            0
+          ],
+          "xyz": [
+            0.40684633822886584,
+            0.9058285661133264,
+            0.75
+          ],
+          "distance_A": 3.2695597555331632
+        }
+      ]
+    },
+    {
+      "site": "S1",
+      "coordination_number": 4,
+      "contacts": [
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.31269930830800857,
+            0.03901138711938812,
+            0.25
+          ],
+          "distance_A": 1.4588179277210143
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.5931536617711342,
+            0.09417143388667364,
+            0.25
+          ],
+          "distance_A": 1.46967128584162
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.42195858354186694,
+            0.3123009780486001,
+            0.4721187076954121
+          ],
+          "distance_A": 1.498907545576797
+        },
+        {
+          "label": "O3",
+          "element": "O",
+          "operation": "x,y,-z+1/2",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.42195858354186694,
+            0.3123009780486001,
+            0.027881292304587912
+          ],
+          "distance_A": 1.498907545576797
+        }
+      ]
+    }
+  ],
+  "timings_seconds": {
+    "index": 0.16747949999989942,
+    "pawley": 0.0920480829954613,
+    "search_and_first_fit": 0.45870049999211915,
+    "atomic_refinement_and_checks": 0.0006971250113565475
+  },
+  "backend": "cpu",
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 6.756361287231026,
+  "pawley_converged": true,
+  "final_rwp_percent": 7.843452911446391,
+  "final_converged": true
+}

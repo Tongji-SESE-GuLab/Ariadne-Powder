@@ -1,0 +1,140 @@
+{
+  "task": "solve",
+  "data": "11bmb_6231.fxye",
+  "unit": "cdeg",
+  "instrument": "11bmb_6231.prm",
+  "space_group": "P 21/c",
+  "peaks": {
+    "snr": 10.0,
+    "separation": 0.012
+  },
+  "index": {
+    "tolerance": 0.006,
+    "seed_count": 6
+  },
+  "range": [
+    2.0,
+    24.0
+  ],
+  "terms": 6,
+  "pawley": {
+    "cell_variables": [
+      "a",
+      "b",
+      "c",
+      "beta"
+    ],
+    "instrument_variables": {
+      "zero": [
+        -0.05,
+        0.05
+      ],
+      "X": [
+        0.0,
+        3.0
+      ],
+      "Y": [
+        -0.5,
+        25.0
+      ],
+      "W": [
+        0.003,
+        1.0
+      ],
+      "U": [
+        0.0,
+        60.0
+      ],
+      "V": [
+        -5.0,
+        2.0
+      ]
+    }
+  },
+  "solution": {
+    "method": "density",
+    "name": "jadarite",
+    "spacing": 0.35,
+    "normalize": null,
+    "seeds": [
+      43,
+      116,
+      27
+    ],
+    "species": [
+      "Si",
+      "Na",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B",
+      "B",
+      "B"
+    ],
+    "flipping": {
+      "starts": 12,
+      "cycles": 400,
+      "threshold": 0.1,
+      "ceiling": 20,
+      "count": 18
+    },
+    "missing": {
+      "element": "Li",
+      "neighbor": "O",
+      "radius": 2.28,
+      "count": 4,
+      "min_distance": 1.6,
+      "min_sigma": 5.0
+    },
+    "coordination": {
+      "Li-O": 2.28,
+      "Si-O": 1.92,
+      "B-O": 1.8,
+      "Na-O": 3.1
+    },
+    "checks": [
+      {
+        "pair": "Si-O",
+        "cutoff_A": 1.92,
+        "min_A": 1.45,
+        "min_count": 4,
+        "max_count": 4
+      },
+      {
+        "pair": "B-O",
+        "cutoff_A": 1.8,
+        "min_A": 1.2,
+        "min_count": 3,
+        "max_count": 4
+      },
+      {
+        "pair": "Na-O",
+        "cutoff_A": 3.1,
+        "min_A": 2.0,
+        "min_count": 5,
+        "max_count": 8
+      },
+      {
+        "pair": "Li-O",
+        "cutoff_A": 2.28,
+        "min_A": 1.6,
+        "min_count": 4,
+        "max_count": 4
+      }
+    ],
+    "protons": {
+      "kind": "terminal",
+      "length_A": 0.84,
+      "angle_deg": 110.0,
+      "bond_cutoff_A": 1.8,
+      "parent_elements": [
+        "B"
+      ]
+    }
+  }
+}

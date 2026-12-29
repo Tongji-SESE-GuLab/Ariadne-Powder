@@ -1,0 +1,12 @@
+{
+  "q_points": 2866,
+  "r_points": 3001,
+  "Rw_percent": 6.540880269912335,
+  "converged": true,
+  "task": "pdf-reduce",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.11990036885254085,
+  "config_file": "ni.json"
+}

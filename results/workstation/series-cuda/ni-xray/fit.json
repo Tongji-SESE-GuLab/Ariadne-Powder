@@ -1,0 +1,55 @@
+{
+  "backend": "cuda",
+  "radiation": "xray",
+  "points": 1801,
+  "parameters": {
+    "cell_scale": 1.0032793336556054,
+    "Uiso_A2": 0.005182969426399855,
+    "Qdamp_A_inverse": 0.05970074923422707,
+    "delta2_A2": 2.085426175175965,
+    "Qbroad_A_inverse": 0.019933615193134673
+  },
+  "weighted_sse": 104.87874010190826,
+  "Rw_percent": 6.491637123023451,
+  "evaluations": 8,
+  "converged": true,
+  "message": "objective converged",
+  "space_group": "F m -3 m",
+  "conditional_esd": {
+    "amplitude": 0.002389599268600295,
+    "cell_scale": 1.5341733900509305e-05,
+    "Uiso_A2": 3.0953461190824306e-05,
+    "Qdamp_A_inverse": 0.00046312381631195,
+    "delta2_A2": 0.04520810723060187,
+    "Qbroad_A_inverse": 0.0010049089260736014
+  },
+  "weighting": "unit",
+  "at_bound": [],
+  "r_range_A": [
+    1.5,
+    19.5
+  ],
+  "Q_range_A_inverse": [
+    1.0,
+    40
+  ],
+  "cell_A_deg": [
+    3.531543254467731,
+    3.531543254467731,
+    3.531543254467731,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "amplitude": 0.7182195200227784,
+  "optimizer_esd": {
+    "amplitude": 0.002389599268600295,
+    "cell_scale": 1.5341733900509305e-05,
+    "Uiso_A2": 3.0953461190824306e-05,
+    "Qdamp_A_inverse": 0.00046312381631195,
+    "delta2_A2": 0.04520810723060187,
+    "Qbroad_A_inverse": 0.0010049089260736014
+  },
+  "pair_rows": 643,
+  "model": "shared_Uiso_and_cell_dilation"
+}

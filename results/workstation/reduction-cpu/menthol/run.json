@@ -1,0 +1,10 @@
+{
+  "q_points": 1642,
+  "r_points": 3001,
+  "task": "pdf-reduce",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.011556684039533138,
+  "config_file": "menthol.json"
+}

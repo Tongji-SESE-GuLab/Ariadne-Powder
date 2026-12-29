@@ -1,0 +1,14 @@
+{
+  "task": "simulate",
+  "cif": "lab6.cif",
+  "instrument": "aps.instprm",
+  "scale": 0.004,
+  "grid": [
+    4.0,
+    27.5,
+    47001
+  ],
+  "background": [
+    5
+  ]
+}

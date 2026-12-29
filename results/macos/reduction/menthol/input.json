@@ -1,0 +1,22 @@
+{
+  "task": "pdf-reduce",
+  "data": "L_Menthol_nor.chi",
+  "r_grid": [
+    0,
+    30,
+    3001
+  ],
+  "reduction": {
+    "mode": "xray",
+    "axis": "twotheta",
+    "wavelength": 0.142959,
+    "composition": {
+      "C": 10,
+      "H": 20,
+      "O": 1
+    },
+    "qmaxinst": 18,
+    "qmax": 15,
+    "rpoly": 0.9
+  }
+}

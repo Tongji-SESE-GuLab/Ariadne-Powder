@@ -1,0 +1,99 @@
+{
+  "rms_A": 0.09098378903629581,
+  "max_A": 0.17768016189721517,
+  "operation": "-x+1/2,y+1/2,-z",
+  "sign": 1,
+  "origin": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "sites": 17,
+  "assignments": [
+    {
+      "label": "C1",
+      "reference": "wC08",
+      "distance_A": 0.17768016189721517
+    },
+    {
+      "label": "C2",
+      "reference": "wC01",
+      "distance_A": 0.10067846961927224
+    },
+    {
+      "label": "N3",
+      "reference": "wN2",
+      "distance_A": 0.026665574507396036
+    },
+    {
+      "label": "C4",
+      "reference": "wC10",
+      "distance_A": 0.08647461216135652
+    },
+    {
+      "label": "N5",
+      "reference": "wN4",
+      "distance_A": 0.038768404330373075
+    },
+    {
+      "label": "C6",
+      "reference": "wC06",
+      "distance_A": 0.03823383883963654
+    },
+    {
+      "label": "C7",
+      "reference": "wC05",
+      "distance_A": 0.035669139627030305
+    },
+    {
+      "label": "S8",
+      "reference": "wS1",
+      "distance_A": 0.02954205692635194
+    },
+    {
+      "label": "C9",
+      "reference": "wC03",
+      "distance_A": 0.05320125649918361
+    },
+    {
+      "label": "C10",
+      "reference": "wC07",
+      "distance_A": 0.156419457956262
+    },
+    {
+      "label": "N11",
+      "reference": "wN3",
+      "distance_A": 0.03224840560672526
+    },
+    {
+      "label": "C12",
+      "reference": "wC04",
+      "distance_A": 0.14600857573655668
+    },
+    {
+      "label": "N13",
+      "reference": "wN5",
+      "distance_A": 0.05377831903831108
+    },
+    {
+      "label": "C14",
+      "reference": "wC02",
+      "distance_A": 0.0662853123083997
+    },
+    {
+      "label": "N15",
+      "reference": "wN6",
+      "distance_A": 0.10378860008805005
+    },
+    {
+      "label": "N16",
+      "reference": "wN1",
+      "distance_A": 0.09031555304896272
+    },
+    {
+      "label": "C17",
+      "reference": "wC09",
+      "distance_A": 0.09925219730837803
+    }
+  ]
+}

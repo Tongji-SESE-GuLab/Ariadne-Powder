@@ -1,0 +1,139 @@
+{
+  "task": "solve",
+  "data": "Pbso4.raw",
+  "instrument": {
+    "wavelength": 1.540598,
+    "U": 10,
+    "V": -10,
+    "W": 6,
+    "X": 3,
+    "Y": 4,
+    "shl": 0.05,
+    "polarization": 0.55,
+    "wavelength2": 1.544426,
+    "ratio": 0.514,
+    "radius_mm": 200.5
+  },
+  "space_group": "P n a m",
+  "index_range": [
+    15,
+    61
+  ],
+  "peaks": {
+    "snr": 8.0,
+    "separation": 0.2
+  },
+  "index": {
+    "tolerance": 0.08,
+    "seed_count": 7,
+    "max_norm": 10,
+    "lengths": [
+      3,
+      15
+    ]
+  },
+  "range": [
+    15,
+    100
+  ],
+  "terms": 8,
+  "pawley": {
+    "cell_variables": [
+      "a",
+      "b",
+      "c"
+    ],
+    "instrument_variables": {
+      "zero": [
+        -0.2,
+        0.2
+      ],
+      "U": [
+        0.0,
+        100.0
+      ],
+      "V": [
+        -80.0,
+        80.0
+      ],
+      "W": [
+        0.01,
+        55.0
+      ],
+      "X": [
+        0.0,
+        25.0
+      ],
+      "Y": [
+        0.0,
+        35.0
+      ]
+    }
+  },
+  "solution": {
+    "method": "sites",
+    "heavy_count": 2048,
+    "heavy_seed": 228,
+    "light_count": 32768,
+    "light_seed": 137,
+    "branches": 2,
+    "keep": 6,
+    "name": "PbSO4",
+    "screen_to_deg": 55,
+    "heavy_sites": [
+      [
+        "Pb1",
+        "Pb",
+        [
+          null,
+          null,
+          0.25
+        ]
+      ]
+    ],
+    "unit_cell_composition": {
+      "Pb": 4,
+      "S": 4,
+      "O": 16
+    },
+    "mirror_tetrahedron": {
+      "z": 0.25,
+      "mirror": "x,y,-z+1/2",
+      "distance_A": 1.475,
+      "central_site": [
+        "S1",
+        "S"
+      ],
+      "ligand": "O",
+      "vertex_labels": [
+        "O1",
+        "O2",
+        "O3"
+      ],
+      "bond_sigma_A": 0.006,
+      "edge_sigma_A": 0.012,
+      "bond_tolerance_A": 0.045,
+      "edge_tolerance_A": 0.08
+    },
+    "coordination": {
+      "Pb-O": 3.3,
+      "S-O": 2.0
+    },
+    "checks": [
+      {
+        "pair": "Pb-O",
+        "cutoff_A": 3.3,
+        "min_count": 8,
+        "max_count": 14,
+        "min_A": 2.2
+      },
+      {
+        "pair": "S-O",
+        "cutoff_A": 2.0,
+        "min_count": 4,
+        "max_count": 4,
+        "min_A": 1.4
+      }
+    ]
+  }
+}

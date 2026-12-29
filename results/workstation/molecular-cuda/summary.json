@@ -1,0 +1,141 @@
+{
+  "hardware": {
+    "powdercore": "0.1.0",
+    "backend": "cuda",
+    "threads": 6,
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "gemmi": "0.7.5",
+    "cupy": "14.2.0",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "device_id": 0,
+    "compute_capability": "86",
+    "runtime": 12090,
+    "driver": 13000
+  },
+  "fits": [
+    {
+      "model": "octahedral",
+      "qmin_A_inverse": 5.0,
+      "S_F_A": 1.556249068489064,
+      "F_F_cis_A": 2.2008685390877303,
+      "F_F_trans_A": 3.112498136978128,
+      "cis_deviation_A": 0.0,
+      "trans_deviation_A": 0.0,
+      "Rw_F_percent": 15.62903067282303,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "octahedral",
+      "qmin_A_inverse": 7.0,
+      "S_F_A": 1.5565931374988946,
+      "F_F_cis_A": 2.201355126147825,
+      "F_F_trans_A": 3.113186274997789,
+      "cis_deviation_A": 0.0,
+      "trans_deviation_A": 0.0,
+      "Rw_F_percent": 11.909908063983025,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "octahedral",
+      "qmin_A_inverse": 9.0,
+      "S_F_A": 1.5568730429161985,
+      "F_F_cis_A": 2.201750972185158,
+      "F_F_trans_A": 3.113746085832397,
+      "cis_deviation_A": 0.0,
+      "trans_deviation_A": 0.0,
+      "Rw_F_percent": 13.098307453630694,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "octahedral",
+      "qmin_A_inverse": 11.0,
+      "S_F_A": 1.556907461729894,
+      "F_F_cis_A": 2.2017996477382864,
+      "F_F_trans_A": 3.113814923459788,
+      "cis_deviation_A": 0.0,
+      "trans_deviation_A": 0.0,
+      "Rw_F_percent": 15.260612833525572,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "octahedral",
+      "qmin_A_inverse": 13.0,
+      "S_F_A": 1.5574618502572641,
+      "F_F_cis_A": 2.2025836715125178,
+      "F_F_trans_A": 3.1149237005145283,
+      "cis_deviation_A": 0.0,
+      "trans_deviation_A": 0.0,
+      "Rw_F_percent": 17.10468554386723,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "free",
+      "qmin_A_inverse": 5.0,
+      "S_F_A": 1.5592692049942067,
+      "F_F_cis_A": 2.2002895973552006,
+      "F_F_trans_A": 3.1146423448452283,
+      "cis_deviation_A": -0.0048500597383203115,
+      "trans_deviation_A": -0.00389606514318519,
+      "Rw_F_percent": 15.527316492715604,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "free",
+      "qmin_A_inverse": 7.0,
+      "S_F_A": 1.5584023301354801,
+      "F_F_cis_A": 2.2008360201435004,
+      "F_F_trans_A": 3.1175415034961196,
+      "cis_deviation_A": -0.0030776907679292975,
+      "trans_deviation_A": 0.0007368432251593227,
+      "Rw_F_percent": 11.802729628213777,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "free",
+      "qmin_A_inverse": 9.0,
+      "S_F_A": 1.5590526525491686,
+      "F_F_cis_A": 2.2012377701466295,
+      "F_F_trans_A": 3.1172485626827364,
+      "cis_deviation_A": -0.0035956355421538078,
+      "trans_deviation_A": -0.0008567424156007419,
+      "Rw_F_percent": 12.973646166745963,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "free",
+      "qmin_A_inverse": 11.0,
+      "S_F_A": 1.5591361800669146,
+      "F_F_cis_A": 2.2013634939397635,
+      "F_F_trans_A": 3.116010359599497,
+      "cis_deviation_A": -0.003588037497447516,
+      "trans_deviation_A": -0.0022620005343321203,
+      "Rw_F_percent": 15.143121537219226,
+      "converged": true,
+      "at_bound": []
+    },
+    {
+      "model": "free",
+      "qmin_A_inverse": 13.0,
+      "S_F_A": 1.559858169770332,
+      "F_F_cis_A": 2.20213820036224,
+      "F_F_trans_A": 3.1163602863449986,
+      "cis_deviation_A": -0.003834378705437569,
+      "trans_deviation_A": -0.0033560531956653428,
+      "Rw_F_percent": 16.99468551442518,
+      "converged": true,
+      "at_bound": []
+    }
+  ]
+}

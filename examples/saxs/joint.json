@@ -1,0 +1,40 @@
+{
+  "task": "saxs-joint",
+  "radius_grid": [
+    20,
+    600,
+    512
+  ],
+  "datasets": [
+    {
+      "name": "L01",
+      "data": "../ludox.dat"
+    },
+    {
+      "name": "L05",
+      "data": "S47_Ludox5_5pct.dat"
+    },
+    {
+      "name": "L10",
+      "data": "S42_Ludox4_10pct.dat"
+    },
+    {
+      "name": "L20",
+      "data": "S41_Ludox3_20pct.dat"
+    },
+    {
+      "name": "L30",
+      "data": "S40_Ludox2_30pct.dat"
+    },
+    {
+      "name": "L40",
+      "data": "S35_Ludox1_40pct.dat"
+    }
+  ],
+  "initial": {
+    "median": 140.0,
+    "sigma": 0.1,
+    "fraction": 0.1,
+    "power": 4.0
+  }
+}

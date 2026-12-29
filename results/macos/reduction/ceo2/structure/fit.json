@@ -1,0 +1,54 @@
+{
+  "backend": "cpu",
+  "radiation": "xray",
+  "points": 2346,
+  "parameters": {
+    "amplitude": 0.14124893633449376,
+    "cell.a": 5.406821075412941,
+    "Ce1.Uiso": 0.002754926481280627,
+    "pdf.qdamp": 0.04163582881464572,
+    "pdf.qbroad": 0.05650765670343134,
+    "pdf.delta2": 2.7603938935891725,
+    "O1.Uiso": 0.015936584490832496
+  },
+  "weighted_sse": 29.145515738840643,
+  "Rw_percent": 11.962675796459196,
+  "evaluations": 13,
+  "converged": true,
+  "message": "objective converged",
+  "space_group": "F m -3 m",
+  "conditional_esd": {
+    "amplitude": 0.0007669872907814278,
+    "cell.a": 0.0001113695420161387,
+    "Ce1.Uiso": 4.4574148478159594e-05,
+    "pdf.qdamp": 0.0005563130813608067,
+    "pdf.qbroad": 0.0010780679780498425,
+    "pdf.delta2": 0.17321002419971618,
+    "O1.Uiso": 0.0003473693866965211
+  },
+  "weighting": "unit",
+  "at_bound": [],
+  "r_range_A": [
+    1.55,
+    25.0
+  ],
+  "Q_range_A_inverse": [
+    0.0,
+    26
+  ],
+  "optimizer": "native_lm",
+  "termination": "sine",
+  "cell_A_deg": [
+    5.406821075412941,
+    5.406821075412941,
+    5.406821075412941,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "pair_rows": 707,
+  "fixed_pdf": {
+    "diameter": 0.0
+  },
+  "model": "symmetry_pair_sum"
+}

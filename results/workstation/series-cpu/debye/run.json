@@ -1,0 +1,10 @@
+{
+  "atoms": 19,
+  "q_points": 3201,
+  "task": "debye",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.018481306033208966,
+  "config_file": "debye.json"
+}

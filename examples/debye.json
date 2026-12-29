@@ -1,0 +1,13 @@
+{
+  "task": "debye",
+  "xyz": "structure/aminoquinoline.xyz",
+  "q_grid": [
+    0,
+    32,
+    3201
+  ],
+  "options": {
+    "method": "moments",
+    "radiation": "xray"
+  }
+}

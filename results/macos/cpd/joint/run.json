@@ -1,0 +1,13 @@
+{
+  "points": 6319,
+  "at_bound": [],
+  "rwp_percent": 5.584526680619533,
+  "converged": true,
+  "evaluations": 6,
+  "task": "refine-joint",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 1.0225388329999987,
+  "config_file": "joint.json"
+}

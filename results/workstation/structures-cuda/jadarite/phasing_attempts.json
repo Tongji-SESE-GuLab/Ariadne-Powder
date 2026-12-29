@@ -1,0 +1,27 @@
+[
+  {
+    "seed": 43,
+    "symmetry": 0.7759546827673833,
+    "flip_residual": 0.2770158912930658,
+    "selected_start": 8,
+    "peak_count": 15,
+    "accepted": false,
+    "initial_rwp_percent": 31.139133980046836,
+    "first_fit_rwp_percent": 20.54584631350967,
+    "max_difference_sigma": 6.147148958660859,
+    "rejected": "no residual peak meets missing-site geometry",
+    "artifacts": "phase_trial_1"
+  },
+  {
+    "seed": 116,
+    "symmetry": 0.7610971147827807,
+    "flip_residual": 0.26844449093489336,
+    "selected_start": 9,
+    "peak_count": 15,
+    "accepted": true,
+    "initial_rwp_percent": 17.963745656497963,
+    "first_fit_rwp_percent": 13.593738713826543,
+    "max_difference_sigma": 8.40606597349128,
+    "with_site_rwp_percent": 10.162541486184178
+  }
+]

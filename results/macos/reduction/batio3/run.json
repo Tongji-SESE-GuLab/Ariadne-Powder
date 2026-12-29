@@ -1,0 +1,12 @@
+{
+  "q_points": 2877,
+  "r_points": 3001,
+  "Rw_percent": 8.723655393773736,
+  "converged": true,
+  "task": "pdf-reduce",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 3.6784809170057997,
+  "config_file": "batio3.json"
+}

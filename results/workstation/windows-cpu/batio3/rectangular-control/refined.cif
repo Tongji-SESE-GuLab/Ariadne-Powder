@@ -1,0 +1,36 @@
+data_batio3-tetragonal
+_cell_length_a 3.99699909248777
+_cell_length_b 3.99699909248777
+_cell_length_c 4.03840938267916
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_IT_number 99
+_space_group_name_H-M_alt 'P 4 m m'
+_space_group_name_Hall 'P 4 -2'
+
+loop_
+_space_group_symop_operation_xyz
+x,y,z
+-y,x,z
+-x,-y,z
+y,-x,z
+-x,y,z
+y,x,z
+x,-y,z
+-y,-x,z
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_disorder_group
+Ba1 Ba 0 0 0 1 0.00615660661371519 Uiso .
+Ti1 Ti 0.5 0.5 0.522193279039417 1 0.00891755715769777 Uiso .
+O1 O 0.5 0.5 -0.08 1 0.04 Uiso .
+O2 O 0.5 0 0.47598298732761 1 0.0136186730545142 Uiso .

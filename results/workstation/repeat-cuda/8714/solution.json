@@ -1,0 +1,200 @@
+{
+  "method": "charge_flipping",
+  "space_group_correlation": 0.8586546426448104,
+  "peak_species_prior": [
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+  ],
+  "initial_rwp_percent": 15.44280471175842,
+  "first_fit_rwp_percent": 12.60274320629147,
+  "trials": [
+    {
+      "seed": 43,
+      "symmetry": 0.8586546426448104,
+      "flip_residual": 0.3817411128435969,
+      "selected_start": 3,
+      "peak_count": 28,
+      "accepted": true,
+      "initial_rwp_percent": 15.44280471175842,
+      "first_fit_rwp_percent": 12.60274320629147
+    }
+  ],
+  "accepted_seed": 43,
+  "molecular_fit": {
+    "edges": [
+      [
+        "O1",
+        "C13"
+      ],
+      [
+        "O1",
+        "C15"
+      ],
+      [
+        "O2",
+        "C13"
+      ],
+      [
+        "O2",
+        "C14"
+      ],
+      [
+        "O3",
+        "C16"
+      ],
+      [
+        "O4",
+        "C14"
+      ],
+      [
+        "O4",
+        "C18"
+      ],
+      [
+        "O5",
+        "C23"
+      ],
+      [
+        "O6",
+        "C12"
+      ],
+      [
+        "O7",
+        "C19"
+      ],
+      [
+        "O8",
+        "C20"
+      ],
+      [
+        "O9",
+        "C22"
+      ],
+      [
+        "O10",
+        "C17"
+      ],
+      [
+        "O11",
+        "C21"
+      ],
+      [
+        "C12",
+        "C13"
+      ],
+      [
+        "C12",
+        "C20"
+      ],
+      [
+        "C13",
+        "C23"
+      ],
+      [
+        "C14",
+        "C22"
+      ],
+      [
+        "C15",
+        "C17"
+      ],
+      [
+        "C15",
+        "C20"
+      ],
+      [
+        "C16",
+        "C18"
+      ],
+      [
+        "C16",
+        "C21"
+      ],
+      [
+        "C18",
+        "C19"
+      ],
+      [
+        "C21",
+        "C22"
+      ]
+    ],
+    "cycles": [
+      {
+        "riding": false,
+        "rwp_percent": 13.06561420265497,
+        "converged": true,
+        "at_bound": []
+      },
+      {
+        "riding": true,
+        "rwp_percent": 11.709597690702305,
+        "converged": true,
+        "at_bound": []
+      }
+    ],
+    "stereochemistry": {
+      "inverted": true,
+      "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+      "match": true
+    },
+    "final_stereo_match": true,
+    "riding_parents": {
+      "H1": "C12",
+      "H2": "C14",
+      "H3": "C15",
+      "H4": "C16",
+      "H5": "C17",
+      "H6": "C17",
+      "H7": "C18",
+      "H8": "C19",
+      "H9": "C19",
+      "H10": "C20",
+      "H11": "C21",
+      "H12": "C22",
+      "H13": "C23",
+      "H14": "C23",
+      "H15": "O5",
+      "H16": "O8",
+      "H17": "O11",
+      "H18": "O6",
+      "H19": "O9",
+      "H20": "O10",
+      "H21": "O7",
+      "H22": "O3"
+    }
+  },
+  "timings_seconds": {
+    "index": 1.7873636139556766,
+    "pawley": 0.8700631859246641,
+    "search_and_first_fit": 0.541885350132361,
+    "atomic_refinement_and_checks": 0.34426052984781563
+  },
+  "backend": "cuda",
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 9.002912929733013,
+  "pawley_converged": true,
+  "final_rwp_percent": 11.709597690702305,
+  "final_converged": true
+}

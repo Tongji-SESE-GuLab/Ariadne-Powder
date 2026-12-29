@@ -1,0 +1,298 @@
+{
+  "backend": "cuda",
+  "converged": true,
+  "points": 73308,
+  "stages": {
+    "calibration": {
+      "backend": "cuda",
+      "points": 18327,
+      "order": 256,
+      "cell_A_deg": [
+        5.4103,
+        5.4103,
+        5.4103,
+        90,
+        90,
+        90
+      ],
+      "space_group": "F m -3 m",
+      "sample": {
+        "dilation": 1.0,
+        "gauss": 0.0,
+        "lorentz": 0.0,
+        "strain_g": 0.0,
+        "strain_l": 0.0
+      },
+      "instrument": {
+        "t1": 1546999.4188347796,
+        "t0": -928.2119624256225,
+        "t2": -458.19808341941666,
+        "tb": 0.0,
+        "g0": 0.0,
+        "g1": 1035.4675742398035,
+        "g2": 0.0,
+        "l0": 0.0,
+        "l1": 162.67288726539803,
+        "l2": 0.0,
+        "left0": -151.4918896131763,
+        "left1": 491.1049677257488,
+        "right0": 601.3470023700073,
+        "right1": 409.96417714613784
+      },
+      "initial": {
+        "t0": 0.0,
+        "t1": 1545714.3291917949,
+        "t2": 0.0,
+        "g1": 1250.0,
+        "l1": 190.0,
+        "left0": 40.0,
+        "left1": 150.0,
+        "right0": 70.0,
+        "right1": 380.0
+      },
+      "parameters": {
+        "t0": -928.2119624256225,
+        "t1": 1546999.4188347796,
+        "t2": -458.19808341941666,
+        "g1": 1035.4675742398035,
+        "l1": 162.67288726539803,
+        "left0": -151.4918896131763,
+        "left1": 491.1049677257488,
+        "right0": 601.3470023700073,
+        "right1": 409.96417714613784
+      },
+      "conditional_esd": {
+        "t0": 11.549075339833761,
+        "t1": 14.550760314045759,
+        "t2": 4.908553423215671,
+        "g1": 6.6361734607688785,
+        "l1": 2.894017054592577,
+        "left0": 6.97409488812601,
+        "left1": 5.847955078249884,
+        "right0": 6.274951785905837,
+        "right1": 5.5475662098669885
+      },
+      "converged": true,
+      "message": "objective converged",
+      "rwp_percent": 8.631552693379863,
+      "weighted_sse": 45943.604237358486,
+      "at_bound": [],
+      "evaluations": 9,
+      "iteration_transfer_bytes": {
+        "geometry_and_tangents_to_device": 15200,
+        "normal_matrices_to_host": 20088
+      },
+      "time_unit": "HRPD_XYE_clock",
+      "data": "sh1.xye"
+    },
+    "instrument_only": {
+      "backend": "cuda",
+      "points": 18327,
+      "order": 256,
+      "cell_A_deg": [
+        5.411675702956401,
+        5.411675702956401,
+        5.411675702956401,
+        90,
+        90,
+        90
+      ],
+      "space_group": "F m -3 m",
+      "sample": {
+        "dilation": 1.0002542748011019,
+        "gauss": 0.0,
+        "lorentz": 0.0,
+        "strain_g": 0.0,
+        "strain_l": 0.0
+      },
+      "instrument": {
+        "t1": 1546999.4188347796,
+        "t0": -928.2119624256225,
+        "t2": -458.19808341941666,
+        "tb": 0.0,
+        "g0": 0.0,
+        "g1": 1035.4675742398035,
+        "g2": 0.0,
+        "l0": 0.0,
+        "l1": 162.67288726539803,
+        "l2": 0.0,
+        "left0": -151.4918896131763,
+        "left1": 491.1049677257488,
+        "right0": 601.3470023700073,
+        "right1": 409.96417714613784
+      },
+      "initial": {
+        "dilation": 1.0
+      },
+      "parameters": {
+        "dilation": 1.0002542748011019
+      },
+      "conditional_esd": {
+        "dilation": 6.669682891133968e-06
+      },
+      "converged": true,
+      "message": "objective converged",
+      "rwp_percent": 33.13547127787264,
+      "weighted_sse": 3335175.8563000867,
+      "at_bound": [],
+      "evaluations": 68,
+      "iteration_transfer_bytes": {
+        "geometry_and_tangents_to_device": 3040,
+        "normal_matrices_to_host": 16568
+      },
+      "time_unit": "HRPD_XYE_clock",
+      "data": "br1.xye"
+    },
+    "size": {
+      "backend": "cuda",
+      "points": 18327,
+      "order": 256,
+      "cell_A_deg": [
+        5.41167129581201,
+        5.41167129581201,
+        5.41167129581201,
+        90,
+        90,
+        90
+      ],
+      "space_group": "F m -3 m",
+      "sample": {
+        "dilation": 1.0002534602169952,
+        "gauss": 3405.7388070052443,
+        "lorentz": 2823.10390101192,
+        "strain_g": 0.0,
+        "strain_l": 0.0
+      },
+      "instrument": {
+        "t1": 1546999.4188347796,
+        "t0": -928.2119624256225,
+        "t2": -458.19808341941666,
+        "tb": 0.0,
+        "g0": 0.0,
+        "g1": 1035.4675742398035,
+        "g2": 0.0,
+        "l0": 0.0,
+        "l1": 162.67288726539803,
+        "l2": 0.0,
+        "left0": -151.4918896131763,
+        "left1": 491.1049677257488,
+        "right0": 601.3470023700073,
+        "right1": 409.96417714613784
+      },
+      "initial": {
+        "dilation": 1.0,
+        "gauss": 3000.0,
+        "lorentz": 3500.0
+      },
+      "parameters": {
+        "dilation": 1.0002534602169952,
+        "gauss": 3405.7388070052443,
+        "lorentz": 2823.10390101192
+      },
+      "conditional_esd": {
+        "dilation": 1.9702138697708733e-06,
+        "gauss": 16.011855609053146,
+        "lorentz": 11.01915315692529
+      },
+      "converged": true,
+      "message": "objective converged",
+      "rwp_percent": 4.873902435815794,
+      "weighted_sse": 72158.26748713451,
+      "at_bound": [],
+      "evaluations": 7,
+      "apparent_domain": {
+        "shape_factor": 0.9,
+        "method": "Scherrer, TCH FWHM",
+        "size_FWHM_per_d2": 5146.024795569613,
+        "median_nm": 27.044016298869018,
+        "reflection_range_nm": [
+          27.005749838967425,
+          27.047479363388486
+        ]
+      },
+      "iteration_transfer_bytes": {
+        "geometry_and_tangents_to_device": 6080,
+        "normal_matrices_to_host": 17352
+      },
+      "time_unit": "HRPD_XYE_clock",
+      "data": "br1.xye"
+    },
+    "size_strain": {
+      "backend": "cuda",
+      "points": 18327,
+      "order": 256,
+      "cell_A_deg": [
+        5.41167848155635,
+        5.41167848155635,
+        5.41167848155635,
+        90,
+        90,
+        90
+      ],
+      "space_group": "F m -3 m",
+      "sample": {
+        "dilation": 1.0002547883770492,
+        "gauss": 3403.1748833973775,
+        "lorentz": 2407.860472632086,
+        "strain_g": 0.0,
+        "strain_l": 546.030837419565
+      },
+      "instrument": {
+        "t1": 1546999.4188347796,
+        "t0": -928.2119624256225,
+        "t2": -458.19808341941666,
+        "tb": 0.0,
+        "g0": 0.0,
+        "g1": 1035.4675742398035,
+        "g2": 0.0,
+        "l0": 0.0,
+        "l1": 162.67288726539803,
+        "l2": 0.0,
+        "left0": -151.4918896131763,
+        "left1": 491.1049677257488,
+        "right0": 601.3470023700073,
+        "right1": 409.96417714613784
+      },
+      "initial": {
+        "dilation": 1.0,
+        "gauss": 3000.0,
+        "lorentz": 3000.0,
+        "strain_l": 300.0
+      },
+      "parameters": {
+        "dilation": 1.0002547883770492,
+        "gauss": 3403.1748833973775,
+        "lorentz": 2407.860472632086,
+        "strain_l": 546.030837419565
+      },
+      "conditional_esd": {
+        "dilation": 1.96382067027434e-06,
+        "gauss": 15.672050319381785,
+        "lorentz": 20.860982753949724,
+        "strain_l": 23.651402317885932
+      },
+      "converged": true,
+      "message": "objective converged",
+      "rwp_percent": 4.805241320222583,
+      "weighted_sse": 70139.52822261171,
+      "at_bound": [],
+      "evaluations": 7,
+      "apparent_domain": {
+        "shape_factor": 0.9,
+        "method": "Scherrer, TCH FWHM",
+        "size_FWHM_per_d2": 4853.7652712315585,
+        "median_nm": 28.67241627648098,
+        "reflection_range_nm": [
+          28.631845626281926,
+          28.67608786720554
+        ]
+      },
+      "iteration_transfer_bytes": {
+        "geometry_and_tangents_to_device": 7600,
+        "normal_matrices_to_host": 17768
+      },
+      "time_unit": "HRPD_XYE_clock",
+      "data": "br1.xye"
+    }
+  }
+}

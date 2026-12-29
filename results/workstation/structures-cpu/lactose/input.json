@@ -1,0 +1,109 @@
+{
+  "task": "solve",
+  "data": "x3lactos.xye",
+  "unit": "deg",
+  "instrument": "BNL-II.instprm",
+  "space_group": "P 21",
+  "peaks": {
+    "snr": 10.0,
+    "separation": 0.03
+  },
+  "index": {
+    "tolerance": 0.018,
+    "seed_count": 8
+  },
+  "range": [
+    3.0,
+    26.875
+  ],
+  "terms": 6,
+  "pawley": {
+    "cell_variables": [
+      "a",
+      "b",
+      "c",
+      "beta"
+    ],
+    "instrument_variables": {
+      "zero": [
+        -0.05,
+        0.05
+      ],
+      "X": [
+        -1.0,
+        4.0
+      ],
+      "Y": [
+        0.0,
+        35.0
+      ],
+      "W": [
+        0.005,
+        2.0
+      ],
+      "U": [
+        0.0,
+        120.0
+      ],
+      "V": [
+        -25.0,
+        10.0
+      ]
+    }
+  },
+  "solution": {
+    "method": "fragment",
+    "xyz": "lactose-noH.xyz",
+    "stages": [
+      13.0,
+      19.0
+    ],
+    "min_contact": 2.3,
+    "uiso": 0.04,
+    "search": {
+      "count": 131072,
+      "keep": 192,
+      "seed": 35,
+      "turns": [
+        180,
+        45,
+        45,
+        180
+      ],
+      "iterations": 55
+    },
+    "torsions": [
+      [
+        14,
+        15
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        1,
+        20
+      ]
+    ],
+    "solvent": [
+      "O"
+    ],
+    "sugar": {
+      "smiles": "C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@@H]([C@@H]([C@H]2O)O)O)CO)O)O)O)O",
+      "pubchem_cid": 84571,
+      "bond_sigma": 0.002,
+      "distance_13_sigma": 0.006,
+      "riding_cycles": 2
+    },
+    "protons": {
+      "kind": "water",
+      "length_A": 0.84,
+      "angle_deg": 104.5
+    }
+  }
+}

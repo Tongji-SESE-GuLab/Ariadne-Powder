@@ -1,0 +1,379 @@
+{
+  "method": "molecular_search",
+  "input_xyz": "rod.xyz",
+  "stages": [
+    26.0,
+    32.0
+  ],
+  "search": {
+    "seed": 432,
+    "iterations": 45,
+    "count": 131072,
+    "keep": 192,
+    "turns": [
+      40,
+      40,
+      180
+    ]
+  },
+  "torsions": [
+    [
+      4,
+      2
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "initial_rwp_percent": 15.488400328805362,
+  "first_stage_rwp_percent": 5.498109429202217,
+  "screen_payload": {
+    "h2d_bytes": 9437184,
+    "d2h_bytes": 3072,
+    "tiles": 6
+  },
+  "second_stage_rwp_percent": 6.38178676950157,
+  "full_profile_pose_rwp_percent": 6.602362875435147,
+  "pose": [
+    0.8657498177408479,
+    0.000382079797825884,
+    0.39467858243733644,
+    2.1343912132502214,
+    1.8342979455171011,
+    2.696768842805647,
+    -3.0678074772809536,
+    -0.11352911388372994,
+    1.4706530378749285
+  ],
+  "contacts": [
+    {
+      "first": "C3",
+      "second": "O15",
+      "operation": "-x,-y,z+1/2",
+      "translation": [
+        2,
+        0,
+        -1
+      ],
+      "distance_A": 3.34048294793033
+    },
+    {
+      "first": "C12",
+      "second": "O16",
+      "operation": "x,y,z",
+      "translation": [
+        1,
+        0,
+        0
+      ],
+      "distance_A": 3.440183435501095
+    },
+    {
+      "first": "C1",
+      "second": "N2",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.475307427337232
+    },
+    {
+      "first": "C1",
+      "second": "C4",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.5096207680021356
+    },
+    {
+      "first": "C1",
+      "second": "C3",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.524018365824034
+    },
+    {
+      "first": "C21",
+      "second": "C4",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "distance_A": 3.534062444878924
+    },
+    {
+      "first": "C20",
+      "second": "C4",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "distance_A": 3.5633466499066175
+    },
+    {
+      "first": "N2",
+      "second": "C21",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        -1,
+        0
+      ],
+      "distance_A": 3.584844071836565
+    },
+    {
+      "first": "C17",
+      "second": "C3",
+      "operation": "-x,-y,z+1/2",
+      "translation": [
+        1,
+        0,
+        0
+      ],
+      "distance_A": 3.593284316435783
+    }
+  ],
+  "molecular_fit": {
+    "edges": [
+      [
+        "C1",
+        "N2"
+      ],
+      [
+        "N2",
+        "C3"
+      ],
+      [
+        "N2",
+        "C4"
+      ],
+      [
+        "C4",
+        "C5"
+      ],
+      [
+        "C4",
+        "C21"
+      ],
+      [
+        "C5",
+        "C6"
+      ],
+      [
+        "C6",
+        "C7"
+      ],
+      [
+        "C7",
+        "C8"
+      ],
+      [
+        "C7",
+        "C20"
+      ],
+      [
+        "C8",
+        "C9"
+      ],
+      [
+        "C9",
+        "C10"
+      ],
+      [
+        "C10",
+        "C11"
+      ],
+      [
+        "C10",
+        "C19"
+      ],
+      [
+        "C11",
+        "C12"
+      ],
+      [
+        "C12",
+        "C13"
+      ],
+      [
+        "C13",
+        "C14"
+      ],
+      [
+        "C13",
+        "C18"
+      ],
+      [
+        "C14",
+        "O15"
+      ],
+      [
+        "C14",
+        "O16"
+      ],
+      [
+        "O16",
+        "C17"
+      ],
+      [
+        "C18",
+        "C19"
+      ],
+      [
+        "C20",
+        "C21"
+      ]
+    ],
+    "cycles": [
+      {
+        "riding": false,
+        "rwp_percent": 5.909897209925003,
+        "converged": true,
+        "at_bound": [
+          "C1.Uiso",
+          "N2.Uiso"
+        ]
+      },
+      {
+        "riding": true,
+        "rwp_percent": 5.429294101165237,
+        "converged": true,
+        "at_bound": []
+      },
+      {
+        "riding": true,
+        "rwp_percent": 5.4288654776684675,
+        "converged": true,
+        "at_bound": []
+      }
+    ],
+    "riding_parents": {
+      "H22": "C1",
+      "H23": "C1",
+      "H24": "C1",
+      "H25": "C3",
+      "H26": "C3",
+      "H27": "C3",
+      "H28": "C5",
+      "H29": "C6",
+      "H30": "C11",
+      "H31": "C12",
+      "H32": "C17",
+      "H33": "C17",
+      "H34": "C17",
+      "H35": "C18",
+      "H36": "C19",
+      "H37": "C20",
+      "H38": "C21"
+    }
+  },
+  "final_contacts": [
+    {
+      "first": "O15",
+      "second": "C3",
+      "operation": "-x,-y,z+1/2",
+      "translation": [
+        2,
+        0,
+        0
+      ],
+      "distance_A": 3.4196409306172164
+    },
+    {
+      "first": "O16",
+      "second": "C12",
+      "operation": "x,y,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.458406965170795
+    },
+    {
+      "first": "C1",
+      "second": "C4",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.5618247678435706
+    },
+    {
+      "first": "C3",
+      "second": "C17",
+      "operation": "-x,-y,z+1/2",
+      "translation": [
+        1,
+        0,
+        -1
+      ],
+      "distance_A": 3.561977023505192
+    },
+    {
+      "first": "C6",
+      "second": "C8",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.576758142460688
+    },
+    {
+      "first": "C17",
+      "second": "C12",
+      "operation": "x,y,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.585858947253511
+    },
+    {
+      "first": "O16",
+      "second": "C13",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        -1,
+        0
+      ],
+      "distance_A": 3.5949581146032985
+    }
+  ],
+  "timings_seconds": {
+    "index": 0.2392208711244166,
+    "pawley": 0.14591324096545577,
+    "search_and_first_fit": 0.5505696989130229,
+    "atomic_refinement_and_checks": 0.38253411115147173
+  },
+  "backend": "cuda",
+  "indexed_peaks": 18,
+  "pawley_rwp_percent": 5.0567930033708155,
+  "pawley_converged": true,
+  "final_rwp_percent": 5.4288654776684675,
+  "final_converged": true
+}

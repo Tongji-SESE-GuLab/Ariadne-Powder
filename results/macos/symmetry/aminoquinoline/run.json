@@ -1,0 +1,20 @@
+{
+  "candidate_count": 35,
+  "first_groups": [
+    "P 21 21 21"
+  ],
+  "first_cell": [
+    7.6531620175676505,
+    7.750405677480197,
+    12.740190460529618,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 10.376511374983238,
+  "config_file": "aminoquinoline.json"
+}

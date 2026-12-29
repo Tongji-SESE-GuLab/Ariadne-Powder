@@ -1,0 +1,69 @@
+{
+  "backend": "cpu",
+  "input_kind": "RMCProfile neutron interference",
+  "fq_title": "sf6_190k_fq.dat                          mutli by  0.2759",
+  "q_points": 1186,
+  "Q_range_A_inverse": [
+    0.71,
+    24.41037
+  ],
+  "low_q": "constant",
+  "r_points": 1500,
+  "r_range_A": [
+    0.0199999996,
+    30.0
+  ],
+  "bbar2_barn": 0.27593,
+  "number_density_A_minus3": 0.06859483480893888,
+  "window": "none",
+  "gr_title": "#sf6190k_all_rmc                          mutli by  0.2759",
+  "compare_points": 1176,
+  "compare_range_A": [
+    1.5,
+    25.0
+  ],
+  "measured_interval_only_l2": 0.17126666403993338,
+  "relative_l2": 0.15770440965420635,
+  "correlation": 0.9877093199123046,
+  "reference_zero_pair_intervals_A": [
+    [
+      0.0199999996,
+      1.39999998
+    ],
+    [
+      1.72000003,
+      2.03999996
+    ],
+    [
+      2.38000011,
+      2.5999999
+    ]
+  ],
+  "by_distance": [
+    {
+      "low_A": 1.5,
+      "high_A": 3.2,
+      "relative_l2": 0.18542263256359975,
+      "largest_error_r_A": 2.53999996
+    },
+    {
+      "low_A": 3.2,
+      "high_A": 6.0,
+      "relative_l2": 0.0015826592069512837,
+      "largest_error_r_A": 3.61999989
+    },
+    {
+      "low_A": 6.0,
+      "high_A": 12.0,
+      "relative_l2": 0.0005509166612223133,
+      "largest_error_r_A": 6.0
+    },
+    {
+      "low_A": 12.0,
+      "high_A": 25.0,
+      "relative_l2": 0.00011192129160442393,
+      "largest_error_r_A": 16.4400005
+    }
+  ],
+  "relative_l2_from_3p2_A": 0.0007900796991913155
+}

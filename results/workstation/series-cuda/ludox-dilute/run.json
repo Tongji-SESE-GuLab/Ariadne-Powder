@@ -1,0 +1,13 @@
+{
+  "points": 258,
+  "rwp_percent": 13.12544317192144,
+  "converged": true,
+  "evaluations": 7,
+  "at_bound": [],
+  "task": "saxs",
+  "version": "0.1.0",
+  "backend": "cuda",
+  "cpu_threads": 6,
+  "wall_seconds": 0.0218409588560462,
+  "config_file": "ludox-dilute.json"
+}

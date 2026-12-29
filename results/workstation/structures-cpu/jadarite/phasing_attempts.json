@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 43,
+    "symmetry": 0.7749030445550815,
+    "flip_residual": 0.27575337285661927,
+    "selected_start": 8,
+    "peak_count": 12,
+    "accepted": false,
+    "rejected": "insufficient independent maxima"
+  },
+  {
+    "seed": 116,
+    "symmetry": 0.7606233741699965,
+    "flip_residual": 0.2642586579746841,
+    "selected_start": 9,
+    "peak_count": 15,
+    "accepted": true,
+    "initial_rwp_percent": 18.135049813631852,
+    "first_fit_rwp_percent": 13.593738713654979,
+    "max_difference_sigma": 8.406066830019315,
+    "with_site_rwp_percent": 10.162541486029227
+  }
+]

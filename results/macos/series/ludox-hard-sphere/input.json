@@ -1,0 +1,14 @@
+{
+  "task": "saxs",
+  "data": "ludox.dat",
+  "model": "hard-sphere",
+  "radius_grid": [
+    20,
+    600,
+    512
+  ],
+  "optimizer": {
+    "median": 140,
+    "sigma": 0.1
+  }
+}

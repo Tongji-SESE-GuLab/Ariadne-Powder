@@ -1,0 +1,142 @@
+{
+  "task": "tof-pawley",
+  "cif": "../total/ceo2.cif",
+  "cell": [
+    5.4103,
+    5.4103,
+    5.4103,
+    90,
+    90,
+    90
+  ],
+  "terms": 6,
+  "time_unit": "HRPD_XYE_clock",
+  "packed": true,
+  "range": [
+    800000,
+    5000000
+  ],
+  "d_range": [
+    0.515,
+    3.24
+  ],
+  "order": 256,
+  "instrument": {
+    "t1": 1548018,
+    "g1": 1250,
+    "l1": 190,
+    "left0": 40,
+    "left1": 150,
+    "right0": 70,
+    "right1": 380
+  },
+  "calibration": {
+    "data": "sh1.xye",
+    "estimate_t1": true,
+    "variables": {
+      "t0": [
+        -3000,
+        3000
+      ],
+      "t1": [
+        1530000,
+        1560000
+      ],
+      "t2": [
+        -1500,
+        1500
+      ],
+      "g1": [
+        200,
+        2500
+      ],
+      "l1": [
+        0,
+        1000
+      ],
+      "left0": [
+        -300,
+        1000
+      ],
+      "left1": [
+        -300,
+        1800
+      ],
+      "right0": [
+        -300,
+        1800
+      ],
+      "right1": [
+        -300,
+        2500
+      ]
+    }
+  },
+  "specimens": {
+    "instrument_only": {
+      "data": "br1.xye",
+      "variables": {
+        "dilation": [
+          0.99,
+          1.01
+        ]
+      },
+      "optimizer": {
+        "iterations": 150
+      }
+    },
+    "size": {
+      "data": "br1.xye",
+      "sample": {
+        "gauss": 3000,
+        "lorentz": 3500
+      },
+      "variables": {
+        "dilation": [
+          0.99,
+          1.01
+        ],
+        "gauss": [
+          0,
+          15000
+        ],
+        "lorentz": [
+          0,
+          15000
+        ]
+      },
+      "optimizer": {
+        "scherrer_k": 0.9
+      }
+    },
+    "size_strain": {
+      "data": "br1.xye",
+      "sample": {
+        "gauss": 3000,
+        "lorentz": 3000,
+        "strain_l": 300
+      },
+      "variables": {
+        "dilation": [
+          0.99,
+          1.01
+        ],
+        "gauss": [
+          0,
+          15000
+        ],
+        "lorentz": [
+          0,
+          15000
+        ],
+        "strain_l": [
+          0,
+          10000
+        ]
+      },
+      "optimizer": {
+        "scherrer_k": 0.9
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "data": "../structure/cime.xdd",
+  "instrument": {
+    "wavelength": 1.52904,
+    "U": 5,
+    "V": 0,
+    "W": 2.5,
+    "X": 1,
+    "Y": 2,
+    "shl": 0.02,
+    "polarization": 0.5
+  },
+  "index_range": [
+    8,
+    84.99000000000001
+  ],
+  "peaks": {
+    "snr": 7,
+    "separation": 0.12,
+    "smoothing": 1.5
+  },
+  "index": {
+    "tolerance": 0.04,
+    "seed_count": 8,
+    "max_norm": 5,
+    "lengths": [
+      3,
+      26
+    ],
+    "volumes": [
+      50,
+      3500
+    ],
+    "recall_beta": 3.0,
+    "molecular_crystal": {
+      "formula": {
+        "C": 10,
+        "H": 16,
+        "N": 6,
+        "S": 1
+      },
+      "density_g_cm3": [
+        1.0,
+        1.9
+      ],
+      "zprime": 1
+    }
+  },
+  "task": "index",
+  "systems": [
+    "monoclinic"
+  ]
+}

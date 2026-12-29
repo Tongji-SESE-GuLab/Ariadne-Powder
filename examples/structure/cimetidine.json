@@ -1,0 +1,150 @@
+{
+  "task": "solve",
+  "data": "cime.xdd",
+  "space_group": "P 1 21/a 1",
+  "instrument": {
+    "wavelength": 1.52904,
+    "U": 5,
+    "V": 0,
+    "W": 2.5,
+    "X": 1,
+    "Y": 2,
+    "shl": 0.02,
+    "polarization": 0.5
+  },
+  "range": [
+    8.01,
+    84.99
+  ],
+  "terms": 10,
+  "index_range": [
+    8,
+    84.99000000000001
+  ],
+  "peaks": {
+    "snr": 7,
+    "separation": 0.12,
+    "smoothing": 1.5
+  },
+  "index": {
+    "tolerance": 0.04,
+    "seed_count": 8,
+    "max_norm": 5,
+    "lengths": [
+      3,
+      26
+    ],
+    "volumes": [
+      50,
+      3500
+    ]
+  },
+  "pawley": {
+    "cell_variables": [
+      "a",
+      "b",
+      "c",
+      "beta"
+    ],
+    "instrument_variables": {
+      "zero": [
+        -0.15,
+        0.15
+      ],
+      "U": [
+        0,
+        100.0
+      ],
+      "V": [
+        -80.0,
+        80.0
+      ],
+      "W": [
+        0.01,
+        55.0
+      ],
+      "X": [
+        0,
+        25.0
+      ],
+      "Y": [
+        0,
+        35.0
+      ]
+    }
+  },
+  "solution": {
+    "method": "fragment",
+    "xyz": "cimetidine.xyz",
+    "stages": [
+      34.0,
+      52.0
+    ],
+    "uiso": 0.04,
+    "min_contact": 2.58,
+    "torsions": [
+      [
+        12,
+        16
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        7
+      ]
+    ],
+    "density_anchor": {
+      "spacing": 0.4,
+      "flipping": {
+        "cycles": 500,
+        "starts": 24,
+        "threshold": 0.12,
+        "ceiling": 16,
+        "count": 28,
+        "separation": 0.97,
+        "seed": 137
+      },
+      "scan": {
+        "anchor": 8,
+        "beam": 192,
+        "angles": 24,
+        "samples": 32
+      }
+    },
+    "search": {
+      "keep": 16,
+      "iterations": 60
+    },
+    "second_keep": 6,
+    "final_keep": 3,
+    "molecule": {
+      "smiles": "Cc1[nH]cnc1CSCCNC(=NC#N)NC",
+      "bond_sigma": 0.001,
+      "distance_13_sigma": 0.003,
+      "riding_cycles": 2
+    }
+  }
+}

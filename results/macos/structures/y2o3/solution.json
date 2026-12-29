@@ -1,0 +1,303 @@
+{
+  "method": "site_search",
+  "heavy_sample_count": 2048,
+  "best_heavy_screen_rwp_percent": 29.38758842506706,
+  "branches": [
+    {
+      "branch": 0,
+      "converged": true,
+      "heavy_fit_rwp_percent": 29.38758458496697,
+      "heavy_parameters": {
+        "Y2.x": 0.5295809241441004
+      },
+      "screen_rwp_percent": 24.356576860918942
+    },
+    {
+      "branch": 1,
+      "converged": true,
+      "heavy_fit_rwp_percent": 29.387584584966675,
+      "heavy_parameters": {
+        "Y2.x": 0.9704190775517871
+      },
+      "screen_rwp_percent": 7.818487875351524
+    }
+  ],
+  "light_sample_count_per_branch": 32768,
+  "free_parameters": [
+    "Y2.x",
+    "O1.x",
+    "O1.y",
+    "O1.z"
+  ],
+  "trials": [
+    {
+      "screen_rwp_percent": 7.818487875351524,
+      "branch": 1,
+      "fit_rwp_percent": 4.976761775367002,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 7.966893259366656,
+      "branch": 1,
+      "fit_rwp_percent": 4.976761775367388,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 7.977686993556906,
+      "branch": 1,
+      "fit_rwp_percent": 4.976761775367281,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 8.034392211283786,
+      "branch": 1,
+      "fit_rwp_percent": 4.976761775367933,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 8.169784575922241,
+      "branch": 1,
+      "fit_rwp_percent": 4.976761775367751,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "screen_rwp_percent": 8.264721934448927,
+      "branch": 1,
+      "fit_rwp_percent": 4.976761775368424,
+      "converged": true,
+      "accepted": true,
+      "fit_message": "`ftol` termination condition is satisfied."
+    }
+  ],
+  "chosen_branch": 1,
+  "first_fit_rwp_percent": 4.976761775367002,
+  "coordination_pass": true,
+  "coordination": [
+    {
+      "site": "Y1",
+      "coordination_number": 6,
+      "contacts": [
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,-y,-z+1/2",
+          "image": [
+            0,
+            1,
+            0
+          ],
+          "xyz": [
+            0.34801654179949376,
+            0.11932944477346752,
+            0.10917919655000802
+          ],
+          "distance_A": 2.286893675914578
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-z+1/2,x,-y",
+          "image": [
+            0,
+            0,
+            1
+          ],
+          "xyz": [
+            0.10917919655000802,
+            0.34801654179949376,
+            0.11932944477346752
+          ],
+          "distance_A": 2.286893675914578
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-y,-z+1/2,x",
+          "image": [
+            1,
+            0,
+            0
+          ],
+          "xyz": [
+            0.11932944477346752,
+            0.10917919655000802,
+            0.34801654179949376
+          ],
+          "distance_A": 2.286893675914578
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-x+1/2,y+1/2,z",
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "xyz": [
+            0.15198345820050624,
+            0.3806705552265326,
+            0.390820803449992
+          ],
+          "distance_A": 2.2868936759145786
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "z,-x+1/2,y+1/2",
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "xyz": [
+            0.390820803449992,
+            0.15198345820050624,
+            0.3806705552265326
+          ],
+          "distance_A": 2.2868936759145786
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "y+1/2,z,-x+1/2",
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "xyz": [
+            0.3806705552265326,
+            0.390820803449992,
+            0.15198345820050624
+          ],
+          "distance_A": 2.2868936759145786
+        }
+      ]
+    },
+    {
+      "site": "Y2",
+      "coordination_number": 6,
+      "contacts": [
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-y,z+1/2,-x+1/2",
+          "image": [
+            2,
+            -1,
+            0
+          ],
+          "xyz": [
+            1.1193294447734674,
+            -0.10917919655000796,
+            0.15198345820050624
+          ],
+          "distance_A": 2.238998923529879
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-y,-z+1/2,x",
+          "image": [
+            2,
+            0,
+            0
+          ],
+          "xyz": [
+            1.1193294447734674,
+            0.10917919655000802,
+            0.34801654179949376
+          ],
+          "distance_A": 2.2389989235298793
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "z+1/2,-x+1/2,-y",
+          "image": [
+            0,
+            0,
+            1
+          ],
+          "xyz": [
+            0.890820803449992,
+            0.15198345820050624,
+            0.11932944477346752
+          ],
+          "distance_A": 2.2755154682312058
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "z+1/2,x+1/2,y+1/2",
+          "image": [
+            0,
+            -1,
+            -1
+          ],
+          "xyz": [
+            0.890820803449992,
+            -0.15198345820050618,
+            0.3806705552265326
+          ],
+          "distance_A": 2.275515468231206
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x+1/2,y,-z+1/2",
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "xyz": [
+            0.8480165417994938,
+            -0.11932944477346752,
+            0.10917919655000802
+          ],
+          "distance_A": 2.3314405144337766
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x+1/2,-y,z",
+          "image": [
+            0,
+            1,
+            0
+          ],
+          "xyz": [
+            0.8480165417994938,
+            0.11932944477346752,
+            0.390820803449992
+          ],
+          "distance_A": 2.3314405144337766
+        }
+      ]
+    }
+  ],
+  "timings_seconds": {
+    "index": 0.010986457986291498,
+    "pawley": 0.21104533300967887,
+    "search_and_first_fit": 1.0522040420037229,
+    "atomic_refinement_and_checks": 0.0034374999813735485
+  },
+  "backend": "cpu",
+  "indexed_peaks": 25,
+  "pawley_rwp_percent": 3.7707560050559454,
+  "pawley_converged": true,
+  "final_rwp_percent": 3.9223715127028007,
+  "final_converged": true
+}

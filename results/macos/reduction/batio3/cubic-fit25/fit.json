@@ -1,0 +1,366 @@
+{
+  "backend": "cpu",
+  "optimizer": "projected_nnls_lm",
+  "parameters": {
+    "measured.BaTiO3.cell.a": 4.0095921808038675,
+    "measured.BaTiO3.Ba1.Uiso": 0.0036808303611206954,
+    "measured.BaTiO3.Ti1.Uiso": 0.007421372665096721,
+    "measured.BaTiO3.O1.Uiso": 0.01914628704294131,
+    "measured.BaTiO3.pdf.qdamp": 0.043636268892047476,
+    "measured.BaTiO3.pdf.qbroad": 0.05409526402015796,
+    "measured.BaTiO3.pdf.delta2": 1.2801207530921066
+  },
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 14,
+  "at_bound": [],
+  "datasets": {
+    "measured": {
+      "Rw_percent": 13.334099343620789,
+      "phases": {
+        "BaTiO3": {
+          "amplitude": 0.15263507583416064,
+          "active": true,
+          "parameters": {
+            "cell.a": 4.0095921808038675,
+            "Ba1.Uiso": 0.0036808303611206954,
+            "Ti1.Uiso": 0.007421372665096721,
+            "O1.Uiso": 0.01914628704294131,
+            "pdf.qdamp": 0.043636268892047476,
+            "pdf.qbroad": 0.05409526402015796,
+            "pdf.delta2": 1.2801207530921066
+          },
+          "radiation": "xray",
+          "Q_range_A_inverse": [
+            0.0,
+            26
+          ],
+          "pair_rows": 1195,
+          "cell_A_deg": [
+            4.0095921808038675,
+            4.0095921808038675,
+            4.0095921808038675,
+            90.0,
+            90.0,
+            90.0
+          ],
+          "space_group": "P m -3 m",
+          "coordination": [
+            {
+              "site": "Ba1",
+              "coordination_number": 12,
+              "contacts": [
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "x,y,z",
+                  "image": [
+                    -1,
+                    -1,
+                    0
+                  ],
+                  "xyz": [
+                    -0.5,
+                    -0.5,
+                    0.0
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "x,y,z",
+                  "image": [
+                    -1,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    -0.5,
+                    0.5,
+                    0.0
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "x,y,z",
+                  "image": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "xyz": [
+                    0.5,
+                    -0.5,
+                    0.0
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "x,y,z",
+                  "image": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    0.5,
+                    0.5,
+                    0.0
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "z,x,y",
+                  "image": [
+                    0,
+                    -1,
+                    -1
+                  ],
+                  "xyz": [
+                    0.0,
+                    -0.5,
+                    -0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "z,x,y",
+                  "image": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "xyz": [
+                    0.0,
+                    -0.5,
+                    0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "z,x,y",
+                  "image": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "xyz": [
+                    0.0,
+                    0.5,
+                    -0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "z,x,y",
+                  "image": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    0.0,
+                    0.5,
+                    0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "-x,z,y",
+                  "image": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "xyz": [
+                    -0.5,
+                    0.0,
+                    -0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "-x,z,y",
+                  "image": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    -0.5,
+                    0.0,
+                    0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "-x,z,y",
+                  "image": [
+                    1,
+                    0,
+                    -1
+                  ],
+                  "xyz": [
+                    0.5,
+                    0.0,
+                    -0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "-x,z,y",
+                  "image": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    0.5,
+                    0.0,
+                    0.5
+                  ],
+                  "distance_A": 2.835209820838972
+                }
+              ]
+            },
+            {
+              "site": "Ti1",
+              "coordination_number": 6,
+              "contacts": [
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "x,y,z",
+                  "image": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    0.5,
+                    0.5,
+                    0.0
+                  ],
+                  "distance_A": 2.0047960904019337
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "x,y,z",
+                  "image": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "xyz": [
+                    0.5,
+                    0.5,
+                    1.0
+                  ],
+                  "distance_A": 2.0047960904019337
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "z,x,y",
+                  "image": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    0.0,
+                    0.5,
+                    0.5
+                  ],
+                  "distance_A": 2.0047960904019337
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "z,x,y",
+                  "image": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    1.0,
+                    0.5,
+                    0.5
+                  ],
+                  "distance_A": 2.0047960904019337
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "-x,z,y",
+                  "image": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "xyz": [
+                    0.5,
+                    0.0,
+                    0.5
+                  ],
+                  "distance_A": 2.0047960904019337
+                },
+                {
+                  "label": "O1",
+                  "element": "O",
+                  "operation": "-x,z,y",
+                  "image": [
+                    1,
+                    1,
+                    0
+                  ],
+                  "xyz": [
+                    0.5,
+                    1.0,
+                    0.5
+                  ],
+                  "distance_A": 2.0047960904019337
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "weight": 1.0,
+      "weighting": "unit",
+      "points": 2346,
+      "r_range_A": [
+        1.55,
+        25.0
+      ]
+    }
+  },
+  "inactive_variables": [],
+  "points": 2346,
+  "amplitude_convention": "nonnegative coefficients of phase G(r) curves",
+  "gram_bytes_to_host_per_evaluation": 0,
+  "Rw_percent": 13.334099343620789
+}

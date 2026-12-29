@@ -1,0 +1,50 @@
+{
+  "task": "pdf-fit",
+  "model": "pairs",
+  "cif": "cdse.cif",
+  "data": "CdSe-3nm.gr",
+  "range": [
+    1.7,
+    44.98
+  ],
+  "pdf": {
+    "radiation": "xray",
+    "qmin": 0.3,
+    "qmax": 14,
+    "qdamp": 0.04906117625333832,
+    "diameter": 25.0
+  },
+  "variables": {
+    "cell.a": [
+      4.1,
+      4.5
+    ],
+    "cell.c": [
+      6.7,
+      7.4
+    ],
+    "Se1.z": [
+      0.34,
+      0.41
+    ],
+    "Cd1.Uiso": [
+      0.001,
+      0.12
+    ],
+    "Se1.Uiso": [
+      0.001,
+      0.12
+    ],
+    "pdf.delta2": [
+      0,
+      5.8
+    ],
+    "pdf.diameter": [
+      10,
+      80
+    ]
+  },
+  "coordination": {
+    "Cd-Se": 3.1
+  }
+}

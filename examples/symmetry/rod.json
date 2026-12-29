@@ -1,0 +1,55 @@
+{
+  "data": "../structure/d8_00796.raw",
+  "instrument": {
+    "wavelength": 1.540596,
+    "U": 12,
+    "V": 0.0,
+    "W": 21,
+    "X": 3,
+    "Y": 0,
+    "shl": 0.058,
+    "polarization": 0.556
+  },
+  "index_range": [
+    7,
+    34
+  ],
+  "peaks": {
+    "snr": 4,
+    "separation": 0.18,
+    "smoothing": 1.5
+  },
+  "index": {
+    "tolerance": 0.075,
+    "seed_count": 10,
+    "max_norm": 16,
+    "lengths": [
+      4,
+      40
+    ],
+    "volumes": [
+      1050,
+      2150
+    ],
+    "score_norm": 102,
+    "max_peaks": 18,
+    "recall_beta": 3.0,
+    "molecular_crystal": {
+      "formula": {
+        "C": 18,
+        "N": 1,
+        "H": 17,
+        "O": 2
+      },
+      "density_g_cm3": [
+        1.0,
+        1.9
+      ],
+      "zprime": 1
+    }
+  },
+  "task": "index",
+  "systems": [
+    "orthorhombic"
+  ]
+}

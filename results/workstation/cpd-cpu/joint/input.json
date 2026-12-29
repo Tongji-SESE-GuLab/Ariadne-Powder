@@ -1,0 +1,163 @@
+{
+  "task": "refine-joint",
+  "cif": "from-xray.cif",
+  "variables": {
+    "Pb1.Uiso": [
+      0.0,
+      0.06
+    ],
+    "S1.Uiso": [
+      0.0,
+      0.06
+    ],
+    "O1.Uiso": {
+      "lower": 0.0,
+      "upper": 0.06,
+      "ties": {
+        "O2.Uiso": 1.0,
+        "O3.Uiso": 1.0
+      }
+    },
+    "Pb1.x": [
+      0.26225255,
+      0.36225255
+    ],
+    "Pb1.y": [
+      0.61738855,
+      0.71738855
+    ],
+    "S1.x": [
+      0.3865287,
+      0.4865287
+    ],
+    "S1.y": [
+      0.1344168,
+      0.2344168
+    ],
+    "O1.x": [
+      0.26269931,
+      0.36269931
+    ],
+    "O1.y": [
+      -0.01098861,
+      0.08901139
+    ],
+    "O2.x": [
+      0.54315366,
+      0.64315366
+    ],
+    "O2.y": [
+      0.04417143,
+      0.14417143
+    ],
+    "O3.x": [
+      0.37195858,
+      0.47195858
+    ],
+    "O3.y": [
+      0.26230098,
+      0.36230098
+    ],
+    "O3.z": [
+      0.42211871,
+      0.52211871
+    ]
+  },
+  "datasets": [
+    {
+      "name": "xray",
+      "data": "../structure/Pbso4.raw",
+      "range": [
+        15,
+        100
+      ],
+      "terms": 8,
+      "instrument": {
+        "wavelength": 1.540598,
+        "U": 0.09079035762498647,
+        "V": -0.5764709371704525,
+        "W": 3.605421010785383,
+        "X": 4.0699321545891,
+        "Y": 7.038256431044618,
+        "Z": 0.0,
+        "zero": -0.016029682629355727,
+        "shl": 0.05,
+        "polarization": 0.55,
+        "azimuth": 0.0,
+        "size_um": null,
+        "microstrain": 0.0,
+        "radiation": "xray",
+        "wavelength2": 1.544426,
+        "ratio": 0.514,
+        "md": 1.0,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "anomalous": true,
+        "full_tails": false,
+        "axial_rule": "integral",
+        "displacement_mm": 0.0,
+        "radius_mm": 200.5,
+        "variable_slit": false
+      },
+      "variables": {
+        "instrument.zero": [
+          -0.3,
+          0.3
+        ]
+      }
+    },
+    {
+      "name": "neutron",
+      "data": "PBSO4.CWN",
+      "unit": "cdeg",
+      "terms": 6,
+      "cell": [
+        8.464753304640606,
+        6.947021258160566,
+        5.388073766921501,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "instrument": {
+        "wavelength": 1.909,
+        "U": 260.14166864415915,
+        "V": -792.9238027896299,
+        "W": 709.4534927298265,
+        "X": 6.83882198419438,
+        "Y": 5.655193261192248,
+        "Z": 0.0,
+        "zero": -0.1406579085472777,
+        "shl": 0.003,
+        "polarization": 0.5,
+        "azimuth": 0.0,
+        "size_um": null,
+        "microstrain": 0.0,
+        "radiation": "neutron",
+        "wavelength2": null,
+        "ratio": 0.5,
+        "md": 1.0,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "anomalous": true,
+        "full_tails": false,
+        "axial_rule": "integral",
+        "displacement_mm": 0.0,
+        "radius_mm": 200.0,
+        "variable_slit": false
+      },
+      "variables": {
+        "instrument.zero": [
+          -0.3,
+          0.3
+        ]
+      }
+    }
+  ]
+}

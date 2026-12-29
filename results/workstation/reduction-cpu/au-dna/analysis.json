@@ -1,0 +1,30 @@
+{
+  "backend": "cpu",
+  "mode": "sas",
+  "table": null,
+  "q_points": 77,
+  "r_points": 4901,
+  "Q_range_A_inverse": [
+    0.010400000000000001,
+    0.0712
+  ],
+  "Qinst_sampled_A_inverse": 0.07440000000000001,
+  "Qstep_A_inverse": 0.0008,
+  "Qmeasured_A_inverse": [
+    0.0024,
+    0.192
+  ],
+  "low_Q_constant_points": 0,
+  "R_nyquist_A": 3926.990816987241,
+  "r_above_nyquist_points": 1074,
+  "polynomial_degree_F": 4.901564810576061,
+  "rpoly_A": 240.605,
+  "window": "none",
+  "transform": "fft",
+  "fft_length": 32768,
+  "transform_dq": 0.0006283185307179586,
+  "backgrounds": 0,
+  "composition": null,
+  "scale": 1.15747583522542,
+  "transfer": {}
+}

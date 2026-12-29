@@ -1,0 +1,30 @@
+{
+  "data": "../structure/11bmb_8716.fxye",
+  "unit": "cdeg",
+  "instrument": "../structure/11bmb_8716.prm",
+  "peaks": {
+    "snr": 10.0,
+    "separation": 0.012
+  },
+  "index": {
+    "tolerance": 0.004,
+    "seed_count": 6,
+    "recall_beta": 3.0,
+    "molecular_crystal": {
+      "formula": {
+        "C": 12,
+        "H": 22,
+        "O": 11
+      },
+      "density_g_cm3": [
+        1.0,
+        1.9
+      ],
+      "zprime": 1
+    }
+  },
+  "task": "index",
+  "systems": [
+    "monoclinic"
+  ]
+}

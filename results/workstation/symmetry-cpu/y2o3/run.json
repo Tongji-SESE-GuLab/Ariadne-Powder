@@ -1,0 +1,20 @@
+{
+  "candidate_count": 51,
+  "first_groups": [
+    "I a -3"
+  ],
+  "first_cell": [
+    10.6035258876738,
+    10.6035258876738,
+    10.6035258876738,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.17409519897773862,
+  "config_file": "y2o3.json"
+}

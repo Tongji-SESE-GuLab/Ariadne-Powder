@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>PowderCore · 粉末衍射与总散射</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<header>
+ <div class="mast">
+ <div class="brand"><svg viewBox="0 0 60 33" aria-hidden="true"><path d="M0 29H9l2-9 2 9h4l3-22 3 22h4l2-14 3 14h8L44 2l3 27h5l1.8-6 2.2 6h4" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" fill="none"/></svg>PowderCore <span>0.1.0</span></div>
+ <div class="status"><i></i> 公开实测数据 <b> / </b> CPU &amp; CUDA</div>
+ <!-- header-links --><div class="header-links"><a href="#verification">核验记录 ↗</a><a href="../README.md">运行说明 ↗</a></div><!-- /header-links -->
+ </div>
+</header>
+<main>
+ <section class="intro">
+  <h1>粉末衍射与总散射</h1>
+  <p>从原始峰位到晶体结构，从散射强度到原子对分布函数。</p>
+ </section>
+ <nav id="groups" aria-label="分析类别"></nav>
+ <div class="context" id="context"></div>
+ <div class="layout">
+ <aside aria-label="选择数据">
+  <div class="small">样品与模型</div>
+  <div id="samples"></div>
+  <select id="mobileSamples" aria-label="样品与模型"></select>
+ </aside>
+ <section class="workspace">
+  <div class="paper">
+   <div class="topline"><div><div class="small" id="method"></div><h2 id="title"></h2></div><div class="metric"><span id="metricLabel"></span><strong id="score"></strong></div></div>
+   <div id="facts"></div>
+   <label id="comparison" hidden>计算与差值使用的模型<select id="controlModel"></select></label>
+   <div class="plotbar">
+    <div id="legend" aria-label="显示或隐藏曲线"></div>
+    <div class="controls"><button id="zoom" title="放大中间一半区间">放大</button><button id="reset" title="显示全部数据">全谱</button></div>
+   </div>
+   <div class="figure"><canvas id="chart" tabindex="0" aria-label="可交互实验和计算谱图"></canvas>
+    <div id="cursor"></div><div id="band"></div><div id="tooltip"></div>
+   </div>
+   <div class="caption"><div id="range"></div><div>拖选放大 · 双击还原 · 差值独立纵轴</div></div>
+  </div>
+  <div id="trend" class="paper" hidden><h3>Mn–O 键长极差 <span>Å</span></h3><div id="trendPlot"></div></div>
+  <div class="bottom">
+   <div class="paper note">
+    <h3 id="noteTitle">结构判据</h3><p id="note"></p><p id="bounds" hidden></p>
+    <dl id="detail"></dl>
+    <div id="files"></div>
+   </div>
+   <div class="paper geometry" id="geomPanel" hidden>
+    <div class="modelhead"><h3 id="geomTitle"></h3><button id="turnback">归位</button></div>
+    <canvas id="atoms" tabindex="0" aria-label="拖动或使用方向键旋转原子结构"></canvas>
+    <div class="caption"><div id="elements"></div><span>拖动旋转</span></div>
+   </div>
+  </div>
+  <p class="source">主图取自 Mac CPU。点击图例可显示或隐藏曲线，原始精度数据见 CSV。补氢采用几何模型，分子视图按成键距离连线，配位视图包含周期像。</p>
+ </section>
+ </div>
+ <!-- verification --><section id="verification">
+ <div class="small">NUMERICAL VALIDATION</div>
+ <h2>实测核验</h2>
+ <div id="totals"></div>
+ <p>九种材料的十条实测谱给定空间群和化学先验，从峰位搜索晶胞。每份终解经 ASE 和 Gemmi 展开，再由 CIF、峰形和背景重算全谱。解后用外部坐标核对完整晶胞中的非氢位点。乳糖和蔗糖各保留两套参考，水氧替换的影响见「坐标对照」。</p>
+ <div class="links"><a href="powder.csv">粉末明细</a><a href="coordinates.csv">坐标对照</a><a href="coordinate_detail.json">逐位点偏差</a><a href="scattering.csv">散射明细</a><a href="profiles.csv">全部谱图</a><a href="cross_backend.csv">跨平台差异</a><a href="audit.json">审计 JSON</a></div>
+ <h3>外部程序与计时</h3>
+ <p>每项与同一台机器上的参考程序比较。热精修从相同初值开始，含建模一列还计入计算计划准备，GSAS-II 两端均计入 GPX 读取。分段计时采用各项中位数。17 参数移动峰形的原程序未收敛，表中保留回算误差。</p>
+ <div class="scroll"><table><thead><tr><th>平台</th><th>对照</th><th>样品</th><th>原程序 / ms</th><th>本引擎 / ms</th><th>热精修</th><th>含建模</th><th>同参回算 L₂</th></tr></thead><tbody id="references"></tbody></table></div>
+ <div class="links"><a href="references.csv">计时明细</a><a href="workstation/gsas/summary.json">GSAS-II 记录</a><a href="workstation/pdffit/summary.json">PDFfit2 记录</a><a href="macos/tests/pytest.log">Mac 测试</a><a href="workstation/tests/pytest.log">工作站测试</a></div>
+ <p>TOPAS 接口支持数值结构块、导出谱线和本地 TC 调用，当前对测数据来自 GSAS-II 与 PDFfit2。工作站为 i7-12700H 与 RTX 3070 Ti Laptop，Mac 为 Apple M5。</p>
+ </section>
+<!-- /verification -->
+</main>
+<footer>PowderCore <span>实验数据与处理记录 · 2026-12-29</span><a href="#">回到顶部 ↑</a></footer>
+<script type="application/json" id="dataset">{{MODEL}}</script>
+<script>{{SCRIPT}}</script>
+</body></html>

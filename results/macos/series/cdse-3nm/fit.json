@@ -1,0 +1,129 @@
+{
+  "backend": "cpu",
+  "radiation": "xray",
+  "points": 3831,
+  "parameters": {
+    "amplitude": 0.7711004149138738,
+    "cell.a": 4.299577452712677,
+    "cell.c": 7.009651831954937,
+    "Se1.z": 0.37728168940868073,
+    "Cd1.Uiso": 0.05203861049579749,
+    "Se1.Uiso": 0.015224380202454936,
+    "pdf.delta2": 5.721847815329205,
+    "pdf.diameter": 30.32034362675871
+  },
+  "weighted_sse": 39.47319089673083,
+  "Rw_percent": 27.476486565176472,
+  "evaluations": 20,
+  "converged": true,
+  "message": "objective converged",
+  "space_group": "P 63 m c",
+  "conditional_esd": {
+    "amplitude": 0.006237142958645102,
+    "cell.a": 0.0010770238607489657,
+    "cell.c": 0.0027492995253963603,
+    "Se1.z": 0.000576854855115953,
+    "Cd1.Uiso": 0.0013115502377190405,
+    "Se1.Uiso": 0.000499446431157749,
+    "pdf.delta2": 0.031947129847915964,
+    "pdf.diameter": 0.3423585026570048
+  },
+  "weighting": "unit",
+  "at_bound": [],
+  "r_range_A": [
+    1.7,
+    40.0
+  ],
+  "Q_range_A_inverse": [
+    0.3,
+    14
+  ],
+  "optimizer": "native_lm",
+  "termination": "sine",
+  "cell_A_deg": [
+    4.299577452712677,
+    4.299577452712677,
+    7.009651831954937,
+    90.0,
+    90.0,
+    120.0
+  ],
+  "pair_rows": 3929,
+  "fixed_pdf": {
+    "qdamp": 0.04906117625333833,
+    "qbroad": 0.0
+  },
+  "model": "symmetry_pair_sum",
+  "coordination": [
+    {
+      "site": "Cd1",
+      "coordination_number": 4,
+      "contacts": [
+        {
+          "label": "Se1",
+          "element": "Se",
+          "operation": "x-y,x,z+1/2",
+          "image": [
+            1,
+            0,
+            -1
+          ],
+          "xyz": [
+            0.6666666666666665,
+            0.3333333333333333,
+            -0.12271831059131921
+          ],
+          "distance_A": 2.627182494718694
+        },
+        {
+          "label": "Se1",
+          "element": "Se",
+          "operation": "x-y,x,z+1/2",
+          "image": [
+            1,
+            1,
+            -1
+          ],
+          "xyz": [
+            0.6666666666666665,
+            1.3333333333333333,
+            -0.12271831059131921
+          ],
+          "distance_A": 2.6271824947186944
+        },
+        {
+          "label": "Se1",
+          "element": "Se",
+          "operation": "x-y,x,z+1/2",
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "xyz": [
+            -0.3333333333333334,
+            0.3333333333333333,
+            -0.12271831059131921
+          ],
+          "distance_A": 2.627182494718695
+        },
+        {
+          "label": "Se1",
+          "element": "Se",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.3333333333333333,
+            0.6666666666666667,
+            0.37728168940868073
+          ],
+          "distance_A": 2.644613285326612
+        }
+      ]
+    }
+  ]
+}

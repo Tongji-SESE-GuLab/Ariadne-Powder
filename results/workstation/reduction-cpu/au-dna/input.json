@@ -1,0 +1,18 @@
+{
+  "task": "pdf-reduce",
+  "data": "Au_DNA_NPA.chi",
+  "r_grid": [
+    100,
+    5000,
+    4901
+  ],
+  "reduction": {
+    "mode": "sas",
+    "axis": "q",
+    "qmaxinst": 0.0751178,
+    "qmin": 0.01,
+    "qmax": 0.0719776,
+    "rpoly": 240.605
+  },
+  "form_factor": "Au_DNA_FF.chi"
+}

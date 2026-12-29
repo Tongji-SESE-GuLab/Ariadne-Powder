@@ -1,0 +1,120 @@
+{
+  "environment": {
+    "powdercore": "0.1.0",
+    "backend": "cpu",
+    "threads": 6,
+    "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+    "python": "3.13.14",
+    "machine": "arm64",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "gemmi": "0.7.5"
+  },
+  "imported_from": "lib/python3.13/site-packages/powdercore",
+  "jobs": {
+    "structures": {
+      "outputs": {
+        "structure/jadarite": {
+          "rows": 22001,
+          "relative_L2": 0.0
+        }
+      },
+      "report_views": 2
+    },
+    "reduction": {
+      "outputs": {
+        "total/si-ni": {
+          "rows": 2346,
+          "relative_L2": 0.0
+        }
+      },
+      "report_views": 4
+    },
+    "saxs": {
+      "outputs": {
+        "L01": {
+          "rows": 258,
+          "relative_L2": 1.5668800659735154e-07
+        },
+        "L05": {
+          "rows": 253,
+          "relative_L2": 5.189242740675503e-07
+        },
+        "L10": {
+          "rows": 259,
+          "relative_L2": 5.231269420777725e-09
+        },
+        "L20": {
+          "rows": 259,
+          "relative_L2": 3.893273090176135e-06
+        },
+        "L30": {
+          "rows": 259,
+          "relative_L2": 4.417490626186506e-09
+        },
+        "L40": {
+          "rows": 159,
+          "relative_L2": 3.3660315657051124e-09
+        }
+      },
+      "report_views": 6
+    },
+    "windows": {
+      "outputs": {
+        "total/ni": {
+          "rows": 2346,
+          "relative_L2": 0.0
+        }
+      },
+      "report_views": 4
+    },
+    "coupled": {
+      "outputs": {
+        "bragg": {
+          "rows": 2416,
+          "relative_L2": 0.0
+        },
+        "gr": {
+          "rows": 1801,
+          "relative_L2": 0.0
+        }
+      },
+      "report_views": 3
+    }
+  },
+  "saxs_starts": {
+    "selected_index": 1,
+    "trials": [
+      {
+        "start": [
+          140.0,
+          0.1,
+          4.0
+        ],
+        "Rwp_percent": 7.162119632603395,
+        "max_profile_relative_L2": 3.893273090168622e-06,
+        "median_radius_A": 138.6318598325651
+      },
+      {
+        "start": [
+          100.0,
+          0.17,
+          2.0
+        ],
+        "Rwp_percent": 7.162119632601457,
+        "max_profile_relative_L2": 2.85310182650896e-16,
+        "median_radius_A": 138.6318608359266
+      },
+      {
+        "start": [
+          180.0,
+          0.08,
+          5.0
+        ],
+        "Rwp_percent": 7.162119632604439,
+        "max_profile_relative_L2": 6.0812539229128195e-06,
+        "median_radius_A": 138.63186073255375
+      }
+    ]
+  }
+}

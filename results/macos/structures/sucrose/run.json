@@ -1,0 +1,15 @@
+{
+  "points": 22053,
+  "rwp_percent": 9.91905147290911,
+  "converged": true,
+  "evaluations": 7,
+  "at_bound": [],
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 6.485827991582196,
+  "task": "solve",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 3.9549884169828147,
+  "config_file": "sucrose.json"
+}

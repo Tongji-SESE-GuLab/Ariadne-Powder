@@ -1,0 +1,32 @@
+{
+  "backend": "cpu",
+  "model": "dilute_lognormal_number_spheres",
+  "points": 258,
+  "q_range_A_inverse": [
+    0.0001255625379321336,
+    0.1950786840879379
+  ],
+  "parameters": {
+    "median_radius_A": 136.79390888982297,
+    "log_sigma": 0.0908819497973221,
+    "I0": 856.1768433854141,
+    "background": 0.2433380042027706
+  },
+  "mean_radius_A": 137.3600036191924,
+  "rwp_percent": 13.125443171921432,
+  "conditional_esd": {
+    "median_radius_A": 0.803028471107999,
+    "log_sigma": 0.00609715522806289,
+    "I0": 8.483673737258638,
+    "background": 0.01466937530257494
+  },
+  "weighted_sse": 9906.449640304743,
+  "converged": true,
+  "evaluations": 7,
+  "at_bound": [],
+  "radius_nodes": 512,
+  "radius_range_A": [
+    20.0,
+    600.0
+  ]
+}

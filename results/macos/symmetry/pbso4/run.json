@@ -1,0 +1,20 @@
+{
+  "candidate_count": 132,
+  "first_groups": [
+    "P n a 21"
+  ],
+  "first_cell": [
+    8.487077129446105,
+    6.96695048533692,
+    5.401560776994742,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 7.342147416988155,
+  "config_file": "pbso4.json"
+}

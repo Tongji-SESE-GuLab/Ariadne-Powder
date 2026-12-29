@@ -1,0 +1,8 @@
+include README.md MANIFEST.in pyproject.toml setup.py
+recursive-include native *.h *.cpp
+recursive-include src/powdercore *.cu *.cuh *.h *.js *.css *.html *.txt
+recursive-include tests *.py *.json
+recursive-include benchmarks *.py
+recursive-include docs *.md
+graft examples
+global-exclude __pycache__ *.py[cod] *.so *.pyd .DS_Store

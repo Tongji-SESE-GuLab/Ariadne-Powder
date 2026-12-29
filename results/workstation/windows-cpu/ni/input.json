@@ -1,0 +1,65 @@
+{
+  "task": "pdf-reduce",
+  "data": "ni300mesh_300k_nor_1-5.chi",
+  "r_grid": [
+    0,
+    30,
+    3001
+  ],
+  "reduction": {
+    "mode": "xray",
+    "axis": "twotheta",
+    "wavelength": 0.142774,
+    "composition": {
+      "Ni": 1
+    },
+    "qmaxinst": 26.5,
+    "qmax": 26.0,
+    "rpoly": 0.9,
+    "window": "lorch",
+    "transform": "chirp"
+  },
+  "backgrounds": [
+    {
+      "data": "kapton_bgrd_300k_nor_2-3.chi",
+      "scale": 1.0
+    }
+  ],
+  "fit": {
+    "model": "pairs",
+    "cif": "../ni.cif",
+    "range": [
+      1.55,
+      25
+    ],
+    "pdf": {
+      "radiation": "xray",
+      "qmax": 26.0,
+      "qdamp": 0.04,
+      "qbroad": 0.004,
+      "delta2": 1.2
+    },
+    "variables": {
+      "cell.a": [
+        3.44,
+        3.6
+      ],
+      "Ni1.Uiso": [
+        0.0001,
+        0.04
+      ],
+      "pdf.qdamp": [
+        0,
+        0.2
+      ],
+      "pdf.qbroad": [
+        0,
+        0.09
+      ],
+      "pdf.delta2": [
+        0,
+        5.8
+      ]
+    }
+  }
+}

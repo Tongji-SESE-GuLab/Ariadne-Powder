@@ -1,0 +1,38 @@
+data_CdSe
+_cell_length_a 4.30040559146543
+_cell_length_b 4.30040559146543
+_cell_length_c 7.01027596913831
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 120
+_space_group_IT_number 186
+_space_group_name_H-M_alt 'P 63 m c'
+_space_group_name_Hall 'P 6c -2c'
+
+loop_
+_space_group_symop_operation_xyz
+x,y,z
+x-y,x,z+1/2
+-y,x-y,z
+-x,-y,z+1/2
+-x+y,-x,z
+y,-x+y,z+1/2
+y,x,z+1/2
+x,x-y,z
+x-y,-y,z+1/2
+-y,-x,z
+-x,-x+y,z+1/2
+-x+y,y,z
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_disorder_group
+Cd1 Cd 0.333333333333333 0.666666666666667 0 1 0.0471966516658823 Uiso .
+Se1 Se 0.333333333333333 0.666666666666667 0.375403122202251 1 0.0163941937032623 Uiso .

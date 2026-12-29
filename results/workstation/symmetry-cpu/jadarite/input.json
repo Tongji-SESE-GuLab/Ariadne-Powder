@@ -1,0 +1,18 @@
+{
+  "data": "../structure/11bmb_6231.fxye",
+  "unit": "cdeg",
+  "instrument": "../structure/11bmb_6231.prm",
+  "peaks": {
+    "snr": 10.0,
+    "separation": 0.012
+  },
+  "index": {
+    "tolerance": 0.006,
+    "seed_count": 6,
+    "recall_beta": 3.0
+  },
+  "task": "index",
+  "systems": [
+    "monoclinic"
+  ]
+}

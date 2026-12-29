@@ -1,0 +1,356 @@
+{
+  "backend": "cpu",
+  "radiation": "xray",
+  "points": 2346,
+  "parameters": {
+    "amplitude": 0.14915821047047187,
+    "cell.a": 3.996645349176153,
+    "cell.c": 4.038828178677125,
+    "Ti1.z": 0.5219989890417228,
+    "O1.z": -0.08,
+    "O2.z": 0.4758203837320023,
+    "Ba1.Uiso": 0.003269737016496398,
+    "Ti1.Uiso": 0.005755641284493201,
+    "O1.Uiso": 0.04,
+    "O2.Uiso": 0.009187517881318196,
+    "pdf.qdamp": 0.043434059172957916,
+    "pdf.qbroad": 0.0435574556785913,
+    "pdf.delta2": 1.2591121571713892
+  },
+  "weighted_sse": 4.38323145005803,
+  "Rw_percent": 8.066493493655425,
+  "evaluations": 11,
+  "converged": true,
+  "message": "objective converged",
+  "space_group": "P 4 m m",
+  "conditional_esd": {
+    "amplitude": 0.0006001787566965828,
+    "cell.a": 0.00025921667981181637,
+    "cell.c": 0.0005546482769611308,
+    "Ti1.z": 0.0006848619614307045,
+    "O1.z": 0.0027265838911265843,
+    "O2.z": 0.0014170343053484598,
+    "Ba1.Uiso": 6.505388677282051e-05,
+    "Ti1.Uiso": 0.0001932156536031456,
+    "O1.Uiso": 0.0025788503470786325,
+    "O2.Uiso": 0.00038904546959062287,
+    "pdf.qdamp": 0.00036503171941997393,
+    "pdf.qbroad": 0.0013582248354682242,
+    "pdf.delta2": 0.27928621068495946
+  },
+  "weighting": "unit",
+  "at_bound": [
+    "O1.z",
+    "O1.Uiso"
+  ],
+  "r_range_A": [
+    1.55,
+    25.0
+  ],
+  "Q_range_A_inverse": [
+    0.0,
+    25.99543724004437
+  ],
+  "optimizer": "native_lm",
+  "termination": "sine",
+  "window": "lorch",
+  "cell_A_deg": [
+    3.996645349176153,
+    3.996645349176153,
+    4.038828178677125,
+    90.0,
+    90.0,
+    90.0
+  ],
+  "pair_rows": 16048,
+  "fixed_pdf": {
+    "diameter": 0.0
+  },
+  "model": "symmetry_pair_sum",
+  "coordination": [
+    {
+      "site": "Ba1",
+      "coordination_number": 12,
+      "contacts": [
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "xyz": [
+            -0.5,
+            0.0,
+            0.4758203837320023
+          ],
+          "distance_A": 2.772443436653166
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.5,
+            0.0,
+            0.4758203837320023
+          ],
+          "distance_A": 2.772443436653166
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-y,x,z",
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "xyz": [
+            0.0,
+            -0.5,
+            0.4758203837320023
+          ],
+          "distance_A": 2.772443436653166
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-y,x,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.0,
+            0.5,
+            0.4758203837320023
+          ],
+          "distance_A": 2.772443436653166
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            -1,
+            -1,
+            0
+          ],
+          "xyz": [
+            -0.5,
+            -0.5,
+            -0.08
+          ],
+          "distance_A": 2.844465622065012
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            -1,
+            0,
+            0
+          ],
+          "xyz": [
+            -0.5,
+            0.5,
+            -0.08
+          ],
+          "distance_A": 2.844465622065012
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "xyz": [
+            0.5,
+            -0.5,
+            -0.08
+          ],
+          "distance_A": 2.844465622065012
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.5,
+            0.5,
+            -0.08
+          ],
+          "distance_A": 2.844465622065012
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            -1,
+            0,
+            -1
+          ],
+          "xyz": [
+            -0.5,
+            0.0,
+            -0.5241796162679977
+          ],
+          "distance_A": 2.9112342477198228
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "xyz": [
+            0.5,
+            0.0,
+            -0.5241796162679977
+          ],
+          "distance_A": 2.9112342477198228
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-y,x,z",
+          "image": [
+            0,
+            -1,
+            -1
+          ],
+          "xyz": [
+            0.0,
+            -0.5,
+            -0.5241796162679977
+          ],
+          "distance_A": 2.9112342477198228
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-y,x,z",
+          "image": [
+            0,
+            0,
+            -1
+          ],
+          "xyz": [
+            0.0,
+            0.5,
+            -0.5241796162679977
+          ],
+          "distance_A": 2.9112342477198228
+        }
+      ]
+    },
+    {
+      "site": "Ti1",
+      "coordination_number": 5,
+      "contacts": [
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            1
+          ],
+          "xyz": [
+            0.5,
+            0.5,
+            0.92
+          ],
+          "distance_A": 1.6074576982002733
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.5,
+            0.0,
+            0.4758203837320023
+          ],
+          "distance_A": 2.0070073596190343
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            1,
+            0
+          ],
+          "xyz": [
+            0.5,
+            1.0,
+            0.4758203837320023
+          ],
+          "distance_A": 2.0070073596190343
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-y,x,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.0,
+            0.5,
+            0.4758203837320023
+          ],
+          "distance_A": 2.0070073596190343
+        },
+        {
+          "label": "O2",
+          "element": "O",
+          "operation": "-y,x,z",
+          "image": [
+            1,
+            0,
+            0
+          ],
+          "xyz": [
+            1.0,
+            0.5,
+            0.4758203837320023
+          ],
+          "distance_A": 2.0070073596190343
+        }
+      ]
+    }
+  ]
+}

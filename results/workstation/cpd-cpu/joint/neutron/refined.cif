@@ -1,0 +1,37 @@
+data_PbSO4
+_cell_length_a 8.46475330464061
+_cell_length_b 6.94702125816057
+_cell_length_c 5.3880737669215
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_IT_number 62
+_space_group_name_H-M_alt 'P n a m'
+_space_group_name_Hall '-P 2c 2n'
+
+loop_
+_space_group_symop_operation_xyz
+x,y,z
+-x,-y,z+1/2
+x+1/2,-y+1/2,-z+1/2
+-x+1/2,y+1/2,-z
+-x,-y,-z
+x,y,-z+1/2
+-x+1/2,y+1/2,z+1/2
+x+1/2,-y+1/2,z
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_disorder_group
+Pb1 Pb 0.312385514417404 0.667027663944407 0.25 1 0.0173840566668899 Uiso .
+S1 S 0.435104438166202 0.183536944094717 0.25 1 0.00476312594125771 Uiso .
+O1 O 0.306325847528297 0.0422900512350007 0.25 1 0.017422181234933 Uiso .
+O2 O 0.592873905852074 0.0953712085680788 0.25 1 0.017422181234933 Uiso .
+O3 O 0.419094245226569 0.3092935274032 0.472734266996095 1 0.017422181234933 Uiso .

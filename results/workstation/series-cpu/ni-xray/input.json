@@ -1,0 +1,15 @@
+{
+  "task": "pdf-fit",
+  "model": "shells",
+  "cif": "../ni.cif",
+  "data": "../Ni-xray.gr",
+  "range": [
+    1.5,
+    19.5
+  ],
+  "pdf": {
+    "qmin": 1.0,
+    "qmax": 40,
+    "radiation": "xray"
+  }
+}

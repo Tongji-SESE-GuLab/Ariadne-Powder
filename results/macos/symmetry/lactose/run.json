@@ -1,0 +1,20 @@
+{
+  "candidate_count": 11,
+  "first_groups": [
+    "P 1 21 1"
+  ],
+  "first_cell": [
+    7.774593672212657,
+    21.594937567178192,
+    4.8196277319998355,
+    90.0,
+    105.93167466824248,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 3.457310375000816,
+  "config_file": "lactose.json"
+}

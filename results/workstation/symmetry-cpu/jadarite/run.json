@@ -1,0 +1,20 @@
+{
+  "candidate_count": 18,
+  "first_groups": [
+    "P 1 21/c 1"
+  ],
+  "first_cell": [
+    6.763522888624239,
+    13.80432644850989,
+    7.689747069315057,
+    90.0,
+    124.08419504404556,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.948288788087666,
+  "config_file": "jadarite.json"
+}

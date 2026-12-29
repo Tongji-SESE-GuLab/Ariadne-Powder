@@ -1,0 +1,43 @@
+{
+  "model": "pairs",
+  "cif": "ceo2.cif",
+  "range": [
+    1.55,
+    25
+  ],
+  "pdf": {
+    "radiation": "xray",
+    "qmax": 25.999234491649958,
+    "qdamp": 0.04,
+    "qbroad": 0.004,
+    "delta2": 1.2,
+    "window": "none",
+    "qmin": 0.0
+  },
+  "variables": {
+    "cell.a": [
+      5.34,
+      5.48
+    ],
+    "Ce1.Uiso": [
+      0.0001,
+      0.04
+    ],
+    "pdf.qdamp": [
+      0,
+      0.2
+    ],
+    "pdf.qbroad": [
+      0,
+      0.09
+    ],
+    "pdf.delta2": [
+      0,
+      5.3
+    ],
+    "O1.Uiso": [
+      0.0001,
+      0.06
+    ]
+  }
+}

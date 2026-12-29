@@ -1,0 +1,118 @@
+{
+  "task": "solve",
+  "data": "d8_00796.raw",
+  "space_group": "P n a 21",
+  "instrument": {
+    "wavelength": 1.540596,
+    "U": 12,
+    "V": 0.0,
+    "W": 21,
+    "X": 3,
+    "Y": 0,
+    "shl": 0.058,
+    "polarization": 0.556
+  },
+  "range": [
+    7,
+    40
+  ],
+  "terms": 10,
+  "index_range": [
+    7,
+    34
+  ],
+  "peaks": {
+    "snr": 4,
+    "separation": 0.18,
+    "smoothing": 1.5
+  },
+  "index": {
+    "tolerance": 0.075,
+    "seed_count": 10,
+    "max_norm": 16,
+    "lengths": [
+      4,
+      40
+    ],
+    "volumes": [
+      1050,
+      2150
+    ],
+    "score_norm": 102,
+    "max_peaks": 18
+  },
+  "pawley": {
+    "cell_variables": [
+      "a",
+      "b",
+      "c"
+    ],
+    "instrument_variables": {
+      "zero": [
+        -0.15,
+        0.15
+      ],
+      "U": [
+        0.0,
+        300.0
+      ],
+      "V": [
+        -80.0,
+        80.0
+      ],
+      "W": [
+        0.01,
+        55.0
+      ],
+      "X": [
+        0,
+        25.0
+      ],
+      "Y": [
+        0,
+        35.0
+      ]
+    }
+  },
+  "solution": {
+    "method": "fragment",
+    "xyz": "rod.xyz",
+    "min_contact": 2.58,
+    "uiso": 0.04,
+    "stages": [
+      26.0,
+      32.0
+    ],
+    "torsions": [
+      [
+        4,
+        2
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "search": {
+      "seed": 432,
+      "iterations": 45,
+      "count": 131072,
+      "keep": 192,
+      "turns": [
+        40,
+        40,
+        180
+      ]
+    },
+    "molecule": {
+      "smiles": "CN(C)c1ccc(C#Cc2ccc(C(=O)OC)cc2)cc1",
+      "bond_sigma": 0.001,
+      "distance_13_sigma": 0.003,
+      "riding_cycles": 2
+    }
+  }
+}

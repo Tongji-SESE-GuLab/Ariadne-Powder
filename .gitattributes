@@ -1,0 +1,5 @@
+# Preserve the original byte layout of instrument files and numerical records.
+/examples/** -text
+/tests/data/** -text
+/results/** -text
+*.RAW binary

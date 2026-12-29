@@ -1,0 +1,12 @@
+{
+  "q_points": 1186,
+  "r_points": 1500,
+  "relative_l2": 0.1577044096542063,
+  "correlation": 0.9877093199123045,
+  "task": "rmc-transform",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.02330682403407991,
+  "config_file": "sf6.json"
+}

@@ -1,0 +1,13 @@
+{
+  "converged": true,
+  "evaluations": 7,
+  "at_bound": [],
+  "points": 3602,
+  "Rw_percent": 6.0946139502060825,
+  "task": "pdf-joint",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.8161905409942847,
+  "config_file": "ni-joint.json"
+}

@@ -1,0 +1,126 @@
+{
+  "environment": {
+    "powdercore": "0.1.0",
+    "backend": "cuda",
+    "threads": 6,
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "gemmi": "0.7.5",
+    "cupy": "14.2.0",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "device_id": 0,
+    "compute_capability": "86",
+    "runtime": 12090,
+    "driver": 13000
+  },
+  "imported_from": "lib/python3.12/site-packages/powdercore",
+  "jobs": {
+    "structures": {
+      "outputs": {
+        "structure/jadarite": {
+          "rows": 22001,
+          "relative_L2": 6.116398199381373e-11
+        }
+      },
+      "report_views": 2
+    },
+    "reduction": {
+      "outputs": {
+        "total/si-ni": {
+          "rows": 2346,
+          "relative_L2": 1.2680013769917654e-15
+        }
+      },
+      "report_views": 4
+    },
+    "saxs": {
+      "outputs": {
+        "L01": {
+          "rows": 258,
+          "relative_L2": 1.5668800659685698e-07
+        },
+        "L05": {
+          "rows": 253,
+          "relative_L2": 5.189242740623383e-07
+        },
+        "L10": {
+          "rows": 259,
+          "relative_L2": 5.231269334251144e-09
+        },
+        "L20": {
+          "rows": 259,
+          "relative_L2": 3.893273089681152e-06
+        },
+        "L30": {
+          "rows": 259,
+          "relative_L2": 4.4174904738337386e-09
+        },
+        "L40": {
+          "rows": 159,
+          "relative_L2": 3.3660318239037722e-09
+        }
+      },
+      "report_views": 6
+    },
+    "windows": {
+      "outputs": {
+        "total/ni": {
+          "rows": 2346,
+          "relative_L2": 4.710342363072956e-16
+        }
+      },
+      "report_views": 4
+    },
+    "coupled": {
+      "outputs": {
+        "bragg": {
+          "rows": 2416,
+          "relative_L2": 1.6435953000536206e-15
+        },
+        "gr": {
+          "rows": 1801,
+          "relative_L2": 8.851056536243969e-16
+        }
+      },
+      "report_views": 3
+    }
+  },
+  "saxs_starts": {
+    "selected_index": 1,
+    "trials": [
+      {
+        "start": [
+          140.0,
+          0.1,
+          4.0
+        ],
+        "Rwp_percent": 7.1621196326034005,
+        "max_profile_relative_L2": 3.893273089699798e-06,
+        "median_radius_A": 138.63185983256508
+      },
+      {
+        "start": [
+          100.0,
+          0.17,
+          2.0
+        ],
+        "Rwp_percent": 7.162119632601457,
+        "max_profile_relative_L2": 2.8531028064499353e-16,
+        "median_radius_A": 138.63186083592666
+      },
+      {
+        "start": [
+          180.0,
+          0.08,
+          5.0
+        ],
+        "Rwp_percent": 7.16211963260444,
+        "max_profile_relative_L2": 6.0812539225465235e-06,
+        "median_radius_A": 138.63186073255375
+      }
+    ]
+  }
+}

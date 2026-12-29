@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=75", "pybind11>=2.13"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powdercore"
+version = "0.1.0"
+description = "Symmetry-aware powder diffraction, small-angle and total scattering analysis"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.13,<2", "gemmi>=0.7.3,<0.8", "threadpoolctl>=3", "periodictable>=2.0,<3"]
+readme = "README.md"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "threadpoolctl>=3"]
+validation = ["ase>=3.23", "rdkit>=2024.3", "pytest>=8"]
+stereo = ["rdkit>=2024.3"]
+cuda12 = ["cupy-cuda12x>=13.4", "nvidia-cuda-runtime-cu12", "nvidia-cuda-nvrtc-cu12", "nvidia-cublas-cu12", "nvidia-cufft-cu12", "nvidia-nvjitlink-cu12"]
+[project.scripts]
+powdercore = "powdercore.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.setuptools.package-data]
+powdercore = ["*.cu", "*.h", "*.cuh", "POCKETFFT_LICENSE.txt", "licenses/*.txt", "ui/*.html", "ui/*.css", "ui/*.js"]
+
+[tool.ruff]
+line-length = 110

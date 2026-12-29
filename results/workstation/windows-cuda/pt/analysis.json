@@ -1,0 +1,46 @@
+{
+  "backend": "cuda",
+  "mode": "xray",
+  "table": "wk",
+  "q_points": 1365,
+  "r_points": 3001,
+  "Q_range_A_inverse": [
+    0.0,
+    26.992251508594
+  ],
+  "Qinst_sampled_A_inverse": 27.981703543366507,
+  "Qstep_A_inverse": 0.019789040695450146,
+  "Qmeasured_A_inverse": [
+    0.010308610041738714,
+    28.895389092516474
+  ],
+  "low_Q_constant_points": 1,
+  "R_nyquist_A": 158.7541661032665,
+  "r_above_nyquist_points": 0,
+  "polynomial_degree_F": 8.016167583105808,
+  "rpoly_A": 0.9,
+  "window": "lorch",
+  "transform": "chirp",
+  "fft_length": 4374,
+  "transform_dq": 0.019789040695450146,
+  "backgrounds": 1,
+  "composition": {
+    "Pt": 1
+  },
+  "scale": 0.006872773048574843,
+  "transfer": {
+    "h2d_bytes": 11720,
+    "d2h_bytes": 34936,
+    "tiles": 1
+  },
+  "Rw_percent": 6.413498595531794,
+  "converged": true,
+  "cell_A_deg": [
+    3.9184051358698233,
+    3.9184051358698233,
+    3.9184051358698233,
+    90.0,
+    90.0,
+    90.0
+  ]
+}

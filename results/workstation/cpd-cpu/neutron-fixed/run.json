@@ -1,0 +1,13 @@
+{
+  "points": 2919,
+  "rwp_percent": 6.733947077581723,
+  "converged": true,
+  "evaluations": 10,
+  "at_bound": [],
+  "task": "refine",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.3454220050480217,
+  "config_file": "neutron-fixed.json"
+}

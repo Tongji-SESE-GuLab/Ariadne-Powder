@@ -1,0 +1,10 @@
+{
+  "q_points": 77,
+  "r_points": 4901,
+  "task": "pdf-reduce",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.02642374997958541,
+  "config_file": "au-dna.json"
+}

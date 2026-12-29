@@ -1,0 +1,575 @@
+{
+  "method": "molecular_search",
+  "input_xyz": "cimetidine.xyz",
+  "stages": [
+    34.0,
+    52.0
+  ],
+  "search": {
+    "keep": 16,
+    "iterations": 60
+  },
+  "torsions": [
+    [
+      12,
+      16
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      7
+    ]
+  ],
+  "initial_rwp_percent": 20.209866977765127,
+  "first_stage_rwp_percent": 15.381360195734622,
+  "density_screen": {
+    "anchor": 8,
+    "anchor_element": "S",
+    "map_points": 1451520,
+    "anchor_peak": {
+      "xyz": [
+        0.012962530066778595,
+        0.08564889908892738,
+        0.20581264122872464
+      ],
+      "sigma": 16.266148502703572
+    },
+    "orientations": [
+      {
+        "bond_vectors_error_A": 0.1388452414419003,
+        "neighbors": [
+          {
+            "label": "3",
+            "element": "C",
+            "operation": "x+1/2,-y+1/2,z",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.13593877223969053,
+              0.10247100992273561,
+              0.03243145028028992
+            ],
+            "distance_A": 1.6911525559209968
+          },
+          {
+            "label": "8",
+            "element": "C",
+            "operation": "x,y,z",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.035119203425522105,
+              0.0885656138433956,
+              0.4403286907277429
+            ],
+            "distance_A": 1.8077503792286154
+          }
+        ],
+        "peak_score": 42.0823498495658
+      },
+      {
+        "bond_vectors_error_A": 0.14964032738101446,
+        "neighbors": [
+          {
+            "label": "8",
+            "element": "C",
+            "operation": "x,y,z",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.035119203425522105,
+              0.0885656138433956,
+              0.4403286907277429
+            ],
+            "distance_A": 1.8077503792286154
+          },
+          {
+            "label": "3",
+            "element": "C",
+            "operation": "x+1/2,-y+1/2,z",
+            "image": [
+              -1,
+              0,
+              0
+            ],
+            "xyz": [
+              -0.13593877223969053,
+              0.10247100992273561,
+              0.03243145028028992
+            ],
+            "distance_A": 1.6911525559209968
+          }
+        ],
+        "peak_score": 75.61143108399794
+      }
+    ],
+    "beam": 192,
+    "angles": 24,
+    "scored": 66048,
+    "retained": 384,
+    "min_nonbonded_A": 2.4,
+    "symmetry_correlation": 0.6701632685643382
+  },
+  "second_stage_rwp_percent": 16.178126635125132,
+  "full_profile_pose_rwp_percent": 15.182274674239318,
+  "pose": [
+    -0.15821508297592032,
+    0.15960205941387196,
+    0.2255581267000219,
+    -2.099893432790831,
+    2.6367229963911365,
+    2.9057290013194357,
+    2.4946383402056127,
+    3.468680981141477,
+    3.4688611557781632,
+    1.5043455422138798,
+    2.209229160384352,
+    4.1184689787698945,
+    2.8426909892035135,
+    4.163895109016614
+  ],
+  "contacts": [
+    {
+      "first": "N13",
+      "second": "N3",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 2.8721245579178203
+    },
+    {
+      "first": "N11",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 2.931472267773289
+    },
+    {
+      "first": "N15",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.2558639484556475
+    },
+    {
+      "first": "C17",
+      "second": "C4",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.365228460405913
+    },
+    {
+      "first": "C10",
+      "second": "C14",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.381888602638651
+    },
+    {
+      "first": "N3",
+      "second": "C17",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.436970530426221
+    },
+    {
+      "first": "C7",
+      "second": "C7",
+      "operation": "-x,-y,-z",
+      "translation": [
+        0,
+        0,
+        1
+      ],
+      "distance_A": 3.4570816823722477
+    },
+    {
+      "first": "C10",
+      "second": "N13",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.4575037981734305
+    },
+    {
+      "first": "N3",
+      "second": "C12",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        1
+      ],
+      "distance_A": 3.479774605273264
+    },
+    {
+      "first": "C14",
+      "second": "N3",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.5073560206715215
+    },
+    {
+      "first": "C14",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.525367796484495
+    },
+    {
+      "first": "N16",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.585956012743351
+    },
+    {
+      "first": "C10",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.5880000886674726
+    }
+  ],
+  "molecular_fit": {
+    "edges": [
+      [
+        "C1",
+        "C2"
+      ],
+      [
+        "C2",
+        "N3"
+      ],
+      [
+        "C2",
+        "C6"
+      ],
+      [
+        "N3",
+        "C4"
+      ],
+      [
+        "C4",
+        "N5"
+      ],
+      [
+        "N5",
+        "C6"
+      ],
+      [
+        "C6",
+        "C7"
+      ],
+      [
+        "C7",
+        "S8"
+      ],
+      [
+        "S8",
+        "C9"
+      ],
+      [
+        "C9",
+        "C10"
+      ],
+      [
+        "C10",
+        "N11"
+      ],
+      [
+        "N11",
+        "C12"
+      ],
+      [
+        "C12",
+        "N13"
+      ],
+      [
+        "C12",
+        "N16"
+      ],
+      [
+        "N13",
+        "C14"
+      ],
+      [
+        "C14",
+        "N15"
+      ],
+      [
+        "N16",
+        "C17"
+      ]
+    ],
+    "cycles": [
+      {
+        "riding": false,
+        "rwp_percent": 10.056345081977526,
+        "converged": true,
+        "at_bound": []
+      },
+      {
+        "riding": true,
+        "rwp_percent": 8.14050493219976,
+        "converged": true,
+        "at_bound": []
+      },
+      {
+        "riding": true,
+        "rwp_percent": 8.125864667816634,
+        "converged": true,
+        "at_bound": []
+      }
+    ],
+    "riding_parents": {
+      "H18": "C1",
+      "H19": "C1",
+      "H20": "C1",
+      "H21": "N3",
+      "H22": "C4",
+      "H23": "C7",
+      "H24": "C7",
+      "H25": "C9",
+      "H26": "C9",
+      "H27": "C10",
+      "H28": "C10",
+      "H29": "N11",
+      "H30": "N16",
+      "H31": "C17",
+      "H32": "C17",
+      "H33": "C17"
+    }
+  },
+  "final_contacts": [
+    {
+      "first": "N11",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 2.876942004777828
+    },
+    {
+      "first": "N13",
+      "second": "N3",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 2.9716922485017636
+    },
+    {
+      "first": "N15",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.3621488490966693
+    },
+    {
+      "first": "C10",
+      "second": "N13",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.437453365108974
+    },
+    {
+      "first": "C10",
+      "second": "C14",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.497970486533739
+    },
+    {
+      "first": "C14",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.498028843969446
+    },
+    {
+      "first": "C10",
+      "second": "N15",
+      "operation": "-x,-y,-z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.5008260924966494
+    },
+    {
+      "first": "N3",
+      "second": "C14",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        1
+      ],
+      "distance_A": 3.5099286103779446
+    },
+    {
+      "first": "C4",
+      "second": "C17",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "distance_A": 3.517168902271198
+    },
+    {
+      "first": "C12",
+      "second": "N3",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        -1
+      ],
+      "distance_A": 3.5240540115191497
+    },
+    {
+      "first": "C7",
+      "second": "C7",
+      "operation": "-x,-y,-z",
+      "translation": [
+        0,
+        0,
+        1
+      ],
+      "distance_A": 3.533095013673234
+    },
+    {
+      "first": "C4",
+      "second": "C1",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.5493149221102134
+    },
+    {
+      "first": "N3",
+      "second": "C1",
+      "operation": "x+1/2,-y+1/2,z",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "distance_A": 3.5611266395558725
+    }
+  ],
+  "timings_seconds": {
+    "index": 0.5916617909970228,
+    "pawley": 1.6263385839993134,
+    "search_and_first_fit": 2.885885125026107,
+    "atomic_refinement_and_checks": 0.8688813329790719
+  },
+  "backend": "cpu",
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 5.462795190733444,
+  "pawley_converged": true,
+  "final_rwp_percent": 8.125864667816634,
+  "final_converged": true
+}

@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "median_radius_A": 138.63186083592663,
+    "log_sigma": 0.10465813330084671,
+    "effective_hard_sphere_radius_A": 194.53986001648198,
+    "effective_volume_fraction": 0.18976829840154907,
+    "power_exponent": 1.6465233577182528,
+    "unmodulated_I0": 9224.899292202754,
+    "low_q_amplitude": 13593.280282389389,
+    "background": 0.20368801390622376
+  },
+  "reference_q_A_inverse": 0.000118545368749349,
+  "rwp_percent": 5.161253973832123,
+  "points": 259,
+  "backend": "cpu",
+  "q_range_A_inverse": [
+    0.000118545368749349,
+    0.1950797291364495
+  ],
+  "weighted_sse": 4469.840510699877,
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 51,
+  "at_bound": []
+}

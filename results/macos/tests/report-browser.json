@@ -1,0 +1,15 @@
+{
+  "views": 135,
+  "geometry": 10,
+  "comparisons": 70,
+  "uniqueLinks": 452,
+  "fails": [],
+  "errors": [],
+  "mobile": {
+    "width": 390,
+    "window": 390,
+    "score": "30.508%",
+    "hash": "#check-sucrose-all",
+    "reopened": "蔗糖 8716 · 含氢坐标回算"
+  }
+}

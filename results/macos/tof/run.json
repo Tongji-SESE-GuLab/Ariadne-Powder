@@ -1,0 +1,10 @@
+{
+  "converged": true,
+  "points": 73308,
+  "task": "tof-pawley",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 4.397622415999649,
+  "config_file": "ceo2.json"
+}

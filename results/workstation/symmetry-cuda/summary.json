@@ -1,0 +1,472 @@
+{
+  "hardware": {
+    "powdercore": "0.1.0",
+    "backend": "cuda",
+    "threads": 6,
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "machine": "x86_64",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "gemmi": "0.7.5",
+    "cupy": "14.2.0",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "device_id": 0,
+    "compute_capability": "86",
+    "runtime": 12090,
+    "driver": 13000
+  },
+  "cases": {
+    "aminoquinoline": {
+      "groups_searched": 59,
+      "classes": 44,
+      "hypotheses": 2086616,
+      "failed_classes": 2,
+      "observed": 28,
+      "held_out": 1,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 88,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P 21 21 21",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.000374849247364018,
+        "representative": "P 21 21 21",
+        "groups": [
+          "P 21 21 21"
+        ],
+        "cell": [
+          7.653162017567655,
+          7.7504056774801935,
+          12.740190460529618,
+          90.0,
+          90.0,
+          90.0
+        ],
+        "predicted_densities": {
+          "P 21 21 21": 1.267221182420018
+        },
+        "held_out": {
+          "observed": 1,
+          "matched": 1,
+          "predicted": 2,
+          "f1": 0.6666666666666666
+        }
+      },
+      "prior": {
+        "formula": {
+          "C": 9,
+          "N": 2,
+          "H": 8
+        },
+        "density_g_cm3": [
+          1.0,
+          1.9
+        ],
+        "zprime": 1
+      },
+      "leading_groups": [
+        "P 21 21 21"
+      ],
+      "wall_seconds": 5.612414843169972
+    },
+    "lactose": {
+      "groups_searched": 13,
+      "classes": 6,
+      "hypotheses": 27423410,
+      "failed_classes": 0,
+      "observed": 28,
+      "held_out": 36,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 1,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P 1 21 1",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.0011224974394840302,
+        "representative": "P 1 21 1",
+        "groups": [
+          "P 1 21 1"
+        ],
+        "cell": [
+          7.774593672212653,
+          21.59493756717817,
+          4.819627731999835,
+          90.0,
+          105.93167466824248,
+          90.0
+        ],
+        "predicted_densities": {
+          "P 1 21 1": 1.5378875276797175,
+          "P 1 21/m 1": 3.075775055359435
+        },
+        "held_out": {
+          "observed": 36,
+          "matched": 36,
+          "predicted": 85,
+          "f1": 0.5950413223140496
+        }
+      },
+      "prior": {
+        "formula": {
+          "C": 12,
+          "H": 24,
+          "O": 12
+        },
+        "density_g_cm3": [
+          1.0,
+          1.9
+        ],
+        "zprime": 1
+      },
+      "leading_groups": [
+        "P 1 21 1"
+      ],
+      "wall_seconds": 0.861843473976478
+    },
+    "jadarite": {
+      "groups_searched": 13,
+      "classes": 6,
+      "hypotheses": 5876445,
+      "failed_classes": 0,
+      "observed": 28,
+      "held_out": 36,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 1,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P 1 21/c 1",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.0002828330534480814,
+        "representative": "P 1 21/c 1",
+        "groups": [
+          "P 1 21/c 1"
+        ],
+        "cell": [
+          6.763522888624239,
+          13.80432644850989,
+          7.689747069315057,
+          90.0,
+          124.08419504404556,
+          90.0
+        ],
+        "predicted_densities": {},
+        "held_out": {
+          "observed": 36,
+          "matched": 36,
+          "predicted": 65,
+          "f1": 0.7128712871287128
+        }
+      },
+      "prior": null,
+      "leading_groups": [
+        "P 1 21/c 1"
+      ],
+      "wall_seconds": 0.7459345301613212
+    },
+    "sucrose": {
+      "groups_searched": 13,
+      "classes": 6,
+      "hypotheses": 5876445,
+      "failed_classes": 0,
+      "observed": 28,
+      "held_out": 36,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 1,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P 1 21 1",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.00021086505684153495,
+        "representative": "P 1 21 1",
+        "groups": [
+          "P 1 21 1"
+        ],
+        "cell": [
+          11.78509711595297,
+          8.663446110078311,
+          7.714950432801774,
+          90.0,
+          116.65281106264005,
+          90.0
+        ],
+        "predicted_densities": {
+          "P 1 21 1": 1.6147778742588574,
+          "P 1 21/m 1": 3.229555748517715
+        },
+        "held_out": {
+          "observed": 36,
+          "matched": 36,
+          "predicted": 47,
+          "f1": 0.8674698795180723
+        }
+      },
+      "prior": {
+        "formula": {
+          "C": 12,
+          "H": 22,
+          "O": 11
+        },
+        "density_g_cm3": [
+          1.0,
+          1.9
+        ],
+        "zprime": 1
+      },
+      "leading_groups": [
+        "P 1 21 1"
+      ],
+      "wall_seconds": 0.6278358460403979
+    },
+    "pbso4": {
+      "groups_searched": 59,
+      "classes": 44,
+      "hypotheses": 14953785,
+      "failed_classes": 0,
+      "observed": 28,
+      "held_out": 3,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 1,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P n a m",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.0011141304465905758,
+        "representative": "P n m a",
+        "groups": [
+          "P n m a"
+        ],
+        "cell": [
+          8.487077129446108,
+          5.401560776994742,
+          6.966950485336917,
+          90.0,
+          90.0,
+          90.0
+        ],
+        "predicted_densities": {},
+        "held_out": {
+          "observed": 3,
+          "matched": 3,
+          "predicted": 6,
+          "f1": 0.6666666666666666
+        }
+      },
+      "prior": null,
+      "leading_groups": [
+        "P n a 21",
+        "P n m a"
+      ],
+      "wall_seconds": 4.263239894062281
+    },
+    "y2o3": {
+      "groups_searched": 36,
+      "classes": 17,
+      "hypotheses": 525,
+      "failed_classes": 0,
+      "observed": 27,
+      "held_out": 0,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 1,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "I a -3",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 4.912151432369809e-05,
+        "representative": "I a -3",
+        "groups": [
+          "I a -3"
+        ],
+        "cell": [
+          10.6035258876738,
+          10.6035258876738,
+          10.6035258876738,
+          90.0,
+          90.0,
+          90.0
+        ],
+        "predicted_densities": {},
+        "held_out": null
+      },
+      "prior": null,
+      "leading_groups": [
+        "I a -3"
+      ],
+      "wall_seconds": 0.1873421990312636
+    },
+    "rutile": {
+      "groups_searched": 68,
+      "classes": 31,
+      "hypotheses": 123711,
+      "failed_classes": 0,
+      "observed": 15,
+      "held_out": 0,
+      "metric_rank_f1": 3,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 5,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P 42/m n m",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.0008908356496968828,
+        "representative": "P 42 n m",
+        "groups": [
+          "P 42 n m",
+          "P -4 n 2",
+          "P 42/m n m"
+        ],
+        "cell": [
+          4.590977960182926,
+          4.590977960182926,
+          2.9566873014029786,
+          90.0,
+          90.0,
+          90.0
+        ],
+        "predicted_densities": {},
+        "held_out": null
+      },
+      "prior": null,
+      "leading_groups": [
+        "P -4 n 2",
+        "P 42 n m",
+        "P 42/m n m"
+      ],
+      "wall_seconds": 1.7581324949860573
+    },
+    "rod": {
+      "groups_searched": 59,
+      "classes": 44,
+      "hypotheses": 240525600,
+      "failed_classes": 0,
+      "observed": 18,
+      "held_out": 2,
+      "metric_rank_f1": 6,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 20,
+      "group_rank_recall": 8,
+      "group_rank_selected": 1,
+      "expected_group": "P n a 21",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.0006684644699598765,
+        "representative": "P n a 21",
+        "groups": [
+          "P n a 21"
+        ],
+        "cell": [
+          6.1269851876490815,
+          7.468699939251824,
+          33.00656738436194,
+          90.0,
+          90.0,
+          90.0
+        ],
+        "predicted_densities": {
+          "P n a 21": 1.2283984390986546
+        },
+        "held_out": {
+          "observed": 2,
+          "matched": 2,
+          "predicted": 8,
+          "f1": 0.4
+        }
+      },
+      "prior": {
+        "formula": {
+          "C": 18,
+          "N": 1,
+          "H": 17,
+          "O": 2
+        },
+        "density_g_cm3": [
+          1.0,
+          1.9
+        ],
+        "zprime": 1
+      },
+      "leading_groups": [
+        "P n a 21"
+      ],
+      "wall_seconds": 9.491465621162206
+    },
+    "cimetidine": {
+      "groups_searched": 13,
+      "classes": 6,
+      "hypotheses": 27423410,
+      "failed_classes": 0,
+      "observed": 28,
+      "held_out": 36,
+      "metric_rank_f1": 1,
+      "metric_rank_recall": 1,
+      "metric_rank_selected": 1,
+      "group_rank_f1": 1,
+      "group_rank_recall": 1,
+      "group_rank_selected": 1,
+      "expected_group": "P 1 21/a 1",
+      "matching": {
+        "rank": 1,
+        "relative_metric_error": 0.000601689244374171,
+        "representative": "P 1 21/c 1",
+        "groups": [
+          "P 1 21/c 1"
+        ],
+        "cell": [
+          6.823519291264492,
+          18.81566615237652,
+          10.392189796343974,
+          90.0,
+          106.4344609561505,
+          90.0
+        ],
+        "predicted_densities": {
+          "P 1 21/c 1": 1.3097095065499358
+        },
+        "held_out": {
+          "observed": 36,
+          "matched": 36,
+          "predicted": 75,
+          "f1": 0.6486486486486487
+        }
+      },
+      "prior": {
+        "formula": {
+          "C": 10,
+          "H": 16,
+          "N": 6,
+          "S": 1
+        },
+        "density_g_cm3": [
+          1.0,
+          1.9
+        ],
+        "zprime": 1
+      },
+      "leading_groups": [
+        "P 1 21/c 1"
+      ],
+      "wall_seconds": 0.6613182388246059
+    }
+  }
+}

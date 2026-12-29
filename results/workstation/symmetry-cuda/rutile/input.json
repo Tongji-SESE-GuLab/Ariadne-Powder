@@ -1,0 +1,44 @@
+{
+  "data": "../structure/../d5_05005.RAW",
+  "instrument": {
+    "wavelength": 1.54056,
+    "wavelength2": 1.54439,
+    "ratio": 0.5,
+    "U": 10,
+    "V": -10,
+    "W": 6,
+    "X": 3,
+    "Y": 5,
+    "radius_mm": 200.5,
+    "displacement_mm": 0,
+    "polarization": 0.5557062756756856,
+    "shl": 0.05
+  },
+  "index_range": [
+    10,
+    90.0
+  ],
+  "peaks": {
+    "snr": 7,
+    "separation": 0.12,
+    "smoothing": 1.5
+  },
+  "index": {
+    "tolerance": 0.06,
+    "seed_count": 7,
+    "max_norm": 10,
+    "lengths": [
+      2,
+      10
+    ],
+    "volumes": [
+      20,
+      3500
+    ],
+    "recall_beta": 3.0
+  },
+  "task": "index",
+  "systems": [
+    "tetragonal"
+  ]
+}

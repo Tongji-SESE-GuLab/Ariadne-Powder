@@ -1,0 +1,86 @@
+{
+  "task": "molecular-fit",
+  "data": "sf6_190k_fq.dat",
+  "format": "rmc",
+  "bbar2_barn": 0.27593,
+  "q_range": [
+    5.0,
+    24.5
+  ],
+  "r_grid": [
+    0.0,
+    6.0,
+    601
+  ],
+  "molecule": {
+    "composition": {
+      "S": 1,
+      "F": 6
+    },
+    "radiation": "neutron",
+    "distances": {
+      "S-F": [
+        1.4,
+        1.6,
+        1.7
+      ],
+      "F-F-cis": [
+        1.95,
+        2.25,
+        2.4
+      ],
+      "F-F-trans": [
+        2.9,
+        3.2,
+        3.35
+      ]
+    },
+    "pairs": [
+      {
+        "name": "S-F",
+        "elements": [
+          "S",
+          "F"
+        ],
+        "multiplicity": 6,
+        "distance": "S-F",
+        "ratio": 1.0,
+        "sigma_A": [
+          0.005,
+          0.06,
+          0.2
+        ]
+      },
+      {
+        "name": "F-F-cis",
+        "elements": [
+          "F",
+          "F"
+        ],
+        "multiplicity": 12,
+        "distance": "F-F-cis",
+        "ratio": 1.0,
+        "sigma_A": [
+          0.005,
+          0.075,
+          0.2
+        ]
+      },
+      {
+        "name": "F-F-trans",
+        "elements": [
+          "F",
+          "F"
+        ],
+        "multiplicity": 3,
+        "distance": "F-F-trans",
+        "ratio": 1.0,
+        "sigma_A": [
+          0.005,
+          0.1,
+          0.2
+        ]
+      }
+    ]
+  }
+}

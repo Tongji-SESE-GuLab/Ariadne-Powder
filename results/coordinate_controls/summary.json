@@ -1,0 +1,2210 @@
+{
+  "lactose": {
+    "points": 4776,
+    "fitted_full_Rwp_percent": 9.209791645425673,
+    "common_Uiso_A2": {
+      "C": 0.0159488906971289,
+      "O": 0.0127949794586598,
+      "H": 0.0191924691879897
+    },
+    "background_terms": 6,
+    "curves": [
+      "non_H_own",
+      "with_H_own",
+      "non_H_primary",
+      "with_H_primary",
+      "non_H_secondary",
+      "with_H_secondary",
+      "sugar_only",
+      "swap_water_primary",
+      "swap_water_secondary"
+    ],
+    "own": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C15",
+          "C14",
+          "C12",
+          "C10",
+          "C9",
+          "C8",
+          "O11",
+          "O7",
+          "C6",
+          "C1",
+          "O2",
+          "C3",
+          "C4",
+          "C5",
+          "O17",
+          "O18",
+          "O19",
+          "C20",
+          "O21",
+          "O22",
+          "O13",
+          "O23",
+          "O16"
+        ],
+        "water": {
+          "label": "O24",
+          "nearest_O_A": 2.712668301270254,
+          "contacts": [
+            {
+              "label": "O13",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.572066468462307,
+                0.17324718894939495,
+                1.120462458553754
+              ],
+              "distance_A": 2.712668301270254
+            },
+            {
+              "label": "O13",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                -1,
+                0
+              ],
+              "xyz": [
+                0.572066468462307,
+                0.17324718894939495,
+                0.120462458553754
+              ],
+              "distance_A": 2.7334657067055974
+            },
+            {
+              "label": "O19",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                -1,
+                0
+              ],
+              "xyz": [
+                0.181424388395635,
+                0.06337404114291001,
+                0.39759978978722
+              ],
+              "distance_A": 2.925147747470793
+            },
+            {
+              "label": "O18",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                1,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.869813276701338,
+                0.052938926574300105,
+                0.9650619809804779
+              ],
+              "distance_A": 2.976888307271771
+            },
+            {
+              "label": "O2",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                -1,
+                0
+              ],
+              "xyz": [
+                0.3441518259371,
+                0.04655476607318998,
+                0.0437186598010595
+              ],
+              "distance_A": 3.1112574138288274
+            },
+            {
+              "label": "O2",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.3441518259371,
+                0.04655476607318998,
+                1.0437186598010595
+              ],
+              "distance_A": 3.269484349435111
+            },
+            {
+              "label": "O23",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.897705776421195,
+                0.188337754766557,
+                1.0087875592044768
+              ],
+              "distance_A": 3.3059563322006906
+            },
+            {
+              "label": "O21",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                -1,
+                0
+              ],
+              "xyz": [
+                0.704384625977381,
+                -0.0036852226124589604,
+                0.314600655033957
+              ],
+              "distance_A": 3.347016440387818
+            }
+          ]
+        }
+      },
+      "non_H": {
+        "Rwp_percent": 12.395685500461566,
+        "coefficients": [
+          0.5901022910548805,
+          331.8594438011977,
+          59.07838312584006,
+          -46.47631184353603,
+          -19.920661217560983,
+          31.58781620106859,
+          -28.42676390861717
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 9.200659975978883,
+        "coefficients": [
+          0.5762946006218598,
+          328.81461259174125,
+          63.92986202026354,
+          -41.41282841153944,
+          -13.975107872854473,
+          28.513414549449788,
+          -22.6334012755746
+        ]
+      },
+      "sugar_only": {
+        "Rwp_percent": 27.740643221466033,
+        "coefficients": [
+          0.4939246492838973,
+          351.78166491005084,
+          104.64884912508631,
+          -87.55532866476935,
+          -12.624905400437253,
+          39.406459427379374,
+          -29.178952664254854
+        ]
+      }
+    },
+    "primary": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C6'",
+          "C5'",
+          "C4'",
+          "C3'",
+          "C2'",
+          "C1'",
+          "O5",
+          "O1",
+          "C4",
+          "C5",
+          "O10",
+          "C1",
+          "C2",
+          "C3",
+          "O9",
+          "O8",
+          "O7",
+          "C6",
+          "O11",
+          "O2",
+          "O3",
+          "O4",
+          "O6"
+        ],
+        "water": {
+          "label": "O12",
+          "nearest_O_A": 2.7225295912286995,
+          "contacts": [
+            {
+              "label": "O3",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                0,
+                0
+              ],
+              "xyz": [
+                0.1249,
+                0.14411,
+                0.5683
+              ],
+              "distance_A": 2.7225295912286995
+            },
+            {
+              "label": "O3",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                1,
+                0,
+                0
+              ],
+              "xyz": [
+                1.1249,
+                0.14411,
+                0.5683
+              ],
+              "distance_A": 2.740018909796361
+            },
+            {
+              "label": "O7",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                0,
+                0,
+                1
+              ],
+              "xyz": [
+                0.3771,
+                0.25121,
+                0.1895
+              ],
+              "distance_A": 2.771298278783579
+            },
+            {
+              "label": "O8",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                0,
+                2
+              ],
+              "xyz": [
+                0.9398,
+                0.26024,
+                0.8673
+              ],
+              "distance_A": 2.9197656644537666
+            },
+            {
+              "label": "O10",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                0,
+                0,
+                1
+              ],
+              "xyz": [
+                0.0445,
+                0.27293999999999996,
+                0.35319999999999996
+              ],
+              "distance_A": 3.0499219929631063
+            },
+            {
+              "label": "O10",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                0,
+                1
+              ],
+              "xyz": [
+                1.0445,
+                0.27293999999999996,
+                0.35319999999999996
+              ],
+              "distance_A": 3.1774542604758724
+            },
+            {
+              "label": "O11",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                0,
+                0,
+                1
+              ],
+              "xyz": [
+                0.301,
+                0.31723,
+                0.7042999999999999
+              ],
+              "distance_A": 3.3099774257303944
+            },
+            {
+              "label": "O4",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                1,
+                0,
+                0
+              ],
+              "xyz": [
+                1.0032,
+                0.13101,
+                0.9035
+              ],
+              "distance_A": 3.37746340560647
+            }
+          ]
+        }
+      },
+      "source": {
+        "path": "examples/validation/cod/2206486.cif",
+        "identifier": "COD 2206486",
+        "doi": "10.1107/S1600536805021367",
+        "temperature_K": 150.0,
+        "orbit_check_max_A": 0.0
+      },
+      "non_H": {
+        "Rwp_percent": 14.35623576958241,
+        "coefficients": [
+          0.5793920546427317,
+          335.2912703387693,
+          61.73481281028179,
+          -49.90467753496108,
+          -17.231365678428332,
+          27.265881281422843,
+          -26.525027817318247
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 12.0469868973884,
+        "coefficients": [
+          0.5688504779097875,
+          332.2336928983228,
+          62.65096085393403,
+          -44.820748925584894,
+          -14.924652410492103,
+          23.16430091357792,
+          -25.577813813584847
+        ]
+      },
+      "sugar_registration": {
+        "rms_A": 0.09186820416576352,
+        "max_A": 0.16273867287117325,
+        "axis_matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          0.0,
+          0.3167353325686739,
+          0.0
+        ],
+        "asymmetric_sites": [
+          {
+            "label": "C1",
+            "reference": "C5",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.11919698394017912
+          },
+          {
+            "label": "O2",
+            "reference": "O10",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.09143686669935143
+          },
+          {
+            "label": "C3",
+            "reference": "C1",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.13196890945141437
+          },
+          {
+            "label": "C4",
+            "reference": "C2",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.047107908250340814
+          },
+          {
+            "label": "C5",
+            "reference": "C3",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.016560420128211774
+          },
+          {
+            "label": "C6",
+            "reference": "C4",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.09555978763416514
+          },
+          {
+            "label": "O7",
+            "reference": "O1",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.06505979692634987
+          },
+          {
+            "label": "C8",
+            "reference": "C1'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03371827533567702
+          },
+          {
+            "label": "C9",
+            "reference": "C2'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04095465903629119
+          },
+          {
+            "label": "C10",
+            "reference": "C3'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03882968068249115
+          },
+          {
+            "label": "O11",
+            "reference": "O5",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.07834259108623257
+          },
+          {
+            "label": "C12",
+            "reference": "C4'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05680982817472941
+          },
+          {
+            "label": "O13",
+            "reference": "O3",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.04286229558557569
+          },
+          {
+            "label": "C14",
+            "reference": "C5'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.16273867287117325
+          },
+          {
+            "label": "C15",
+            "reference": "C6'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.10331939703755519
+          },
+          {
+            "label": "O16",
+            "reference": "O6",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.11215829648583027
+          },
+          {
+            "label": "O17",
+            "reference": "O9",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.11599513989015803
+          },
+          {
+            "label": "O18",
+            "reference": "O8",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.14061090614920993
+          },
+          {
+            "label": "O19",
+            "reference": "O7",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.13872385410371676
+          },
+          {
+            "label": "C20",
+            "reference": "C6",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05018719029688902
+          },
+          {
+            "label": "O21",
+            "reference": "O11",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.09491756679010327
+          },
+          {
+            "label": "O22",
+            "reference": "O2",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.04914321855157441
+          },
+          {
+            "label": "O23",
+            "reference": "O4",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.08121766338516977
+          }
+        ]
+      },
+      "water_displacement_A": 0.09348672878374374,
+      "water_vector_A": [
+        -0.07377096615127421,
+        -0.05581434040568212,
+        -0.013504533197095547
+      ],
+      "swap_water": {
+        "Rwp_percent": 12.31311636256087,
+        "coefficients": [
+          0.590267952712665,
+          331.5791664830797,
+          58.899784378004085,
+          -46.76181850149351,
+          -19.587249479534023,
+          30.903243071131552,
+          -29.191836251919447
+        ]
+      }
+    },
+    "secondary": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C1",
+          "C2",
+          "C12",
+          "C11",
+          "C10",
+          "C3",
+          "O2",
+          "O3",
+          "C4",
+          "C8",
+          "O7",
+          "C7",
+          "C6",
+          "C5",
+          "O4",
+          "O5",
+          "O6",
+          "C9",
+          "O8",
+          "O9",
+          "O10",
+          "O11",
+          "O1"
+        ],
+        "water": {
+          "label": "O1w",
+          "nearest_O_A": 2.1265402278892243,
+          "contacts": [
+            {
+              "label": "O1",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.7033400000000001,
+                0.07902999999999993,
+                0.3931
+              ],
+              "distance_A": 2.1265402278892243
+            },
+            {
+              "label": "O10",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                2,
+                -1,
+                1
+              ],
+              "xyz": [
+                1.0455,
+                0.17457999999999996,
+                0.4535
+              ],
+              "distance_A": 2.1843941016297914
+            },
+            {
+              "label": "O7",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                0,
+                0
+              ],
+              "xyz": [
+                0.87094,
+                0.29176,
+                0.3714
+              ],
+              "distance_A": 2.7366576358384784
+            },
+            {
+              "label": "O9",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                2,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.9054,
+                0.052710000000000035,
+                0.54
+              ],
+              "distance_A": 2.850213214493314
+            },
+            {
+              "label": "O11",
+              "element": "O",
+              "operation": "-x,y+1/2,-z",
+              "image": [
+                1,
+                -1,
+                1
+              ],
+              "xyz": [
+                0.37278,
+                0.15513,
+                0.5538000000000001
+              ],
+              "distance_A": 2.956158100785319
+            },
+            {
+              "label": "O6",
+              "element": "O",
+              "operation": "x,y,z",
+              "image": [
+                0,
+                0,
+                0
+              ],
+              "xyz": [
+                0.6718,
+                0.27512,
+                0.094
+              ],
+              "distance_A": 3.1191250294586137
+            }
+          ]
+        }
+      },
+      "source": {
+        "path": "examples/validation/cod/2300456.cif",
+        "identifier": "COD 2300456",
+        "doi": "10.1107/S1600576714003379",
+        "temperature_K": 298.0,
+        "orbit_check_max_A": 0.0
+      },
+      "non_H": {
+        "Rwp_percent": 37.186278918892654,
+        "coefficients": [
+          0.41097859472763393,
+          381.52823831957903,
+          92.27529393259219,
+          -74.59698565182812,
+          -6.570433982861108,
+          45.46001323886859,
+          -32.738435502774706
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 37.05574944277047,
+        "coefficients": [
+          0.3999592255680139,
+          377.96400283372157,
+          102.5743861329875,
+          -78.06490309160995,
+          -1.2723246817638834,
+          45.302130046492984,
+          -34.32403816286561
+        ]
+      },
+      "sugar_registration": {
+        "rms_A": 0.5763896374475714,
+        "max_A": 1.925494769023594,
+        "axis_matrix": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "origin": [
+          0.5,
+          0.8431168151773696,
+          0.5
+        ],
+        "asymmetric_sites": [
+          {
+            "label": "C1",
+            "reference": "C8",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.33846495048487857
+          },
+          {
+            "label": "O2",
+            "reference": "O7",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.417714030604174
+          },
+          {
+            "label": "C3",
+            "reference": "C7",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.10104403710758525
+          },
+          {
+            "label": "C4",
+            "reference": "C6",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.224348091292798
+          },
+          {
+            "label": "C5",
+            "reference": "C5",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.29748546976499013
+          },
+          {
+            "label": "C6",
+            "reference": "C4",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.3772668086699357
+          },
+          {
+            "label": "O7",
+            "reference": "O3",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.5210130587513045
+          },
+          {
+            "label": "C8",
+            "reference": "C3",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.516156432562662
+          },
+          {
+            "label": "C9",
+            "reference": "C10",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.4296681161435919
+          },
+          {
+            "label": "C10",
+            "reference": "C11",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.4365420600703192
+          },
+          {
+            "label": "O11",
+            "reference": "O2",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.45805489066117916
+          },
+          {
+            "label": "C12",
+            "reference": "C12",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.3656053134834315
+          },
+          {
+            "label": "O13",
+            "reference": "O10",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.37347106351568254
+          },
+          {
+            "label": "C14",
+            "reference": "C2",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.4871854237933687
+          },
+          {
+            "label": "C15",
+            "reference": "C1",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.30199025376376826
+          },
+          {
+            "label": "O16",
+            "reference": "O1",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 1.925494769023593
+          },
+          {
+            "label": "O17",
+            "reference": "O4",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.4210927524187853
+          },
+          {
+            "label": "O18",
+            "reference": "O5",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.25208888675041075
+          },
+          {
+            "label": "O19",
+            "reference": "O6",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.13728525927041893
+          },
+          {
+            "label": "C20",
+            "reference": "C9",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.63682812051576
+          },
+          {
+            "label": "O21",
+            "reference": "O8",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.7230996054055069
+          },
+          {
+            "label": "O22",
+            "reference": "O9",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.5866323181734118
+          },
+          {
+            "label": "O23",
+            "reference": "O11",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.31046819791440783
+          }
+        ]
+      },
+      "water_displacement_A": 3.325483027786138,
+      "water_vector_A": [
+        -1.4019145466220628,
+        1.2068102672909722,
+        -2.7635270852344123
+      ],
+      "swap_water": {
+        "Rwp_percent": 30.508383237046953,
+        "coefficients": [
+          0.4833722826708251,
+          355.8545086738858,
+          78.44350618177535,
+          -72.55202732479553,
+          -18.145681034069007,
+          41.66359615434328,
+          -34.050494445795024
+        ]
+      }
+    },
+    "reference_pair": {
+      "rms_A": 0.8876044184486875,
+      "max_A": 3.269696525610735,
+      "axis_matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "origin": [
+        0.5,
+        0.4760560791666667,
+        0.5
+      ]
+    }
+  },
+  "sucrose": {
+    "points": 22053,
+    "fitted_full_Rwp_percent": 9.91905147290911,
+    "common_Uiso_A2": {
+      "O": 0.00659927529335434,
+      "C": 0.00744966587589331,
+      "H": 0.00989891294003151
+    },
+    "background_terms": 6,
+    "curves": [
+      "non_H_own",
+      "with_H_own",
+      "non_H_primary",
+      "with_H_primary",
+      "non_H_secondary",
+      "with_H_secondary"
+    ],
+    "own": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C18",
+          "C15",
+          "C16",
+          "C23",
+          "C22",
+          "C13",
+          "O6",
+          "O4",
+          "C14",
+          "C12",
+          "C17",
+          "C21",
+          "O5",
+          "C20",
+          "O11",
+          "O1",
+          "O2",
+          "C19",
+          "O9",
+          "O10",
+          "O8",
+          "O3",
+          "O7"
+        ]
+      },
+      "non_H": {
+        "Rwp_percent": 12.156826463190196,
+        "coefficients": [
+          0.1148229372383844,
+          316.98728408640216,
+          -73.08305943138667,
+          39.751405529071356,
+          3.5236520979596446,
+          -15.708312491974166,
+          1.126975817062461
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 9.917013499939186,
+        "coefficients": [
+          0.11316984259978856,
+          318.24850741265334,
+          -71.82309534527579,
+          42.20500897739084,
+          0.8373560952806121,
+          -18.306411775722243,
+          1.961729721454642
+        ]
+      }
+    },
+    "primary": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C6",
+          "C5",
+          "C4",
+          "C3",
+          "C2",
+          "C1",
+          "O5",
+          "O1",
+          "C2'",
+          "C3'",
+          "C4'",
+          "C5'",
+          "O2'",
+          "C6'",
+          "O6'",
+          "O4'",
+          "O3'",
+          "C1'",
+          "O1'",
+          "O2",
+          "O3",
+          "O4",
+          "O6"
+        ]
+      },
+      "source": {
+        "path": "examples/validation/cod/2300557.cif",
+        "identifier": "COD 2300557",
+        "doi": "10.1107/S1600576715018233",
+        "temperature_K": 298.0,
+        "orbit_check_max_A": 0.0
+      },
+      "non_H": {
+        "Rwp_percent": 13.222408449041529,
+        "coefficients": [
+          0.11218605510564525,
+          318.59709322836477,
+          -71.24792282805194,
+          37.369122988999386,
+          1.7540945184323355,
+          -15.89787776143699,
+          1.3754112251575983
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 11.330079665753532,
+        "coefficients": [
+          0.10996632532666058,
+          320.4740739670672,
+          -69.5980426375788,
+          39.27507519013721,
+          -0.24656012668257762,
+          -17.81346261860142,
+          1.6208407041628954
+        ]
+      },
+      "sugar_registration": {
+        "rms_A": 0.046034765369475684,
+        "max_A": 0.0901817116577572,
+        "axis_matrix": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          0.5,
+          0.33653921865374237,
+          0.5
+        ],
+        "asymmetric_sites": [
+          {
+            "label": "O1",
+            "reference": "O4'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.025788292978798973
+          },
+          {
+            "label": "O2",
+            "reference": "O3'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03452445543222363
+          },
+          {
+            "label": "O3",
+            "reference": "O4",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03984946766728515
+          },
+          {
+            "label": "O4",
+            "reference": "O1",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.0184755788401176
+          },
+          {
+            "label": "O5",
+            "reference": "O2'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03390650492275699
+          },
+          {
+            "label": "O6",
+            "reference": "O5",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.04646945406956763
+          },
+          {
+            "label": "O7",
+            "reference": "O6",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.050171168964551024
+          },
+          {
+            "label": "O8",
+            "reference": "O3",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.07646120250359881
+          },
+          {
+            "label": "O9",
+            "reference": "O1'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.050727002880678405
+          },
+          {
+            "label": "O10",
+            "reference": "O2",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.016806123397202256
+          },
+          {
+            "label": "O11",
+            "reference": "O6'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03182091851528067
+          },
+          {
+            "label": "C12",
+            "reference": "C3'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.023829134786478898
+          },
+          {
+            "label": "C13",
+            "reference": "C1",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03151720960219261
+          },
+          {
+            "label": "C14",
+            "reference": "C2'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03225069785058257
+          },
+          {
+            "label": "C15",
+            "reference": "C5",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.02673921535557725
+          },
+          {
+            "label": "C16",
+            "reference": "C4",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.09018171165775622
+          },
+          {
+            "label": "C17",
+            "reference": "C4'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.060010486589234774
+          },
+          {
+            "label": "C18",
+            "reference": "C6",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.0371640440153273
+          },
+          {
+            "label": "C19",
+            "reference": "C1'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.0354138044523592
+          },
+          {
+            "label": "C20",
+            "reference": "C6'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.022899914659588842
+          },
+          {
+            "label": "C21",
+            "reference": "C5'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04269089987524268
+          },
+          {
+            "label": "C22",
+            "reference": "C2",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.07657565613142943
+          },
+          {
+            "label": "C23",
+            "reference": "C3",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05931452597843928
+          }
+        ]
+      }
+    },
+    "secondary": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C(22)",
+          "C(20)",
+          "C(23)",
+          "C(17)",
+          "C(13)",
+          "C(21)",
+          "O(8)",
+          "O(3)",
+          "C(16)",
+          "C(14)",
+          "C(19)",
+          "C(11)",
+          "O(5)",
+          "C(18)",
+          "O(7)",
+          "O(4)",
+          "O(10)",
+          "C(15)",
+          "O(2)",
+          "O(1)",
+          "O(9)",
+          "O(11)",
+          "O(6)"
+        ]
+      },
+      "source": {
+        "path": "examples/validation/cod/2300264.cif",
+        "identifier": "COD 2300264",
+        "doi": "10.1107/S0021889809048006",
+        "temperature_K": 293.1,
+        "orbit_check_max_A": 0.0
+      },
+      "non_H": {
+        "Rwp_percent": 14.096912354971716,
+        "coefficients": [
+          0.11068407790055043,
+          319.59327447315775,
+          -70.02774872174567,
+          35.143356308949734,
+          2.6630487014968334,
+          -16.806912238647325,
+          0.58814956394754
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 12.390874384990616,
+        "coefficients": [
+          0.1094188386002919,
+          320.8896080974578,
+          -69.6730483007559,
+          38.97185374946856,
+          -0.5349754865430925,
+          -18.624202615502487,
+          1.6842619287697296
+        ]
+      },
+      "sugar_registration": {
+        "rms_A": 0.05956407020434979,
+        "max_A": 0.10821288939283645,
+        "axis_matrix": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          0.0,
+          0.8483331316972209,
+          0.5
+        ],
+        "asymmetric_sites": [
+          {
+            "label": "O1",
+            "reference": "O(4)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.08875961291045714
+          },
+          {
+            "label": "O2",
+            "reference": "O(10)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03506294821298996
+          },
+          {
+            "label": "O3",
+            "reference": "O(11)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.030275667417855697
+          },
+          {
+            "label": "O4",
+            "reference": "O(3)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.029945856787473316
+          },
+          {
+            "label": "O5",
+            "reference": "O(5)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.04639105766947939
+          },
+          {
+            "label": "O6",
+            "reference": "O(8)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.05498180909372043
+          },
+          {
+            "label": "O7",
+            "reference": "O(6)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.057603862738754306
+          },
+          {
+            "label": "O8",
+            "reference": "O(9)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.10821288939283628
+          },
+          {
+            "label": "O9",
+            "reference": "O(2)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.06355649477680406
+          },
+          {
+            "label": "O10",
+            "reference": "O(1)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.028395407414772113
+          },
+          {
+            "label": "O11",
+            "reference": "O(7)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.06498901666624522
+          },
+          {
+            "label": "C12",
+            "reference": "C(14)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.0526283732173908
+          },
+          {
+            "label": "C13",
+            "reference": "C(21)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.016665700568076477
+          },
+          {
+            "label": "C14",
+            "reference": "C(16)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.026289668033571734
+          },
+          {
+            "label": "C15",
+            "reference": "C(20)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.02711463916666277
+          },
+          {
+            "label": "C16",
+            "reference": "C(23)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.09229156602801253
+          },
+          {
+            "label": "C17",
+            "reference": "C(19)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04843918106632856
+          },
+          {
+            "label": "C18",
+            "reference": "C(22)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.06035058499584767
+          },
+          {
+            "label": "C19",
+            "reference": "C(15)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.08348489107175962
+          },
+          {
+            "label": "C20",
+            "reference": "C(18)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.0678386205027196
+          },
+          {
+            "label": "C21",
+            "reference": "C(11)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04422950387231015
+          },
+          {
+            "label": "C22",
+            "reference": "C(13)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.06849499005951779
+          },
+          {
+            "label": "C23",
+            "reference": "C(17)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.06486718176740766
+          }
+        ]
+      }
+    }
+  },
+  "sucrose-8714": {
+    "points": 22053,
+    "fitted_full_Rwp_percent": 11.709597690743124,
+    "common_Uiso_A2": {
+      "O": 0.00615149219715398,
+      "C": 0.00551801653211613,
+      "H": 0.00922723829573097
+    },
+    "background_terms": 6,
+    "curves": [
+      "non_H_own",
+      "with_H_own",
+      "non_H_primary",
+      "with_H_primary",
+      "non_H_secondary",
+      "with_H_secondary"
+    ],
+    "own": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C19",
+          "C21",
+          "C15",
+          "C22",
+          "C16",
+          "C14",
+          "O2",
+          "O3",
+          "C13",
+          "C12",
+          "C20",
+          "C17",
+          "O1",
+          "C18",
+          "O10",
+          "O6",
+          "O5",
+          "C23",
+          "O4",
+          "O8",
+          "O11",
+          "O7",
+          "O9"
+        ]
+      },
+      "non_H": {
+        "Rwp_percent": 13.788783572955591,
+        "coefficients": [
+          0.01986073890587013,
+          67.13908086414233,
+          -26.853812046157888,
+          12.920920771988786,
+          0.4228847567275919,
+          -3.9542584426237597,
+          1.383856030092996
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 11.711631621441933,
+        "coefficients": [
+          0.01960989462003987,
+          67.33206559963969,
+          -26.59670218479222,
+          13.343636209020316,
+          0.0887269698851569,
+          -4.392883246105174,
+          1.5766907238646277
+        ]
+      }
+    },
+    "primary": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C6",
+          "C5",
+          "C4",
+          "C3",
+          "C2",
+          "C1",
+          "O5",
+          "O1",
+          "C2'",
+          "C3'",
+          "C4'",
+          "C5'",
+          "O2'",
+          "C6'",
+          "O6'",
+          "O4'",
+          "O3'",
+          "C1'",
+          "O1'",
+          "O2",
+          "O3",
+          "O4",
+          "O6"
+        ]
+      },
+      "source": {
+        "path": "examples/validation/cod/2300557.cif",
+        "identifier": "COD 2300557",
+        "doi": "10.1107/S1600576715018233",
+        "temperature_K": 298.0,
+        "orbit_check_max_A": 0.0
+      },
+      "non_H": {
+        "Rwp_percent": 14.474989623712736,
+        "coefficients": [
+          0.019514508708786873,
+          67.32425122200098,
+          -26.70505751065647,
+          12.566316152475668,
+          0.12352334470588623,
+          -4.084373831337529,
+          1.183512300603214
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 12.565942465792759,
+        "coefficients": [
+          0.01917446223051509,
+          67.62960273007504,
+          -26.464557254044628,
+          12.946409972515431,
+          -0.2373626547066181,
+          -4.403722861495847,
+          1.2375683986840438
+        ]
+      },
+      "sugar_registration": {
+        "rms_A": 0.0373540616687347,
+        "max_A": 0.06153776370100609,
+        "axis_matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          0.0,
+          0.2617935215495901,
+          0.5
+        ],
+        "asymmetric_sites": [
+          {
+            "label": "O1",
+            "reference": "O2'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.034462905213783104
+          },
+          {
+            "label": "O2",
+            "reference": "O5",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03514636521682849
+          },
+          {
+            "label": "O3",
+            "reference": "O1",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.022423862261340265
+          },
+          {
+            "label": "O4",
+            "reference": "O1'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.057682653128693424
+          },
+          {
+            "label": "O5",
+            "reference": "O3'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.052694510210214575
+          },
+          {
+            "label": "O6",
+            "reference": "O4'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03319287896912455
+          },
+          {
+            "label": "O7",
+            "reference": "O4",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.040591455267616504
+          },
+          {
+            "label": "O8",
+            "reference": "O2",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.011315976093870452
+          },
+          {
+            "label": "O9",
+            "reference": "O6",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.033347818105392196
+          },
+          {
+            "label": "O10",
+            "reference": "O6'",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.010698768023971504
+          },
+          {
+            "label": "O11",
+            "reference": "O3",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.024814167792403124
+          },
+          {
+            "label": "C12",
+            "reference": "C3'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.022930605669404292
+          },
+          {
+            "label": "C13",
+            "reference": "C2'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03274948893997333
+          },
+          {
+            "label": "C14",
+            "reference": "C1",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.029651869455243226
+          },
+          {
+            "label": "C15",
+            "reference": "C4",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05428843053455324
+          },
+          {
+            "label": "C16",
+            "reference": "C2",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03648594891970208
+          },
+          {
+            "label": "C17",
+            "reference": "C5'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03860998455307257
+          },
+          {
+            "label": "C18",
+            "reference": "C6'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.012277223690074446
+          },
+          {
+            "label": "C19",
+            "reference": "C6",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.02998942226775424
+          },
+          {
+            "label": "C20",
+            "reference": "C4'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.06153776370100609
+          },
+          {
+            "label": "C21",
+            "reference": "C5",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04447700675151024
+          },
+          {
+            "label": "C22",
+            "reference": "C3",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.03286876202375278
+          },
+          {
+            "label": "C23",
+            "reference": "C1'",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04691080708711979
+          }
+        ]
+      }
+    },
+    "secondary": {
+      "chemistry": {
+        "heavy_bonds": 24,
+        "stereo": {
+          "inverted": false,
+          "canonical_isomeric_smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+          "match": true
+        },
+        "labels_in_smiles_order": [
+          "C(22)",
+          "C(20)",
+          "C(23)",
+          "C(17)",
+          "C(13)",
+          "C(21)",
+          "O(8)",
+          "O(3)",
+          "C(16)",
+          "C(14)",
+          "C(19)",
+          "C(11)",
+          "O(5)",
+          "C(18)",
+          "O(7)",
+          "O(4)",
+          "O(10)",
+          "C(15)",
+          "O(2)",
+          "O(1)",
+          "O(9)",
+          "O(11)",
+          "O(6)"
+        ]
+      },
+      "source": {
+        "path": "examples/validation/cod/2300264.cif",
+        "identifier": "COD 2300264",
+        "doi": "10.1107/S0021889809048006",
+        "temperature_K": 293.1,
+        "orbit_check_max_A": 0.0
+      },
+      "non_H": {
+        "Rwp_percent": 15.276029879485822,
+        "coefficients": [
+          0.019247472231215472,
+          67.49018514805454,
+          -26.456415955303182,
+          12.140396491003694,
+          0.3323914764513938,
+          -4.270167684746562,
+          1.0628515500501308
+        ]
+      },
+      "with_H": {
+        "Rwp_percent": 13.789361909635693,
+        "coefficients": [
+          0.019035388935315863,
+          67.74086742012162,
+          -26.45842430924058,
+          12.880571884378256,
+          -0.2620467960801103,
+          -4.577484606184949,
+          1.2690933254224428
+        ]
+      },
+      "sugar_registration": {
+        "rms_A": 0.06107582022351111,
+        "max_A": 0.10520935037594262,
+        "axis_matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          0.5,
+          0.7735874345930687,
+          0.5
+        ],
+        "asymmetric_sites": [
+          {
+            "label": "O1",
+            "reference": "O(5)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.049546437662247
+          },
+          {
+            "label": "O2",
+            "reference": "O(8)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.04050391658531202
+          },
+          {
+            "label": "O3",
+            "reference": "O(3)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.032339728347112025
+          },
+          {
+            "label": "O4",
+            "reference": "O(2)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.07321316042191467
+          },
+          {
+            "label": "O5",
+            "reference": "O(10)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.06840658834499717
+          },
+          {
+            "label": "O6",
+            "reference": "O(4)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.09389010113952805
+          },
+          {
+            "label": "O7",
+            "reference": "O(11)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.028207770416549323
+          },
+          {
+            "label": "O8",
+            "reference": "O(1)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.03300299614624052
+          },
+          {
+            "label": "O9",
+            "reference": "O(6)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.06446881841676898
+          },
+          {
+            "label": "O10",
+            "reference": "O(7)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.04862858508558058
+          },
+          {
+            "label": "O11",
+            "reference": "O(9)",
+            "element": "O",
+            "multiplicity": 2,
+            "distance_A": 0.08987814200075714
+          },
+          {
+            "label": "C12",
+            "reference": "C(14)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05786133457349347
+          },
+          {
+            "label": "C13",
+            "reference": "C(16)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.028674391355735736
+          },
+          {
+            "label": "C14",
+            "reference": "C(21)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.038831347937932706
+          },
+          {
+            "label": "C15",
+            "reference": "C(23)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.08272725629910149
+          },
+          {
+            "label": "C16",
+            "reference": "C(13)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05218510298562861
+          },
+          {
+            "label": "C17",
+            "reference": "C(11)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.06108087527630979
+          },
+          {
+            "label": "C18",
+            "reference": "C(18)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05905895560441649
+          },
+          {
+            "label": "C19",
+            "reference": "C(22)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05206397760791486
+          },
+          {
+            "label": "C20",
+            "reference": "C(19)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.04773383420042099
+          },
+          {
+            "label": "C21",
+            "reference": "C(20)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.05596607990617913
+          },
+          {
+            "label": "C22",
+            "reference": "C(17)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.060509283529767165
+          },
+          {
+            "label": "C23",
+            "reference": "C(15)",
+            "element": "C",
+            "multiplicity": 2,
+            "distance_A": 0.10520935037594262
+          }
+        ]
+      }
+    }
+  }
+}

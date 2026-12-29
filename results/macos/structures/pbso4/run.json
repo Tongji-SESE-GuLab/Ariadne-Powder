@@ -1,0 +1,15 @@
+{
+  "points": 3400,
+  "rwp_percent": 7.843452911446391,
+  "converged": true,
+  "evaluations": 7,
+  "at_bound": [],
+  "indexed_peaks": 28,
+  "pawley_rwp_percent": 6.756361287231026,
+  "task": "solve",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.7415670000191312,
+  "config_file": "pbso4.json"
+}

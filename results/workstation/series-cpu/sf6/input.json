@@ -1,0 +1,14 @@
+{
+  "task": "rmc-transform",
+  "data": "sf6_190k_fq.dat",
+  "reference": "sf6_190k_gr.dat",
+  "transform": {
+    "bbar2_barn": 0.27593,
+    "number_density": 0.06859483480893888,
+    "compare_range": [
+      1.5,
+      25.0
+    ],
+    "low_q": "constant"
+  }
+}

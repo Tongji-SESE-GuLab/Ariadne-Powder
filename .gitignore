@@ -1,0 +1,17 @@
+.venv/
+.cache/
+build/
+dist/
+*.so
+*.pyd
+*.egg-info/
+*.pyc
+__pycache__/
+.pytest_cache/
+.DS_Store
+.ruff_cache/
+work/
+output/playwright/
+.playwright-cli/
+/wheels/*.whl
+/results/**/*.npy

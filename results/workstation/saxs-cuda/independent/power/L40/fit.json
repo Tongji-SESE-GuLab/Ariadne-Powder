@@ -1,0 +1,90 @@
+{
+  "backend": "cuda",
+  "points": 159,
+  "model": "lognormal_spheres_and_power_law",
+  "parameters": {
+    "median_radius_A": 49.609086181955355,
+    "log_sigma": 0.19782414550151756,
+    "L40.power_exponent": 2.2408656006584113,
+    "L40.unmodulated_I0": 777.8361647444269,
+    "L40.low_q_amplitude": 8903.240037236137,
+    "L40.background": 0.7097710712390957
+  },
+  "shared": [
+    "median_radius_A",
+    "log_sigma"
+  ],
+  "conditional_esd": {
+    "median_radius_A": 3.7758055030271023,
+    "log_sigma": 0.04850094109143262,
+    "L40.power_exponent": 0.11656018026750786,
+    "L40.unmodulated_I0": 16.76196203476995,
+    "L40.low_q_amplitude": 746.5395846621647,
+    "L40.background": 0.18951267575698463
+  },
+  "weighted_sse": 35084.025311335026,
+  "rwp_percent": 18.836348336834703,
+  "converged": true,
+  "message": "objective converged",
+  "evaluations": 25,
+  "at_bound": [],
+  "datasets": {
+    "L40": {
+      "parameters": {
+        "median_radius_A": 49.609086181955355,
+        "log_sigma": 0.19782414550151756,
+        "power_exponent": 2.2408656006584113,
+        "unmodulated_I0": 777.8361647444269,
+        "low_q_amplitude": 8903.240037236137,
+        "background": 0.7097710712390957
+      },
+      "reference_q_A_inverse": 0.0001797589722580183,
+      "rwp_percent": 18.836348336834703,
+      "points": 159,
+      "backend": "cuda",
+      "q_range_A_inverse": [
+        0.0001797589722580183,
+        0.2000166801463311
+      ],
+      "weighted_sse": 35084.025311335026,
+      "converged": true,
+      "message": "objective converged",
+      "evaluations": 25,
+      "at_bound": []
+    }
+  },
+  "iteration_transfer_bytes": {
+    "h2d": 64,
+    "d2h": 360
+  },
+  "final_residual_bytes": 1272,
+  "attempts": [
+    {
+      "median": 140.0,
+      "sigma": 0.1,
+      "power": 4.0,
+      "converged": true,
+      "rwp_percent": 18.836348336834703,
+      "evaluations": 25,
+      "at_bound": []
+    },
+    {
+      "median": 100.0,
+      "sigma": 0.17,
+      "power": 2.0,
+      "converged": true,
+      "rwp_percent": 18.836348336836636,
+      "evaluations": 26,
+      "at_bound": []
+    },
+    {
+      "median": 180.0,
+      "sigma": 0.08,
+      "power": 5.0,
+      "converged": true,
+      "rwp_percent": 18.83634833684218,
+      "evaluations": 27,
+      "at_bound": []
+    }
+  ]
+}

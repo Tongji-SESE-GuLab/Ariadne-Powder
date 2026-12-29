@@ -1,0 +1,58 @@
+{
+  "task": "pdf-fit",
+  "model": "pairs",
+  "cif": "LaMnO3-Pm3m.cif",
+  "isotropic": true,
+  "data": "880K.gr",
+  "range": [
+    1.5,
+    19.5
+  ],
+  "pdf": {
+    "radiation": "neutron",
+    "qmin": 2,
+    "qmax": 32,
+    "qdamp": 0.03
+  },
+  "variables": {
+    "cell.a": [
+      3.84,
+      4.16
+    ],
+    "La1.Uiso": [
+      0.0003,
+      0.16
+    ],
+    "Mn2.Uiso": [
+      0.0003,
+      0.16
+    ],
+    "O3.Uiso": [
+      0.0003,
+      0.16
+    ],
+    "pdf.delta2": [
+      0.0,
+      2.9
+    ],
+    "pdf.qdamp": [
+      0.0,
+      0.15
+    ]
+  },
+  "optimizer": {
+    "iterations": 400,
+    "tol": 1e-08,
+    "start": [
+      3.9558970971499443,
+      0.025202652819632264,
+      0.0052320315015934316,
+      0.09837133481132539,
+      2.898002754434526,
+      0.021081369285549295
+    ]
+  },
+  "coordination": {
+    "Mn-O": 2.5
+  }
+}

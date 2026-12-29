@@ -1,0 +1,165 @@
+{
+  "backend": "cuda",
+  "radiation": "neutron",
+  "points": 1796,
+  "parameters": {
+    "amplitude": 0.39891701880243496,
+    "cell.a": 4.751789982267427,
+    "cell.c": 12.9707784834435,
+    "Al1.z": 0.35210219907914625,
+    "O1.x": 0.306640821340747,
+    "Al1.Uiso": 0.0013375873015317899,
+    "O1.Uiso": 0.0035762771015565445,
+    "pdf.qdamp": 0.030366184070174343,
+    "pdf.qbroad": 0.0,
+    "pdf.delta2": 0.0
+  },
+  "weighted_sse": 10.017266077842649,
+  "Rw_percent": 7.1145753620832,
+  "evaluations": 7,
+  "converged": true,
+  "message": "objective converged",
+  "space_group": "R -3 c:H",
+  "conditional_esd": null,
+  "weighting": "unit",
+  "at_bound": [
+    "pdf.qbroad",
+    "pdf.delta2"
+  ],
+  "r_range_A": [
+    1.55,
+    19.5
+  ],
+  "Q_range_A_inverse": [
+    0.0,
+    11.2
+  ],
+  "optimizer": "cuda_graph_lm",
+  "transfer": {
+    "plan_h2d_bytes": 31767824,
+    "h2d_bytes": 28832,
+    "d2h_bytes": 15112,
+    "graphs": 2,
+    "distance_partitions": 16,
+    "device_steps": 7,
+    "slots": 8
+  },
+  "termination": "sine",
+  "cell_A_deg": [
+    4.751789982267427,
+    4.751789982267427,
+    12.9707784834435,
+    90.0,
+    90.0,
+    120.0
+  ],
+  "pair_rows": 96780,
+  "fixed_pdf": {
+    "diameter": 0.0
+  },
+  "model": "symmetry_pair_sum",
+  "coordination": [
+    {
+      "site": "Al1",
+      "coordination_number": 6,
+      "contacts": [
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-x+1/3,-y+2/3,-z+2/3",
+          "image": [
+            0,
+            -1,
+            0
+          ],
+          "xyz": [
+            0.02669251199258632,
+            -0.33333333333333337,
+            0.41666666666666663
+          ],
+          "distance_A": 1.8512557971150303
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "y+1/3,-x+y+2/3,-z+2/3",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.3333333333333333,
+            0.36002584532591964,
+            0.41666666666666663
+          ],
+          "distance_A": 1.8512557971150305
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x-y+1/3,x+2/3,-z+2/3",
+          "image": [
+            -1,
+            -1,
+            0
+          ],
+          "xyz": [
+            -0.36002584532591975,
+            -0.026692511992586376,
+            0.41666666666666663
+          ],
+          "distance_A": 1.8512557971150305
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "x,y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.306640821340747,
+            0.0,
+            0.25
+          ],
+          "distance_A": 1.9690122081006767
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-y,x-y,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            0.0,
+            0.306640821340747,
+            0.25
+          ],
+          "distance_A": 1.9690122081006767
+        },
+        {
+          "label": "O1",
+          "element": "O",
+          "operation": "-x+y,-x,z",
+          "image": [
+            0,
+            0,
+            0
+          ],
+          "xyz": [
+            -0.306640821340747,
+            -0.306640821340747,
+            0.25
+          ],
+          "distance_A": 1.9690122081006767
+        }
+      ]
+    }
+  ]
+}

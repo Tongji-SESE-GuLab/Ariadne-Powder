@@ -1,0 +1,30 @@
+{
+  "data": "../structure/Quinoli.gda",
+  "unit": "cdeg",
+  "instrument": "../structure/BNL-I.instprm",
+  "peaks": {
+    "snr": 6.0,
+    "separation": 0.045
+  },
+  "index": {
+    "tolerance": 0.035,
+    "seed_count": 8,
+    "recall_beta": 3.0,
+    "molecular_crystal": {
+      "formula": {
+        "C": 9,
+        "N": 2,
+        "H": 8
+      },
+      "density_g_cm3": [
+        1.0,
+        1.9
+      ],
+      "zprime": 1
+    }
+  },
+  "task": "index",
+  "systems": [
+    "orthorhombic"
+  ]
+}

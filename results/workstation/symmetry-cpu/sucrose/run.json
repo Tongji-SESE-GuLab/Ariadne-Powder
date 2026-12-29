@@ -1,0 +1,20 @@
+{
+  "candidate_count": 17,
+  "first_groups": [
+    "P 1 21 1"
+  ],
+  "first_cell": [
+    11.78509711595297,
+    8.663446110078311,
+    7.714950432801774,
+    90.0,
+    116.65281106264005,
+    90.0
+  ],
+  "task": "index",
+  "version": "0.1.0",
+  "backend": "cpu",
+  "cpu_threads": 6,
+  "wall_seconds": 0.8061356930993497,
+  "config_file": "sucrose.json"
+}

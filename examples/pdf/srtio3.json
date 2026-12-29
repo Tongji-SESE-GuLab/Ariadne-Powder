@@ -1,0 +1,76 @@
+{
+  "task": "rmc-transform",
+  "data": "srtio3_wk_5k_rmc.fq",
+  "reference": "srtio3_wk_5k_rmc.gr",
+  "transform": {
+    "bbar2_barn": 0.176248832,
+    "number_density": 0.08435508429181798,
+    "compare_range": [
+      1.5,
+      25.0
+    ],
+    "low_q": "constant"
+  },
+  "fit": {
+    "cif": "srtio3.cif",
+    "range": [
+      1.5,
+      19.5
+    ],
+    "pdf": {
+      "qmax": 39.931,
+      "radiation": "neutron",
+      "qdamp": 0.018,
+      "qbroad": 0.01,
+      "delta2": 1.0
+    },
+    "variables": {
+      "cell.a": [
+        5.40142974,
+        5.621896260000001
+      ],
+      "cell.c": [
+        7.6485423,
+        7.9607277000000005
+      ],
+      "Ti1.Uiso": [
+        0.0001,
+        0.035
+      ],
+      "O2.Uiso": [
+        0.0001,
+        0.035
+      ],
+      "O3.Uiso": [
+        0.0001,
+        0.035
+      ],
+      "O3.x": {
+        "lower": 0.222,
+        "upper": 0.25,
+        "ties": {
+          "O3.y": -1.0
+        }
+      },
+      "Sr4.Uiso": [
+        0.0001,
+        0.035
+      ],
+      "pdf.qdamp": [
+        0,
+        0.15
+      ],
+      "pdf.delta2": [
+        0,
+        2.2
+      ],
+      "pdf.qbroad": [
+        0,
+        0.1
+      ]
+    },
+    "coordination": {
+      "Ti-O": 2.46
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "task": "refine",
+  "cif": "lab6.cif",
+  "data": "lab6.xye",
+  "instrument": "aps.instprm",
+  "terms": 6,
+  "variables": {
+    "B1.x": [
+      0.12,
+      0.32
+    ],
+    "La1.Uiso": [
+      0,
+      0.05
+    ],
+    "B1.Uiso": [
+      0,
+      0.05
+    ]
+  }
+}

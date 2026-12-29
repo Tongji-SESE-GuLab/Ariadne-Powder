@@ -1,0 +1,94 @@
+{
+  "task": "bragg-pdf",
+  "cif": "../ni.cif",
+  "variables": {},
+  "bragg": {
+    "data": "../total/ni300mesh_300k_nor_1-5.chi",
+    "range": [
+      2.0,
+      31.0
+    ],
+    "weight": 1.0,
+    "terms": 9,
+    "margin": 0.7,
+    "instrument": {
+      "wavelength": 0.142774,
+      "W": 32.0,
+      "X": 0,
+      "Y": 25.0,
+      "polarization": 0.5
+    },
+    "variables": {
+      "instrument.zero": [
+        -0.04,
+        0.04
+      ],
+      "instrument.W": [
+        0.1,
+        70.0
+      ],
+      "instrument.Y": [
+        0.0,
+        100.0
+      ],
+      "cell.a": [
+        3.49,
+        3.55
+      ],
+      "Ni1.Uiso": [
+        0.0001,
+        0.04
+      ]
+    }
+  },
+  "gr": {
+    "data": "../Ni-neutron.gr",
+    "range": [
+      1.5,
+      19.5
+    ],
+    "fit_range": [
+      1.5,
+      17.0
+    ],
+    "holdout": [
+      17.5,
+      19.5
+    ],
+    "use_sigma": false,
+    "weight": 1.0,
+    "pdf": {
+      "radiation": "neutron",
+      "qmin": 0.95,
+      "qmax": 27.0,
+      "qdamp": 0.04,
+      "qbroad": 0.004,
+      "delta2": 1.2
+    },
+    "variables": {
+      "pdf.qdamp": [
+        0.0,
+        0.2
+      ],
+      "pdf.qbroad": [
+        0.0,
+        0.09
+      ],
+      "pdf.delta2": [
+        0.0,
+        5.8
+      ],
+      "cell.a": [
+        3.49,
+        3.55
+      ],
+      "Ni1.Uiso": [
+        0.0001,
+        0.04
+      ]
+    }
+  },
+  "coordination": {
+    "Ni-Ni": 2.9
+  }
+}

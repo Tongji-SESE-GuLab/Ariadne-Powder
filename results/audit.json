@@ -1,0 +1,4421 @@
+{
+  "variants": {
+    "macos-cpu": {
+      "repeated_sucrose": {
+        "assignment": {
+          "rms_A": 0.034109022719750595,
+          "max_A": 0.07132134132481108,
+          "operation": "x,y,z",
+          "sign": 1,
+          "origin": [
+            0.5,
+            -0.42525430289584776,
+            0.0
+          ],
+          "sites": 23,
+          "assignments": [
+            {
+              "label": "O1",
+              "reference": "O5",
+              "distance_A": 0.025633466654780408
+            },
+            {
+              "label": "O2",
+              "reference": "O6",
+              "distance_A": 0.016657177075388076
+            },
+            {
+              "label": "O3",
+              "reference": "O4",
+              "distance_A": 0.015855211956030173
+            },
+            {
+              "label": "O4",
+              "reference": "O9",
+              "distance_A": 0.015393397098447406
+            },
+            {
+              "label": "O5",
+              "reference": "O2",
+              "distance_A": 0.03414904782003845
+            },
+            {
+              "label": "O6",
+              "reference": "O1",
+              "distance_A": 0.012554556929106526
+            },
+            {
+              "label": "O7",
+              "reference": "O3",
+              "distance_A": 0.016632683370765313
+            },
+            {
+              "label": "O8",
+              "reference": "O10",
+              "distance_A": 0.02027208570788001
+            },
+            {
+              "label": "O9",
+              "reference": "O7",
+              "distance_A": 0.06282855854285105
+            },
+            {
+              "label": "O10",
+              "reference": "O11",
+              "distance_A": 0.029488598753119565
+            },
+            {
+              "label": "O11",
+              "reference": "O8",
+              "distance_A": 0.07132134132481108
+            },
+            {
+              "label": "C12",
+              "reference": "C12",
+              "distance_A": 0.019017817675418713
+            },
+            {
+              "label": "C13",
+              "reference": "C14",
+              "distance_A": 0.01949637731519751
+            },
+            {
+              "label": "C14",
+              "reference": "C13",
+              "distance_A": 0.029719780659194533
+            },
+            {
+              "label": "C15",
+              "reference": "C16",
+              "distance_A": 0.057628520668415624
+            },
+            {
+              "label": "C16",
+              "reference": "C22",
+              "distance_A": 0.04180849005731401
+            },
+            {
+              "label": "C17",
+              "reference": "C21",
+              "distance_A": 0.04339527742410709
+            },
+            {
+              "label": "C18",
+              "reference": "C20",
+              "distance_A": 0.026646821988194583
+            },
+            {
+              "label": "C19",
+              "reference": "C18",
+              "distance_A": 0.009500350545606655
+            },
+            {
+              "label": "C20",
+              "reference": "C17",
+              "distance_A": 0.010884642693509345
+            },
+            {
+              "label": "C21",
+              "reference": "C15",
+              "distance_A": 0.031018823333148714
+            },
+            {
+              "label": "C22",
+              "reference": "C23",
+              "distance_A": 0.0453169888042871
+            },
+            {
+              "label": "C23",
+              "reference": "C19",
+              "distance_A": 0.030149750775783968
+            }
+          ]
+        },
+        "bonds": 24,
+        "indexed": 28,
+        "Rwp_percent": 11.709597690743124,
+        "seconds": 10.459677708015079,
+        "Pawley_Rwp_percent": 9.00291292973547,
+        "cell_A_deg": [
+          10.8088160489812,
+          8.66336329676342,
+          7.71447175119024,
+          90.0,
+          102.982005063658,
+          90.0
+        ],
+        "cell_relative_change": [
+          -0.00013131555435852427,
+          -0.00012154977314360327,
+          -0.00016336771316738385
+        ],
+        "cross_prediction": [
+          {
+            "source": 8716,
+            "target": 8714,
+            "points": 22053,
+            "transferred_Rwp_percent": 11.724468682527915,
+            "direct_Rwp_percent": 11.709597690743124,
+            "linear_coefficients": [
+              0.019815791697810354,
+              67.48441208648053,
+              -26.48695710445553,
+              13.620998176700224,
+              -0.09030617948546171,
+              -4.509527109357348,
+              1.2671297927283658
+            ]
+          },
+          {
+            "source": 8714,
+            "target": 8716,
+            "points": 22053,
+            "transferred_Rwp_percent": 10.533286794783473,
+            "direct_Rwp_percent": 9.91905147290911,
+            "linear_coefficients": [
+              0.11166899365556299,
+              317.64141655149626,
+              -72.45252949614112,
+              40.6290481345102,
+              1.883450263120412,
+              -17.587383098549044,
+              3.6681102522116253
+            ]
+          }
+        ],
+        "expanded_sites": 90,
+        "max_ASE_Gemmi_distance_A": 1.6233849372430345e-15,
+        "reconstructed_profile_relative_l2": 8.835900921654655e-12,
+        "reconstructed_Rwp_percent": 11.70959769074474,
+        "absolute_Rwp_difference_pp": 1.616484723854228e-12,
+        "external_reference": {
+          "source": {
+            "path": "examples/validation/cod/2300557.cif",
+            "identifier": "COD 2300557",
+            "doi": "10.1107/S1600576715018233",
+            "temperature_K": 298.0,
+            "orbit_check_max_A": 0.0
+          },
+          "sites": 46,
+          "rms_A": 0.0373540616687347,
+          "max_A": 0.06153776370100609,
+          "element_rms_A": {
+            "C": 0.039097037003007054,
+            "O": 0.03535476900261839
+          },
+          "determinant": 1,
+          "selection": "full non-H cell, solved metric",
+          "secondary": [
+            {
+              "source": {
+                "path": "examples/validation/cod/2300264.cif",
+                "identifier": "COD 2300264",
+                "doi": "10.1107/S0021889809048006",
+                "temperature_K": 293.1,
+                "orbit_check_max_A": 0.0
+              },
+              "sites": 46,
+              "rms_A": 0.06107582022351111,
+              "max_A": 0.10520935037594262,
+              "element_rms_A": {
+                "C": 0.0614516784437413,
+                "O": 0.0606631372002809
+              },
+              "determinant": 1
+            }
+          ]
+        }
+      },
+      "powder": {
+        "aminoquinoline": {
+          "expanded_sites": 76,
+          "max_ASE_Gemmi_distance_A": 3.293356686994697e-15,
+          "reconstructed_profile_relative_l2": 9.621449465308273e-14,
+          "reconstructed_Rwp_percent": 7.343089075846604,
+          "absolute_Rwp_difference_pp": 7.993605777301127e-14,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2236168.cif",
+              "identifier": "COD 2236168",
+              "doi": "10.1107/S1600536812042626",
+              "temperature_K": 200.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 44,
+            "rms_A": 0.0536805052757657,
+            "max_A": 0.10156779753300252,
+            "element_rms_A": {
+              "C": 0.047455845146280116,
+              "N": 0.0755944705859732
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 2086616,
+            "failed_classes": 2,
+            "observed": 28,
+            "held_out": 1,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 88,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 21 21 21",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0003748492480325619,
+              "representative": "P 21 21 21",
+              "groups": [
+                "P 21 21 21"
+              ],
+              "cell": [
+                7.6531620175676505,
+                7.750405677480197,
+                12.740190460529618,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 21 21 21": 1.267221182420018
+              },
+              "held_out": {
+                "observed": 1,
+                "matched": 1,
+                "predicted": 2,
+                "f1": 0.6666666666666666
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 9,
+                "N": 2,
+                "H": 8
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 21 21 21"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "heavy_contacts": true
+          },
+          "total_seconds": 1.000657875003526
+        },
+        "lactose": {
+          "expanded_sites": 96,
+          "max_ASE_Gemmi_distance_A": 6.053644677496319e-15,
+          "reconstructed_profile_relative_l2": 8.154463750613743e-13,
+          "reconstructed_Rwp_percent": 9.209791645425408,
+          "absolute_Rwp_difference_pp": 2.646771690706373e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2206486.cif",
+              "identifier": "COD 2206486",
+              "doi": "10.1107/S1600536805021367",
+              "temperature_K": 150.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 48,
+            "rms_A": 0.09190679298207641,
+            "max_A": 0.16198201632431466,
+            "element_rms_A": {
+              "C": 0.0862325937051984,
+              "O": 0.09725048573336113
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": [
+              {
+                "source": {
+                  "path": "examples/validation/cod/2300456.cif",
+                  "identifier": "COD 2300456",
+                  "doi": "10.1107/S1600576714003379",
+                  "temperature_K": 298.0,
+                  "orbit_check_max_A": 0.0
+                },
+                "sites": 48,
+                "rms_A": 0.8812407651452859,
+                "max_A": 2.367306127472184,
+                "element_rms_A": {
+                  "C": 0.3963189268468668,
+                  "O": 1.1815675522502493
+                },
+                "determinant": 1
+              }
+            ]
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 27423410,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0011224974400587376,
+              "representative": "P 1 21 1",
+              "groups": [
+                "P 1 21 1"
+              ],
+              "cell": [
+                7.774593672212657,
+                21.594937567178192,
+                4.8196277319998355,
+                90.0,
+                105.93167466824248,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21 1": 1.5378875276797148,
+                "P 1 21/m 1": 3.0757750553594296
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 85,
+                "f1": 0.5950413223140496
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 12,
+                "H": 24,
+                "O": 12
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "stereo": true,
+            "protons": true
+          },
+          "total_seconds": 7.287908416998107
+        },
+        "jadarite": {
+          "expanded_sites": 60,
+          "max_ASE_Gemmi_distance_A": 3.896515368476852e-15,
+          "reconstructed_profile_relative_l2": 3.666800054787251e-12,
+          "reconstructed_Rwp_percent": 9.993242765628708,
+          "absolute_Rwp_difference_pp": 1.1970868740718288e-11,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2102838.cif",
+              "identifier": "COD 2102838",
+              "doi": "10.1107/S0108768107010130",
+              "temperature_K": 298.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 56,
+            "rms_A": 0.08269102863628831,
+            "max_A": 0.21452336877371614,
+            "element_rms_A": {
+              "B": 0.13217729711835993,
+              "Li": 0.10921811849189982,
+              "Na": 0.023062597327636974,
+              "O": 0.06113282800758,
+              "Si": 0.0309598341790857
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 5876445,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21/c 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0002828330532143731,
+              "representative": "P 1 21/c 1",
+              "groups": [
+                "P 1 21/c 1"
+              ],
+              "cell": [
+                6.763522888624238,
+                13.804326448509896,
+                7.689747069315053,
+                90.0,
+                124.08419504404553,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 65,
+                "f1": 0.7128712871287128
+              }
+            },
+            "prior": null,
+            "leading_groups": [
+              "P 1 21/c 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true,
+            "protons": true,
+            "Li": true
+          },
+          "total_seconds": 3.238808916998096
+        },
+        "sucrose": {
+          "expanded_sites": 90,
+          "max_ASE_Gemmi_distance_A": 2.4123712700847232e-15,
+          "reconstructed_profile_relative_l2": 9.934498722118968e-13,
+          "reconstructed_Rwp_percent": 9.919051472909816,
+          "absolute_Rwp_difference_pp": 7.052136652418994e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2300557.cif",
+              "identifier": "COD 2300557",
+              "doi": "10.1107/S1600576715018233",
+              "temperature_K": 298.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 46,
+            "rms_A": 0.046034765369475684,
+            "max_A": 0.0901817116577572,
+            "element_rms_A": {
+              "C": 0.04950969751355551,
+              "O": 0.04191665924591146
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": [
+              {
+                "source": {
+                  "path": "examples/validation/cod/2300264.cif",
+                  "identifier": "COD 2300264",
+                  "doi": "10.1107/S0021889809048006",
+                  "temperature_K": 293.1,
+                  "orbit_check_max_A": 0.0
+                },
+                "sites": 46,
+                "rms_A": 0.05956407020434979,
+                "max_A": 0.10821288939283645,
+                "element_rms_A": {
+                  "C": 0.058742014700208296,
+                  "O": 0.06044810928062522
+                },
+                "determinant": 1
+              }
+            ]
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 5876445,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.00021086498985136573,
+              "representative": "P 1 21 1",
+              "groups": [
+                "P 1 21 1"
+              ],
+              "cell": [
+                11.785097115952965,
+                8.663446110078313,
+                7.714950432801776,
+                90.0,
+                116.65281106264003,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21 1": 1.614777874258857,
+                "P 1 21/m 1": 3.229555748517714
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 47,
+                "f1": 0.8674698795180723
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 12,
+                "H": 22,
+                "O": 11
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "stereo": true
+          },
+          "total_seconds": 3.9549884169828147
+        },
+        "pbso4": {
+          "expanded_sites": 24,
+          "max_ASE_Gemmi_distance_A": 1.739126120635362e-15,
+          "reconstructed_profile_relative_l2": 1.1718688009710402e-13,
+          "reconstructed_Rwp_percent": 7.843452911446694,
+          "absolute_Rwp_difference_pp": 3.028688411177427e-13,
+          "original_check": {
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "sign": [
+              1.0,
+              1.0,
+              -1.0
+            ],
+            "shift": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "sites": 24,
+            "rms_A": 0.05273960782914511,
+            "element_rms_A": {
+              "O": 0.06428342890910599,
+              "Pb": 0.0046943013648706395,
+              "S": 0.01171853272724837
+            },
+            "max_A": 0.07421121535176578,
+            "selection": "full cell, reference metric"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/cpd/PbSO4-Wyckoff.cif",
+              "identifier": "cpd/PbSO4-Wyckoff.cif",
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 24,
+            "rms_A": 0.05276178654240461,
+            "max_A": 0.07424179232585038,
+            "element_rms_A": {
+              "O": 0.06431039233229445,
+              "Pb": 0.004696206376551998,
+              "S": 0.011725020802194706
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 14953785,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 3,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P n a m",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0011141304489322747,
+              "representative": "P n m a",
+              "groups": [
+                "P n m a"
+              ],
+              "cell": [
+                8.487077129446105,
+                5.401560776994745,
+                6.966950485336918,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": {
+                "observed": 3,
+                "matched": 3,
+                "predicted": 6,
+                "f1": 0.6666666666666666
+              }
+            },
+            "prior": null,
+            "leading_groups": [
+              "P n a 21",
+              "P n m a"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "coordination": true
+          },
+          "total_seconds": 0.7415670000191312
+        },
+        "y2o3": {
+          "expanded_sites": 80,
+          "max_ASE_Gemmi_distance_A": 2.1223298296170123e-15,
+          "reconstructed_profile_relative_l2": 2.692477604584714e-12,
+          "reconstructed_Rwp_percent": 3.922371512702669,
+          "absolute_Rwp_difference_pp": 1.318944953254686e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/1513300.cif",
+              "identifier": "COD 1513300",
+              "doi": "10.1107/S0909049505039208",
+              "temperature_K": 295.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 80,
+            "rms_A": 0.004897834820569893,
+            "max_A": 0.0061977722840036355,
+            "element_rms_A": {
+              "O": 0.006197772284001874,
+              "Y": 0.0015340772136546946
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 36,
+            "classes": 17,
+            "hypotheses": 525,
+            "failed_classes": 0,
+            "observed": 27,
+            "held_out": 0,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "I a -3",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 4.91215142867693e-05,
+              "representative": "I a -3",
+              "groups": [
+                "I a -3"
+              ],
+              "cell": [
+                10.603525887673804,
+                10.603525887673804,
+                10.603525887673804,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": null
+            },
+            "prior": null,
+            "leading_groups": [
+              "I a -3"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true
+          },
+          "total_seconds": 1.3176307909889147
+        },
+        "rutile": {
+          "expanded_sites": 6,
+          "max_ASE_Gemmi_distance_A": 3.605756335823835e-16,
+          "reconstructed_profile_relative_l2": 2.811893196283306e-13,
+          "reconstructed_Rwp_percent": 13.718088826553432,
+          "absolute_Rwp_difference_pp": 7.016609515630989e-13,
+          "original_check": {
+            "axes": [
+              0,
+              1,
+              2
+            ],
+            "sign": [
+              1.0,
+              1.0,
+              -1.0
+            ],
+            "shift": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sites": 6,
+            "rms_A": 0.0029959608122435985,
+            "element_rms_A": {
+              "O": 0.003669287639685527,
+              "Ti": 0.0
+            },
+            "max_A": 0.003669287639685707,
+            "selection": "full cell, reference metric"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/rutile.cif",
+              "identifier": "rutile.cif",
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 6,
+            "rms_A": 0.0029953410672159844,
+            "max_A": 0.003668528610141566,
+            "element_rms_A": {
+              "O": 0.0036685286101413857,
+              "Ti": 0.0
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 68,
+            "classes": 31,
+            "hypotheses": 123711,
+            "failed_classes": 0,
+            "observed": 15,
+            "held_out": 0,
+            "metric_rank_f1": 3,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 5,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 42/m n m",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0008908356502746873,
+              "representative": "P 42 n m",
+              "groups": [
+                "P 42 n m",
+                "P -4 n 2",
+                "P 42/m n m"
+              ],
+              "cell": [
+                4.590977960182924,
+                4.590977960182924,
+                2.9566873014029786,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": null
+            },
+            "prior": null,
+            "leading_groups": [
+              "P -4 n 2",
+              "P 42 n m",
+              "P 42/m n m"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true
+          },
+          "total_seconds": 0.27522462501656264
+        },
+        "rod": {
+          "expanded_sites": 152,
+          "max_ASE_Gemmi_distance_A": 3.939735079375743e-15,
+          "reconstructed_profile_relative_l2": 5.465404599510976e-14,
+          "reconstructed_Rwp_percent": 5.42886547770275,
+          "absolute_Rwp_difference_pp": 1.7408297026122455e-13,
+          "original_check": {
+            "rms_A": 0.09338657584426538,
+            "max_A": 0.16688447728614797,
+            "operation": "x,y,z",
+            "sign": -1,
+            "origin": [
+              0.5,
+              0.5,
+              1.2252098953105761
+            ],
+            "sites": 21,
+            "assignments": [
+              {
+                "label": "C1",
+                "reference": "C3",
+                "distance_A": 0.09030396440968341
+              },
+              {
+                "label": "N2",
+                "reference": "N1",
+                "distance_A": 0.05431057808734039
+              },
+              {
+                "label": "C3",
+                "reference": "C4",
+                "distance_A": 0.09522317697681608
+              },
+              {
+                "label": "C4",
+                "reference": "C14",
+                "distance_A": 0.09235200669827334
+              },
+              {
+                "label": "C5",
+                "reference": "C13",
+                "distance_A": 0.11461535805232978
+              },
+              {
+                "label": "C6",
+                "reference": "C12",
+                "distance_A": 0.1235353185328038
+              },
+              {
+                "label": "C7",
+                "reference": "C11",
+                "distance_A": 0.09338423413308464
+              },
+              {
+                "label": "C8",
+                "reference": "C1",
+                "distance_A": 0.1478262002278359
+              },
+              {
+                "label": "C9",
+                "reference": "C2",
+                "distance_A": 0.0836619116737198
+              },
+              {
+                "label": "C10",
+                "reference": "C21",
+                "distance_A": 0.06391601905575967
+              },
+              {
+                "label": "C11",
+                "reference": "C22",
+                "distance_A": 0.012339105227008734
+              },
+              {
+                "label": "C12",
+                "reference": "C23",
+                "distance_A": 0.0235525300020338
+              },
+              {
+                "label": "C13",
+                "reference": "C24",
+                "distance_A": 0.08785122474379778
+              },
+              {
+                "label": "C14",
+                "reference": "C5",
+                "distance_A": 0.09559589188378836
+              },
+              {
+                "label": "O15",
+                "reference": "O2",
+                "distance_A": 0.11283328183078256
+              },
+              {
+                "label": "O16",
+                "reference": "O1",
+                "distance_A": 0.06124956300415427
+              },
+              {
+                "label": "C17",
+                "reference": "C6",
+                "distance_A": 0.16688447728614797
+              },
+              {
+                "label": "C18",
+                "reference": "C25",
+                "distance_A": 0.04394933157921255
+              },
+              {
+                "label": "C19",
+                "reference": "C26",
+                "distance_A": 0.028658957857179364
+              },
+              {
+                "label": "C20",
+                "reference": "C16",
+                "distance_A": 0.08104256297976856
+              },
+              {
+                "label": "C21",
+                "reference": "C15",
+                "distance_A": 0.11475378837370384
+              }
+            ],
+            "selection": "non-H asymmetric unit"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/validation/rod.csv",
+              "identifier": "validation/rod.csv"
+            },
+            "sites": 84,
+            "rms_A": 0.09338657584426555,
+            "max_A": 0.16688447728614964,
+            "element_rms_A": {
+              "C": 0.09536759470513333,
+              "N": 0.054310578087341584,
+              "O": 0.09078231781824148
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 240525600,
+            "failed_classes": 0,
+            "observed": 18,
+            "held_out": 2,
+            "metric_rank_f1": 6,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 20,
+            "group_rank_recall": 8,
+            "group_rank_selected": 1,
+            "expected_group": "P n a 21",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0006684644710069349,
+              "representative": "P n a 21",
+              "groups": [
+                "P n a 21"
+              ],
+              "cell": [
+                6.126985187649081,
+                7.468699939251824,
+                33.006567384361844,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {
+                "P n a 21": 1.2283984390986582
+              },
+              "held_out": {
+                "observed": 2,
+                "matched": 2,
+                "predicted": 8,
+                "f1": 0.4
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 18,
+                "N": 1,
+                "H": 17,
+                "O": 2
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P n a 21"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "reference_rms": true
+          },
+          "total_seconds": 6.070184542011702
+        },
+        "cimetidine": {
+          "expanded_sites": 132,
+          "max_ASE_Gemmi_distance_A": 3.046074449149764e-15,
+          "reconstructed_profile_relative_l2": 7.475370226848809e-13,
+          "reconstructed_Rwp_percent": 8.125864667817261,
+          "absolute_Rwp_difference_pp": 6.270539643082884e-13,
+          "original_check": {
+            "rms_A": 0.09098378903629581,
+            "max_A": 0.17768016189721517,
+            "operation": "-x+1/2,y+1/2,-z",
+            "sign": 1,
+            "origin": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "sites": 17,
+            "assignments": [
+              {
+                "label": "C1",
+                "reference": "wC08",
+                "distance_A": 0.17768016189721517
+              },
+              {
+                "label": "C2",
+                "reference": "wC01",
+                "distance_A": 0.10067846961927224
+              },
+              {
+                "label": "N3",
+                "reference": "wN2",
+                "distance_A": 0.026665574507396036
+              },
+              {
+                "label": "C4",
+                "reference": "wC10",
+                "distance_A": 0.08647461216135652
+              },
+              {
+                "label": "N5",
+                "reference": "wN4",
+                "distance_A": 0.038768404330373075
+              },
+              {
+                "label": "C6",
+                "reference": "wC06",
+                "distance_A": 0.03823383883963654
+              },
+              {
+                "label": "C7",
+                "reference": "wC05",
+                "distance_A": 0.035669139627030305
+              },
+              {
+                "label": "S8",
+                "reference": "wS1",
+                "distance_A": 0.02954205692635194
+              },
+              {
+                "label": "C9",
+                "reference": "wC03",
+                "distance_A": 0.05320125649918361
+              },
+              {
+                "label": "C10",
+                "reference": "wC07",
+                "distance_A": 0.156419457956262
+              },
+              {
+                "label": "N11",
+                "reference": "wN3",
+                "distance_A": 0.03224840560672526
+              },
+              {
+                "label": "C12",
+                "reference": "wC04",
+                "distance_A": 0.14600857573655668
+              },
+              {
+                "label": "N13",
+                "reference": "wN5",
+                "distance_A": 0.05377831903831108
+              },
+              {
+                "label": "C14",
+                "reference": "wC02",
+                "distance_A": 0.0662853123083997
+              },
+              {
+                "label": "N15",
+                "reference": "wN6",
+                "distance_A": 0.10378860008805005
+              },
+              {
+                "label": "N16",
+                "reference": "wN1",
+                "distance_A": 0.09031555304896272
+              },
+              {
+                "label": "C17",
+                "reference": "wC09",
+                "distance_A": 0.09925219730837803
+              }
+            ],
+            "selection": "non-H asymmetric unit"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/validation/cimetidine.csv",
+              "identifier": "validation/cimetidine.csv"
+            },
+            "sites": 68,
+            "rms_A": 0.09098378903629552,
+            "max_A": 0.17768016189721575,
+            "element_rms_A": {
+              "C": 0.10713497686876478,
+              "N": 0.06464658012567479,
+              "S": 0.029542056926351774
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 27423410,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21/a 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0006016892427955697,
+              "representative": "P 1 21/c 1",
+              "groups": [
+                "P 1 21/c 1"
+              ],
+              "cell": [
+                6.8235192912644855,
+                18.815666152376544,
+                10.39218979634397,
+                90.0,
+                106.43446095615047,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21/c 1": 1.3097095065499356
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 75,
+                "f1": 0.6486486486486487
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 10,
+                "H": 16,
+                "N": 6,
+                "S": 1
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21/c 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "reference_rms": true
+          },
+          "total_seconds": 6.007044124999084
+        }
+      },
+      "series": {
+        "forward_models": 22,
+        "reverse_models": 20,
+        "max_reverse_Rw_delta_pp": 3.04276928986269e-07,
+        "cdse_long_window_diameter_nm": [
+          3.029865885530553,
+          3.032034362675871
+        ],
+        "joint_ni_Rw_percent": 6.0946139502060825,
+        "RMC": {
+          "sf6": 0.15770440965420635,
+          "srtio3": 0.007919630209112509,
+          "gapo4": 0.0005290316765205699
+        }
+      },
+      "pdffit2": {
+        "max_forward_L2": 1.0923362781184463e-13,
+        "scan_max_Rw_difference_pp": 4.050093593832571e-13,
+        "scan_speedup": 266.6289909754702
+      },
+      "saxs": {
+        "power": {
+          "median_nm": 12.21419743644486,
+          "rwp_percent": 33.46141084465494,
+          "held_out_percent": 36.35019232921514,
+          "held_out_points": 280
+        },
+        "interaction": {
+          "median_nm": 13.86318608359266,
+          "rwp_percent": 7.162119632601457,
+          "held_out_percent": 8.41647086684847,
+          "held_out_points": 280
+        }
+      },
+      "windows": {
+        "ni": {
+          "direct_transform_L2": 1.1786672704909992e-14,
+          "matched_Rw_percent": 4.737019132146514,
+          "mismatch_Rw_percent": 5.016409049566869,
+          "sites": 1
+        },
+        "si-ni": {
+          "direct_transform_L2": 1.6344080825286252e-14,
+          "matched_Rw_percent": 7.51007757039297,
+          "mismatch_Rw_percent": 7.577378191579881,
+          "sites": 2
+        },
+        "ceo2": {
+          "direct_transform_L2": 1.2899452201631716e-14,
+          "matched_Rw_percent": 9.277392188438188,
+          "mismatch_Rw_percent": 9.594980873348865,
+          "sites": 2
+        },
+        "pt": {
+          "direct_transform_L2": 2.472619166392815e-14,
+          "matched_Rw_percent": 6.413498595531792,
+          "mismatch_Rw_percent": 6.378446550562987,
+          "sites": 1
+        },
+        "sapphire": {
+          "direct_transform_L2": 6.1795644981337166e-15,
+          "matched_Rw_percent": 4.692890882420504,
+          "mismatch_Rw_percent": 8.527982586497115,
+          "sites": 2
+        },
+        "batio3": {
+          "direct_transform_L2": 1.16213316797808e-14,
+          "matched_Rw_percent": 8.066493493655475,
+          "mismatch_Rw_percent": 8.36949241858283,
+          "sites": 4
+        }
+      },
+      "G_reference_L2": {
+        "au-dna": 3.3193016386426875e-06,
+        "batio3": 1.4283060050230114e-06,
+        "ceo2": 1.312531822447706e-06,
+        "menthol": 1.0331855350075376e-06,
+        "ni": 1.3004194440611288e-06,
+        "pt": 1.2366833758066717e-06,
+        "sapphire": 6.424896652177718e-05,
+        "si-ni": 1.3126436160320174e-06
+      },
+      "holdouts": {
+        "batio3": {
+          "cubic": {
+            "full_Rw_percent": 13.334099343620789,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 11.959120006693494,
+            "train_bounds": [],
+            "test_Rw_percent": 25.1040126148646
+          },
+          "tetragonal": {
+            "full_Rw_percent": 8.723655393773742,
+            "full_bounds": [
+              "measured.BaTiO3.O2.Uiso",
+              "measured.BaTiO3.pdf.delta2"
+            ],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 8.695269800371875,
+            "train_bounds": [
+              "measured.BaTiO3.O1.z",
+              "measured.BaTiO3.O1.Uiso"
+            ],
+            "test_Rw_percent": 17.478231943756498
+          }
+        },
+        "si-ni": {
+          "si": {
+            "full_Rw_percent": 46.52485574088475,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 48.272267926484936,
+            "train_bounds": [
+              "@qbroad"
+            ],
+            "test_Rw_percent": 51.13918071213025
+          },
+          "si-ni": {
+            "full_Rw_percent": 9.915057135642213,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 9.1430981050751,
+            "train_bounds": [],
+            "test_Rw_percent": 15.919194789090602
+          }
+        }
+      },
+      "cpd_joint_Rwp_percent": 5.584526680619533,
+      "molecular_fits": 10,
+      "TOF_unique_points": 36654,
+      "TOF_domain_nm": {
+        "size": 27.04401629886794,
+        "size_strain": 28.672416276495028
+      },
+      "Debye_vs_direct_L2": 1.8874605710314348e-16
+    },
+    "workstation-cpu": {
+      "repeated_sucrose": {
+        "assignment": {
+          "rms_A": 0.03410902274621307,
+          "max_A": 0.07132133965011785,
+          "operation": "-x,y+1/2,-z",
+          "sign": 1,
+          "origin": [
+            0.5,
+            1.2816474380440213,
+            0.5
+          ],
+          "sites": 23,
+          "assignments": [
+            {
+              "label": "O1",
+              "reference": "O2",
+              "distance_A": 0.02563346627905403
+            },
+            {
+              "label": "O2",
+              "reference": "O3",
+              "distance_A": 0.01665717698779083
+            },
+            {
+              "label": "O3",
+              "reference": "O6",
+              "distance_A": 0.01585521131671967
+            },
+            {
+              "label": "O4",
+              "reference": "O7",
+              "distance_A": 0.015393397532707692
+            },
+            {
+              "label": "O5",
+              "reference": "O5",
+              "distance_A": 0.03414904642342771
+            },
+            {
+              "label": "O6",
+              "reference": "O4",
+              "distance_A": 0.016632682633511094
+            },
+            {
+              "label": "O7",
+              "reference": "O10",
+              "distance_A": 0.020272083966859394
+            },
+            {
+              "label": "O8",
+              "reference": "O1",
+              "distance_A": 0.012554558382903246
+            },
+            {
+              "label": "O9",
+              "reference": "O8",
+              "distance_A": 0.06282855921711562
+            },
+            {
+              "label": "O10",
+              "reference": "O11",
+              "distance_A": 0.02948859999360998
+            },
+            {
+              "label": "O11",
+              "reference": "O9",
+              "distance_A": 0.07132133965011785
+            },
+            {
+              "label": "C12",
+              "reference": "C12",
+              "distance_A": 0.019017817716830802
+            },
+            {
+              "label": "C13",
+              "reference": "C13",
+              "distance_A": 0.019496379876512676
+            },
+            {
+              "label": "C14",
+              "reference": "C14",
+              "distance_A": 0.029719780129880514
+            },
+            {
+              "label": "C15",
+              "reference": "C17",
+              "distance_A": 0.05762852027938682
+            },
+            {
+              "label": "C16",
+              "reference": "C19",
+              "distance_A": 0.041808491320519864
+            },
+            {
+              "label": "C17",
+              "reference": "C18",
+              "distance_A": 0.01088463991178794
+            },
+            {
+              "label": "C18",
+              "reference": "C20",
+              "distance_A": 0.04339527829857064
+            },
+            {
+              "label": "C19",
+              "reference": "C16",
+              "distance_A": 0.009500351847299958
+            },
+            {
+              "label": "C20",
+              "reference": "C15",
+              "distance_A": 0.03101882490890164
+            },
+            {
+              "label": "C21",
+              "reference": "C21",
+              "distance_A": 0.026646821206647537
+            },
+            {
+              "label": "C22",
+              "reference": "C23",
+              "distance_A": 0.045316989537166265
+            },
+            {
+              "label": "C23",
+              "reference": "C22",
+              "distance_A": 0.03014975097847475
+            }
+          ]
+        },
+        "bonds": 24,
+        "indexed": 28,
+        "Rwp_percent": 11.709597690727028,
+        "seconds": 2.092634717002511,
+        "Pawley_Rwp_percent": 9.002912929734643,
+        "cell_A_deg": [
+          10.8088160489815,
+          8.66336329676358,
+          7.71447175119039,
+          90.0,
+          102.982005063657,
+          90.0
+        ],
+        "cell_relative_change": [
+          -0.00013131558625001372,
+          -0.00012154981071565985,
+          -0.0001633677334033079
+        ],
+        "cross_prediction": [
+          {
+            "source": 8716,
+            "target": 8714,
+            "points": 22053,
+            "transferred_Rwp_percent": 11.724468680242934,
+            "direct_Rwp_percent": 11.709597690727028,
+            "linear_coefficients": [
+              0.019815791843926248,
+              67.48441230040417,
+              -26.486956748886495,
+              13.620998293534573,
+              -0.09030629534322153,
+              -4.509527087307715,
+              1.2671297230437792
+            ]
+          },
+          {
+            "source": 8714,
+            "target": 8716,
+            "points": 22053,
+            "transferred_Rwp_percent": 10.533286790315827,
+            "direct_Rwp_percent": 9.919051448202264,
+            "linear_coefficients": [
+              0.11166899433307312,
+              317.6414132911935,
+              -72.45252537595061,
+              40.629048083552014,
+              1.8834466313306846,
+              -17.587379668037688,
+              3.668107797707657
+            ]
+          }
+        ],
+        "expanded_sites": 90,
+        "max_ASE_Gemmi_distance_A": 2.400039289303435e-15,
+        "reconstructed_profile_relative_l2": 5.710734117180813e-12,
+        "reconstructed_Rwp_percent": 11.709597690723008,
+        "absolute_Rwp_difference_pp": 4.019895527562767e-12,
+        "external_reference": {
+          "source": {
+            "path": "examples/validation/cod/2300557.cif",
+            "identifier": "COD 2300557",
+            "doi": "10.1107/S1600576715018233",
+            "temperature_K": 298.0,
+            "orbit_check_max_A": 0.0
+          },
+          "sites": 46,
+          "rms_A": 0.037354061668563844,
+          "max_A": 0.06153776370094806,
+          "element_rms_A": {
+            "C": 0.039097037002795314,
+            "O": 0.0353547690024964
+          },
+          "determinant": 1,
+          "selection": "full non-H cell, solved metric",
+          "secondary": [
+            {
+              "source": {
+                "path": "examples/validation/cod/2300264.cif",
+                "identifier": "COD 2300264",
+                "doi": "10.1107/S0021889809048006",
+                "temperature_K": 293.1,
+                "orbit_check_max_A": 0.0
+              },
+              "sites": 46,
+              "rms_A": 0.06107582022340669,
+              "max_A": 0.1052093503762301,
+              "element_rms_A": {
+                "C": 0.06145167844363636,
+                "O": 0.06066313720017704
+              },
+              "determinant": 1
+            }
+          ]
+        }
+      },
+      "powder": {
+        "aminoquinoline": {
+          "expanded_sites": 76,
+          "max_ASE_Gemmi_distance_A": 2.5485736376524916e-15,
+          "reconstructed_profile_relative_l2": 4.811791984190008e-13,
+          "reconstructed_Rwp_percent": 7.3430890758448495,
+          "absolute_Rwp_difference_pp": 3.1796787425264483e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2236168.cif",
+              "identifier": "COD 2236168",
+              "doi": "10.1107/S1600536812042626",
+              "temperature_K": 200.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 44,
+            "rms_A": 0.05368050527496496,
+            "max_A": 0.10156779753515822,
+            "element_rms_A": {
+              "C": 0.04745584514492573,
+              "N": 0.07559447058667192
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 2086616,
+            "failed_classes": 2,
+            "observed": 28,
+            "held_out": 1,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 88,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 21 21 21",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.00037484924804069515,
+              "representative": "P 21 21 21",
+              "groups": [
+                "P 21 21 21"
+              ],
+              "cell": [
+                7.653162017567655,
+                7.7504056774801935,
+                12.740190460529618,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 21 21 21": 1.267221182420018
+              },
+              "held_out": {
+                "observed": 1,
+                "matched": 1,
+                "predicted": 2,
+                "f1": 0.6666666666666666
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 9,
+                "N": 2,
+                "H": 8
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 21 21 21"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "heavy_contacts": true
+          },
+          "total_seconds": 1.3469648249447346
+        },
+        "lactose": {
+          "expanded_sites": 96,
+          "max_ASE_Gemmi_distance_A": 4.869394190123609e-15,
+          "reconstructed_profile_relative_l2": 2.1474642482514023e-13,
+          "reconstructed_Rwp_percent": 9.209791645269497,
+          "absolute_Rwp_difference_pp": 2.4158453015843406e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2206486.cif",
+              "identifier": "COD 2206486",
+              "doi": "10.1107/S1600536805021367",
+              "temperature_K": 150.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 48,
+            "rms_A": 0.09190679298106634,
+            "max_A": 0.16198201631609585,
+            "element_rms_A": {
+              "C": 0.08623259370287432,
+              "O": 0.09725048573351279
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": [
+              {
+                "source": {
+                  "path": "examples/validation/cod/2300456.cif",
+                  "identifier": "COD 2300456",
+                  "doi": "10.1107/S1600576714003379",
+                  "temperature_K": 298.0,
+                  "orbit_check_max_A": 0.0
+                },
+                "sites": 48,
+                "rms_A": 0.8812407651437639,
+                "max_A": 2.3673061274674883,
+                "element_rms_A": {
+                  "C": 0.3963189268435131,
+                  "O": 1.181567552249104
+                },
+                "determinant": 1
+              }
+            ]
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 27423410,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.001122497439440997,
+              "representative": "P 1 21 1",
+              "groups": [
+                "P 1 21 1"
+              ],
+              "cell": [
+                7.774593672212653,
+                21.59493756717817,
+                4.819627731999835,
+                90.0,
+                105.93167466824248,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21 1": 1.5378875276797175,
+                "P 1 21/m 1": 3.075775055359435
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 85,
+                "f1": 0.5950413223140496
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 12,
+                "H": 24,
+                "O": 12
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "stereo": true,
+            "protons": true
+          },
+          "total_seconds": 5.9984347119461745
+        },
+        "jadarite": {
+          "expanded_sites": 60,
+          "max_ASE_Gemmi_distance_A": 3.4478141898377253e-15,
+          "reconstructed_profile_relative_l2": 2.5968192943632462e-12,
+          "reconstructed_Rwp_percent": 9.993242765620145,
+          "absolute_Rwp_difference_pp": 9.372058684675721e-12,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2102838.cif",
+              "identifier": "COD 2102838",
+              "doi": "10.1107/S0108768107010130",
+              "temperature_K": 298.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 56,
+            "rms_A": 0.08269102863629811,
+            "max_A": 0.21452336877362857,
+            "element_rms_A": {
+              "B": 0.13217729711836163,
+              "Li": 0.10921811849189818,
+              "Na": 0.02306259732767005,
+              "O": 0.061132828007604514,
+              "Si": 0.03095983417902401
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 5876445,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21/c 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.00028283305321206157,
+              "representative": "P 1 21/c 1",
+              "groups": [
+                "P 1 21/c 1"
+              ],
+              "cell": [
+                6.763522888624239,
+                13.80432644850989,
+                7.689747069315057,
+                90.0,
+                124.08419504404556,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 65,
+                "f1": 0.7128712871287128
+              }
+            },
+            "prior": null,
+            "leading_groups": [
+              "P 1 21/c 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true,
+            "protons": true,
+            "Li": true
+          },
+          "total_seconds": 3.2382196220569313
+        },
+        "sucrose": {
+          "expanded_sites": 90,
+          "max_ASE_Gemmi_distance_A": 2.585930571741946e-15,
+          "reconstructed_profile_relative_l2": 7.34411131727203e-12,
+          "reconstructed_Rwp_percent": 9.919051448215106,
+          "absolute_Rwp_difference_pp": 1.284128359202441e-11,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2300557.cif",
+              "identifier": "COD 2300557",
+              "doi": "10.1107/S1600576715018233",
+              "temperature_K": 298.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 46,
+            "rms_A": 0.046034765353752255,
+            "max_A": 0.09018170999991705,
+            "element_rms_A": {
+              "C": 0.04950969795642644,
+              "O": 0.04191665863915589
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": [
+              {
+                "source": {
+                  "path": "examples/validation/cod/2300264.cif",
+                  "identifier": "COD 2300264",
+                  "doi": "10.1107/S0021889809048006",
+                  "temperature_K": 293.1,
+                  "orbit_check_max_A": 0.0
+                },
+                "sites": 46,
+                "rms_A": 0.059564070103868036,
+                "max_A": 0.10821289021991283,
+                "element_rms_A": {
+                  "C": 0.05874201457435302,
+                  "O": 0.06044810920702121
+                },
+                "determinant": 1
+              }
+            ]
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 5876445,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0002108650566871596,
+              "representative": "P 1 21 1",
+              "groups": [
+                "P 1 21 1"
+              ],
+              "cell": [
+                11.78509711595297,
+                8.663446110078311,
+                7.714950432801774,
+                90.0,
+                116.65281106264005,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21 1": 1.6147778742588574,
+                "P 1 21/m 1": 3.229555748517715
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 47,
+                "f1": 0.8674698795180723
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 12,
+                "H": 22,
+                "O": 11
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "stereo": true
+          },
+          "total_seconds": 2.5027488560881466
+        },
+        "pbso4": {
+          "expanded_sites": 24,
+          "max_ASE_Gemmi_distance_A": 9.782077309126247e-16,
+          "reconstructed_profile_relative_l2": 1.5714515970947802e-12,
+          "reconstructed_Rwp_percent": 7.843452911422329,
+          "absolute_Rwp_difference_pp": 9.299228054260311e-13,
+          "original_check": {
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "sign": [
+              1.0,
+              -1.0,
+              -1.0
+            ],
+            "shift": [
+              0.5,
+              0.0,
+              0.5
+            ],
+            "sites": 24,
+            "rms_A": 0.052739607828637576,
+            "element_rms_A": {
+              "O": 0.06428342890853159,
+              "Pb": 0.004694301364835868,
+              "S": 0.011718532726160831
+            },
+            "max_A": 0.07421121535144642,
+            "selection": "full cell, reference metric"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/cpd/PbSO4-Wyckoff.cif",
+              "identifier": "cpd/PbSO4-Wyckoff.cif",
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 24,
+            "rms_A": 0.05276178654189747,
+            "max_A": 0.0742417923255311,
+            "element_rms_A": {
+              "O": 0.06431039233172056,
+              "Pb": 0.0046962063765168365,
+              "S": 0.011725020801106876
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 14953785,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 3,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P n a m",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0011141304489007753,
+              "representative": "P n m a",
+              "groups": [
+                "P n m a"
+              ],
+              "cell": [
+                8.487077129446108,
+                5.401560776994742,
+                6.966950485336917,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": {
+                "observed": 3,
+                "matched": 3,
+                "predicted": 6,
+                "f1": 0.6666666666666666
+              }
+            },
+            "prior": null,
+            "leading_groups": [
+              "P n a 21",
+              "P n m a"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "coordination": true
+          },
+          "total_seconds": 0.7534688131418079
+        },
+        "y2o3": {
+          "expanded_sites": 80,
+          "max_ASE_Gemmi_distance_A": 2.6365361287665382e-15,
+          "reconstructed_profile_relative_l2": 2.6193340603996538e-12,
+          "reconstructed_Rwp_percent": 3.9223715127240126,
+          "absolute_Rwp_difference_pp": 1.2079226507921703e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/1513300.cif",
+              "identifier": "COD 1513300",
+              "doi": "10.1107/S0909049505039208",
+              "temperature_K": 295.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 80,
+            "rms_A": 0.004897834819032992,
+            "max_A": 0.00619777228196476,
+            "element_rms_A": {
+              "O": 0.006197772281963992,
+              "Y": 0.0015340772137373403
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 36,
+            "classes": 17,
+            "hypotheses": 525,
+            "failed_classes": 0,
+            "observed": 27,
+            "held_out": 0,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "I a -3",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 4.912151470183878e-05,
+              "representative": "I a -3",
+              "groups": [
+                "I a -3"
+              ],
+              "cell": [
+                10.6035258876738,
+                10.6035258876738,
+                10.6035258876738,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": null
+            },
+            "prior": null,
+            "leading_groups": [
+              "I a -3"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true
+          },
+          "total_seconds": 1.107101788977161
+        },
+        "rutile": {
+          "expanded_sites": 6,
+          "max_ASE_Gemmi_distance_A": 0.0,
+          "reconstructed_profile_relative_l2": 2.4455777341093394e-13,
+          "reconstructed_Rwp_percent": 13.71808882814948,
+          "absolute_Rwp_difference_pp": 1.8474111129762605e-13,
+          "original_check": {
+            "axes": [
+              0,
+              1,
+              2
+            ],
+            "sign": [
+              -1.0,
+              -1.0,
+              -1.0
+            ],
+            "shift": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sites": 6,
+            "rms_A": 0.0029959608109600055,
+            "element_rms_A": {
+              "O": 0.0036692876381134525,
+              "Ti": 0.0
+            },
+            "max_A": 0.0036692876381134525,
+            "selection": "full cell, reference metric"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/rutile.cif",
+              "identifier": "rutile.cif",
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 6,
+            "rms_A": 0.0029953410659300348,
+            "max_A": 0.003668528608566426,
+            "element_rms_A": {
+              "O": 0.0036685286085664254,
+              "Ti": 0.0
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 68,
+            "classes": 31,
+            "hypotheses": 123711,
+            "failed_classes": 0,
+            "observed": 15,
+            "held_out": 0,
+            "metric_rank_f1": 3,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 5,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 42/m n m",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0008908356485557202,
+              "representative": "P 42 n m",
+              "groups": [
+                "P 42 n m",
+                "P -4 n 2",
+                "P 42/m n m"
+              ],
+              "cell": [
+                4.590977960182926,
+                4.590977960182926,
+                2.9566873014029786,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": null
+            },
+            "prior": null,
+            "leading_groups": [
+              "P -4 n 2",
+              "P 42 n m",
+              "P 42/m n m"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true
+          },
+          "total_seconds": 0.20823434204794466
+        },
+        "rod": {
+          "expanded_sites": 152,
+          "max_ASE_Gemmi_distance_A": 7.340187752491027e-15,
+          "reconstructed_profile_relative_l2": 4.989998190282974e-14,
+          "reconstructed_Rwp_percent": 5.428865477766101,
+          "absolute_Rwp_difference_pp": 8.970602038971265e-14,
+          "original_check": {
+            "rms_A": 0.09338657588204513,
+            "max_A": 0.16688447745974053,
+            "operation": "x,y,z",
+            "sign": -1,
+            "origin": [
+              0.5,
+              0.5,
+              1.2252098953105828
+            ],
+            "sites": 21,
+            "assignments": [
+              {
+                "label": "C1",
+                "reference": "C3",
+                "distance_A": 0.09030396444105157
+              },
+              {
+                "label": "N2",
+                "reference": "N1",
+                "distance_A": 0.054310578084279554
+              },
+              {
+                "label": "C3",
+                "reference": "C4",
+                "distance_A": 0.09522317705790365
+              },
+              {
+                "label": "C4",
+                "reference": "C14",
+                "distance_A": 0.09235200673809472
+              },
+              {
+                "label": "C5",
+                "reference": "C13",
+                "distance_A": 0.11461535805129285
+              },
+              {
+                "label": "C6",
+                "reference": "C12",
+                "distance_A": 0.12353531853090667
+              },
+              {
+                "label": "C7",
+                "reference": "C11",
+                "distance_A": 0.093384234131972
+              },
+              {
+                "label": "C8",
+                "reference": "C1",
+                "distance_A": 0.14782620027965557
+              },
+              {
+                "label": "C9",
+                "reference": "C2",
+                "distance_A": 0.08366191177380249
+              },
+              {
+                "label": "C10",
+                "reference": "C21",
+                "distance_A": 0.06391601911678461
+              },
+              {
+                "label": "C11",
+                "reference": "C22",
+                "distance_A": 0.012339105195957586
+              },
+              {
+                "label": "C12",
+                "reference": "C23",
+                "distance_A": 0.02355252998970686
+              },
+              {
+                "label": "C13",
+                "reference": "C24",
+                "distance_A": 0.08785122475424377
+              },
+              {
+                "label": "C14",
+                "reference": "C5",
+                "distance_A": 0.09559589189642625
+              },
+              {
+                "label": "O15",
+                "reference": "O2",
+                "distance_A": 0.11283328189527322
+              },
+              {
+                "label": "O16",
+                "reference": "O1",
+                "distance_A": 0.06124956300101408
+              },
+              {
+                "label": "C17",
+                "reference": "C6",
+                "distance_A": 0.16688447745974053
+              },
+              {
+                "label": "C18",
+                "reference": "C25",
+                "distance_A": 0.04394933158568074
+              },
+              {
+                "label": "C19",
+                "reference": "C26",
+                "distance_A": 0.02865895786732754
+              },
+              {
+                "label": "C20",
+                "reference": "C16",
+                "distance_A": 0.08104256297488206
+              },
+              {
+                "label": "C21",
+                "reference": "C15",
+                "distance_A": 0.11475378839865003
+              }
+            ],
+            "selection": "non-H asymmetric unit"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/validation/rod.csv",
+              "identifier": "validation/rod.csv"
+            },
+            "sites": 84,
+            "rms_A": 0.0933865758820454,
+            "max_A": 0.16688447745974114,
+            "element_rms_A": {
+              "C": 0.09536759474426401,
+              "N": 0.05431057808427742,
+              "O": 0.09078231785726211
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 240525600,
+            "failed_classes": 0,
+            "observed": 18,
+            "held_out": 2,
+            "metric_rank_f1": 6,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 20,
+            "group_rank_recall": 8,
+            "group_rank_selected": 1,
+            "expected_group": "P n a 21",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0006684644729011063,
+              "representative": "P n a 21",
+              "groups": [
+                "P n a 21"
+              ],
+              "cell": [
+                6.1269851876490815,
+                7.468699939251824,
+                33.00656738436194,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {
+                "P n a 21": 1.2283984390986546
+              },
+              "held_out": {
+                "observed": 2,
+                "matched": 2,
+                "predicted": 8,
+                "f1": 0.4
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 18,
+                "N": 1,
+                "H": 17,
+                "O": 2
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P n a 21"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "reference_rms": true
+          },
+          "total_seconds": 5.215238332981244
+        },
+        "cimetidine": {
+          "expanded_sites": 132,
+          "max_ASE_Gemmi_distance_A": 4.4572011022685736e-15,
+          "reconstructed_profile_relative_l2": 1.2620675053664643e-12,
+          "reconstructed_Rwp_percent": 8.125858960374224,
+          "absolute_Rwp_difference_pp": 4.1531222905177856e-12,
+          "original_check": {
+            "rms_A": 0.09098384671016765,
+            "max_A": 0.17768024743964325,
+            "operation": "-x+1/2,y+1/2,-z",
+            "sign": 1,
+            "origin": [
+              0.5,
+              0.0,
+              0.5
+            ],
+            "sites": 17,
+            "assignments": [
+              {
+                "label": "C1",
+                "reference": "wC08",
+                "distance_A": 0.17768024743964325
+              },
+              {
+                "label": "C2",
+                "reference": "wC01",
+                "distance_A": 0.100678666149526
+              },
+              {
+                "label": "N3",
+                "reference": "wN2",
+                "distance_A": 0.026665664818714192
+              },
+              {
+                "label": "C4",
+                "reference": "wC10",
+                "distance_A": 0.08647461828180682
+              },
+              {
+                "label": "N5",
+                "reference": "wN4",
+                "distance_A": 0.03876847606518037
+              },
+              {
+                "label": "C6",
+                "reference": "wC06",
+                "distance_A": 0.038234055727675624
+              },
+              {
+                "label": "C7",
+                "reference": "wC05",
+                "distance_A": 0.035669072949162293
+              },
+              {
+                "label": "S8",
+                "reference": "wS1",
+                "distance_A": 0.029542090382865073
+              },
+              {
+                "label": "C9",
+                "reference": "wC03",
+                "distance_A": 0.05320096164932227
+              },
+              {
+                "label": "C10",
+                "reference": "wC07",
+                "distance_A": 0.15641948820154994
+              },
+              {
+                "label": "N11",
+                "reference": "wN3",
+                "distance_A": 0.03224873564342115
+              },
+              {
+                "label": "C12",
+                "reference": "wC04",
+                "distance_A": 0.146008513645329
+              },
+              {
+                "label": "N13",
+                "reference": "wN5",
+                "distance_A": 0.053778688561601284
+              },
+              {
+                "label": "C14",
+                "reference": "wC02",
+                "distance_A": 0.06628515155806507
+              },
+              {
+                "label": "N15",
+                "reference": "wN6",
+                "distance_A": 0.10378877707271575
+              },
+              {
+                "label": "N16",
+                "reference": "wN1",
+                "distance_A": 0.09031547072856169
+              },
+              {
+                "label": "C17",
+                "reference": "wC09",
+                "distance_A": 0.09925250788829296
+              }
+            ],
+            "selection": "non-H asymmetric unit"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/validation/cimetidine.csv",
+              "identifier": "validation/cimetidine.csv"
+            },
+            "sites": 68,
+            "rms_A": 0.09098384671016749,
+            "max_A": 0.17768024743964328,
+            "element_rms_A": {
+              "C": 0.10713501567790118,
+              "N": 0.06464670036670692,
+              "S": 0.029542090382864608
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 27423410,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21/a 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0006016892443558862,
+              "representative": "P 1 21/c 1",
+              "groups": [
+                "P 1 21/c 1"
+              ],
+              "cell": [
+                6.823519291264492,
+                18.81566615237652,
+                10.392189796343974,
+                90.0,
+                106.4344609561505,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21/c 1": 1.3097095065499358
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 75,
+                "f1": 0.6486486486486487
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 10,
+                "H": 16,
+                "N": 6,
+                "S": 1
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21/c 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "reference_rms": true
+          },
+          "total_seconds": 4.192674229154363
+        }
+      },
+      "series": {
+        "forward_models": 22,
+        "reverse_models": 20,
+        "max_reverse_Rw_delta_pp": 3.042769591843353e-07,
+        "cdse_long_window_diameter_nm": [
+          3.0298658855305325,
+          3.0320343626758754
+        ],
+        "joint_ni_Rw_percent": 6.094613950206081,
+        "RMC": {
+          "sf6": 0.1577044096542063,
+          "srtio3": 0.007919630209112507,
+          "gapo4": 0.0005290316765206261
+        }
+      },
+      "pdffit2": {
+        "max_forward_L2": 1.0923004304647607e-13,
+        "scan_max_Rw_difference_pp": 8.384404281969182e-13,
+        "scan_speedup": 617.3401927651462
+      },
+      "saxs": {
+        "power": {
+          "median_nm": 12.21419743644486,
+          "rwp_percent": 33.461410844654935,
+          "held_out_percent": 36.35019232921514,
+          "held_out_points": 280
+        },
+        "interaction": {
+          "median_nm": 13.863186083592662,
+          "rwp_percent": 7.162119632601464,
+          "held_out_percent": 8.41647086684845,
+          "held_out_points": 280
+        }
+      },
+      "windows": {
+        "ni": {
+          "direct_transform_L2": 1.0776592436469695e-14,
+          "matched_Rw_percent": 4.737019132146488,
+          "mismatch_Rw_percent": 5.0164090495668425,
+          "sites": 1
+        },
+        "si-ni": {
+          "direct_transform_L2": 1.6339025336427402e-14,
+          "matched_Rw_percent": 7.5100775703929505,
+          "mismatch_Rw_percent": 7.57737819157987,
+          "sites": 2
+        },
+        "ceo2": {
+          "direct_transform_L2": 1.2893582329773447e-14,
+          "matched_Rw_percent": 9.277392188438197,
+          "mismatch_Rw_percent": 9.594980873348868,
+          "sites": 2
+        },
+        "pt": {
+          "direct_transform_L2": 2.4720649877799104e-14,
+          "matched_Rw_percent": 6.413498595531792,
+          "mismatch_Rw_percent": 6.378446550562993,
+          "sites": 1
+        },
+        "sapphire": {
+          "direct_transform_L2": 6.145767840184005e-15,
+          "matched_Rw_percent": 4.692890882420535,
+          "mismatch_Rw_percent": 8.527982586497137,
+          "sites": 2
+        },
+        "batio3": {
+          "direct_transform_L2": 1.1616977426250426e-14,
+          "matched_Rw_percent": 8.066493493655425,
+          "mismatch_Rw_percent": 8.369492418582844,
+          "sites": 4
+        }
+      },
+      "G_reference_L2": {
+        "au-dna": 3.3193016386627075e-06,
+        "batio3": 1.4283060048658057e-06,
+        "ceo2": 1.3125318224040973e-06,
+        "menthol": 1.0331855346890727e-06,
+        "ni": 1.3004194440615622e-06,
+        "pt": 1.236683375797918e-06,
+        "sapphire": 6.424896652146761e-05,
+        "si-ni": 1.3126436157714571e-06
+      },
+      "holdouts": {
+        "batio3": {
+          "cubic": {
+            "full_Rw_percent": 13.334099343620778,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 11.959120006693485,
+            "train_bounds": [],
+            "test_Rw_percent": 25.104012614864423
+          },
+          "tetragonal": {
+            "full_Rw_percent": 8.723655393773745,
+            "full_bounds": [
+              "measured.BaTiO3.O2.Uiso",
+              "measured.BaTiO3.pdf.delta2"
+            ],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 8.6952698003719,
+            "train_bounds": [
+              "measured.BaTiO3.O1.z",
+              "measured.BaTiO3.O1.Uiso"
+            ],
+            "test_Rw_percent": 17.4782319437562
+          }
+        },
+        "si-ni": {
+          "si": {
+            "full_Rw_percent": 46.52485574088476,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 48.27226792648494,
+            "train_bounds": [
+              "@qbroad"
+            ],
+            "test_Rw_percent": 51.13918071213088
+          },
+          "si-ni": {
+            "full_Rw_percent": 9.915057135642245,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 9.143098105075138,
+            "train_bounds": [],
+            "test_Rw_percent": 15.919194789090794
+          }
+        }
+      },
+      "cpd_joint_Rwp_percent": 5.584526680620199,
+      "molecular_fits": 10,
+      "TOF_unique_points": 36654,
+      "TOF_domain_nm": {
+        "size": 27.04401629886914,
+        "size_strain": 28.672416276481393
+      },
+      "Debye_vs_direct_L2": 2.5445149361801657e-16
+    },
+    "workstation-cuda": {
+      "repeated_sucrose": {
+        "assignment": {
+          "rms_A": 0.034109022989014345,
+          "max_A": 0.07132133993476635,
+          "operation": "-x,y+1/2,-z",
+          "sign": 1,
+          "origin": [
+            0.0,
+            0.3543924377722253,
+            0.0
+          ],
+          "sites": 23,
+          "assignments": [
+            {
+              "label": "O1",
+              "reference": "O2",
+              "distance_A": 0.025633468571380994
+            },
+            {
+              "label": "O2",
+              "reference": "O1",
+              "distance_A": 0.015855209059293444
+            },
+            {
+              "label": "O3",
+              "reference": "O5",
+              "distance_A": 0.016632687770011076
+            },
+            {
+              "label": "O4",
+              "reference": "O3",
+              "distance_A": 0.016657175299489384
+            },
+            {
+              "label": "O5",
+              "reference": "O8",
+              "distance_A": 0.015393402557628902
+            },
+            {
+              "label": "O6",
+              "reference": "O6",
+              "distance_A": 0.03414904857827194
+            },
+            {
+              "label": "O7",
+              "reference": "O4",
+              "distance_A": 0.06282856002111618
+            },
+            {
+              "label": "O8",
+              "reference": "O7",
+              "distance_A": 0.012554561910211844
+            },
+            {
+              "label": "O9",
+              "reference": "O10",
+              "distance_A": 0.02027208674534564
+            },
+            {
+              "label": "O10",
+              "reference": "O11",
+              "distance_A": 0.02948859469666258
+            },
+            {
+              "label": "O11",
+              "reference": "O9",
+              "distance_A": 0.07132133993476635
+            },
+            {
+              "label": "C12",
+              "reference": "C12",
+              "distance_A": 0.019017820445004253
+            },
+            {
+              "label": "C13",
+              "reference": "C13",
+              "distance_A": 0.019496380411113443
+            },
+            {
+              "label": "C14",
+              "reference": "C14",
+              "distance_A": 0.02971978013842254
+            },
+            {
+              "label": "C15",
+              "reference": "C21",
+              "distance_A": 0.04339526901097896
+            },
+            {
+              "label": "C16",
+              "reference": "C18",
+              "distance_A": 0.05762852474212724
+            },
+            {
+              "label": "C17",
+              "reference": "C22",
+              "distance_A": 0.02664682360587827
+            },
+            {
+              "label": "C18",
+              "reference": "C16",
+              "distance_A": 0.03101882665269223
+            },
+            {
+              "label": "C19",
+              "reference": "C17",
+              "distance_A": 0.00950035179658711
+            },
+            {
+              "label": "C20",
+              "reference": "C15",
+              "distance_A": 0.010884635775346823
+            },
+            {
+              "label": "C21",
+              "reference": "C23",
+              "distance_A": 0.045316991541285476
+            },
+            {
+              "label": "C22",
+              "reference": "C20",
+              "distance_A": 0.04180848620707281
+            },
+            {
+              "label": "C23",
+              "reference": "C19",
+              "distance_A": 0.03014975355831163
+            }
+          ]
+        },
+        "bonds": 24,
+        "indexed": 28,
+        "Rwp_percent": 11.709597690702305,
+        "seconds": 3.8807504700962454,
+        "Pawley_Rwp_percent": 9.002912929733013,
+        "cell_A_deg": [
+          10.8088160489819,
+          8.66336329676385,
+          7.71447175119064,
+          90.0,
+          102.982005063657,
+          90.0
+        ],
+        "cell_relative_change": [
+          -0.00013131558629631002,
+          -0.00012154981076195615,
+          -0.000163367733448605
+        ],
+        "cross_prediction": [
+          {
+            "source": 8716,
+            "target": 8714,
+            "points": 22053,
+            "transferred_Rwp_percent": 11.724468675611616,
+            "direct_Rwp_percent": 11.709597690702305,
+            "linear_coefficients": [
+              0.019815791847900627,
+              67.48441229977749,
+              -26.486956749818138,
+              13.620998317743663,
+              -0.09030629677609353,
+              -4.509527073297055,
+              1.2671297203423162
+            ]
+          },
+          {
+            "source": 8714,
+            "target": 8716,
+            "points": 22053,
+            "transferred_Rwp_percent": 10.533286790215824,
+            "direct_Rwp_percent": 9.919051447223568,
+            "linear_coefficients": [
+              0.11166899433164215,
+              317.6414132934867,
+              -72.45252537018376,
+              40.62904808040891,
+              1.8834466276343107,
+              -17.587379665052207,
+              3.6681077949265752
+            ]
+          }
+        ],
+        "expanded_sites": 90,
+        "max_ASE_Gemmi_distance_A": 1.964518109500282e-15,
+        "reconstructed_profile_relative_l2": 3.570545416229404e-12,
+        "reconstructed_Rwp_percent": 11.70959769070235,
+        "absolute_Rwp_difference_pp": 4.440892098500626e-14,
+        "external_reference": {
+          "source": {
+            "path": "examples/validation/cod/2300557.cif",
+            "identifier": "COD 2300557",
+            "doi": "10.1107/S1600576715018233",
+            "temperature_K": 298.0,
+            "orbit_check_max_A": 0.0
+          },
+          "sites": 46,
+          "rms_A": 0.037354061668312365,
+          "max_A": 0.0615377637008492,
+          "element_rms_A": {
+            "C": 0.039097037002489315,
+            "O": 0.035354769002309994
+          },
+          "determinant": 1,
+          "selection": "full non-H cell, solved metric",
+          "secondary": [
+            {
+              "source": {
+                "path": "examples/validation/cod/2300264.cif",
+                "identifier": "COD 2300264",
+                "doi": "10.1107/S0021889809048006",
+                "temperature_K": 293.1,
+                "orbit_check_max_A": 0.0
+              },
+              "sites": 46,
+              "rms_A": 0.06107582022327437,
+              "max_A": 0.10520935037661804,
+              "element_rms_A": {
+                "C": 0.06145167844349684,
+                "O": 0.0606631372000527
+              },
+              "determinant": 1
+            }
+          ]
+        }
+      },
+      "powder": {
+        "aminoquinoline": {
+          "expanded_sites": 76,
+          "max_ASE_Gemmi_distance_A": 2.956302984775466e-15,
+          "reconstructed_profile_relative_l2": 3.3984384511741103e-13,
+          "reconstructed_Rwp_percent": 7.343089075872427,
+          "absolute_Rwp_difference_pp": 3.206324095117452e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2236168.cif",
+              "identifier": "COD 2236168",
+              "doi": "10.1107/S1600536812042626",
+              "temperature_K": 200.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 44,
+            "rms_A": 0.05368050527516739,
+            "max_A": 0.10156779753275003,
+            "element_rms_A": {
+              "C": 0.04745584514553177,
+              "N": 0.07559447058575047
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 2086616,
+            "failed_classes": 2,
+            "observed": 28,
+            "held_out": 1,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 88,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 21 21 21",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.000374849247364018,
+              "representative": "P 21 21 21",
+              "groups": [
+                "P 21 21 21"
+              ],
+              "cell": [
+                7.653162017567655,
+                7.7504056774801935,
+                12.740190460529618,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 21 21 21": 1.267221182420018
+              },
+              "held_out": {
+                "observed": 1,
+                "matched": 1,
+                "predicted": 2,
+                "f1": 0.6666666666666666
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 9,
+                "N": 2,
+                "H": 8
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 21 21 21"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "heavy_contacts": true
+          },
+          "total_seconds": 0.9355600220151246
+        },
+        "lactose": {
+          "expanded_sites": 96,
+          "max_ASE_Gemmi_distance_A": 6.052244838702332e-15,
+          "reconstructed_profile_relative_l2": 1.090251575413785e-12,
+          "reconstructed_Rwp_percent": 9.209791645300234,
+          "absolute_Rwp_difference_pp": 2.7142732506035827e-12,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2206486.cif",
+              "identifier": "COD 2206486",
+              "doi": "10.1107/S1600536805021367",
+              "temperature_K": 150.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 48,
+            "rms_A": 0.09190679298103792,
+            "max_A": 0.1619820163168684,
+            "element_rms_A": {
+              "C": 0.08623259370302619,
+              "O": 0.09725048573332438
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": [
+              {
+                "source": {
+                  "path": "examples/validation/cod/2300456.cif",
+                  "identifier": "COD 2300456",
+                  "doi": "10.1107/S1600576714003379",
+                  "temperature_K": 298.0,
+                  "orbit_check_max_A": 0.0
+                },
+                "sites": 48,
+                "rms_A": 0.881240765143959,
+                "max_A": 2.3673061274679643,
+                "element_rms_A": {
+                  "C": 0.39631892684402786,
+                  "O": 1.1815675522492222
+                },
+                "determinant": 1
+              }
+            ]
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 27423410,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0011224974394840302,
+              "representative": "P 1 21 1",
+              "groups": [
+                "P 1 21 1"
+              ],
+              "cell": [
+                7.774593672212653,
+                21.59493756717817,
+                4.819627731999835,
+                90.0,
+                105.93167466824248,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21 1": 1.5378875276797175,
+                "P 1 21/m 1": 3.075775055359435
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 85,
+                "f1": 0.5950413223140496
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 12,
+                "H": 24,
+                "O": 12
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "stereo": true,
+            "protons": true
+          },
+          "total_seconds": 1.9870194969698787
+        },
+        "jadarite": {
+          "expanded_sites": 60,
+          "max_ASE_Gemmi_distance_A": 3.4490914929378966e-15,
+          "reconstructed_profile_relative_l2": 3.2384775292217513e-12,
+          "reconstructed_Rwp_percent": 9.993242765736662,
+          "absolute_Rwp_difference_pp": 1.5548451415270392e-11,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2102838.cif",
+              "identifier": "COD 2102838",
+              "doi": "10.1107/S0108768107010130",
+              "temperature_K": 298.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 56,
+            "rms_A": 0.08269102863672369,
+            "max_A": 0.21452336877251446,
+            "element_rms_A": {
+              "B": 0.1321772971180489,
+              "Li": 0.1092181184942144,
+              "Na": 0.023062597328660627,
+              "O": 0.06113282800817172,
+              "Si": 0.03095983418107452
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 5876445,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21/c 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.00028283305344809336,
+              "representative": "P 1 21/c 1",
+              "groups": [
+                "P 1 21/c 1"
+              ],
+              "cell": [
+                6.763522888624239,
+                13.80432644850989,
+                7.689747069315057,
+                90.0,
+                124.08419504404556,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 65,
+                "f1": 0.7128712871287128
+              }
+            },
+            "prior": null,
+            "leading_groups": [
+              "P 1 21/c 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true,
+            "protons": true,
+            "Li": true
+          },
+          "total_seconds": 3.272841411875561
+        },
+        "sucrose": {
+          "expanded_sites": 90,
+          "max_ASE_Gemmi_distance_A": 2.4003544932611254e-15,
+          "reconstructed_profile_relative_l2": 2.2185199134557313e-12,
+          "reconstructed_Rwp_percent": 9.919051447233084,
+          "absolute_Rwp_difference_pp": 9.515943588667142e-12,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/2300557.cif",
+              "identifier": "COD 2300557",
+              "doi": "10.1107/S1600576715018233",
+              "temperature_K": 298.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 46,
+            "rms_A": 0.0460347665381015,
+            "max_A": 0.09018171613398746,
+            "element_rms_A": {
+              "C": 0.049509700150970955,
+              "O": 0.041916658531092235
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": [
+              {
+                "source": {
+                  "path": "examples/validation/cod/2300264.cif",
+                  "identifier": "COD 2300264",
+                  "doi": "10.1107/S0021889809048006",
+                  "temperature_K": 293.1,
+                  "orbit_check_max_A": 0.0
+                },
+                "sites": 46,
+                "rms_A": 0.05956407116849382,
+                "max_A": 0.10821289198233885,
+                "element_rms_A": {
+                  "C": 0.05874201712672928,
+                  "O": 0.060448108694678725
+                },
+                "determinant": 1
+              }
+            ]
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 5876445,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.00021086505684153495,
+              "representative": "P 1 21 1",
+              "groups": [
+                "P 1 21 1"
+              ],
+              "cell": [
+                11.78509711595297,
+                8.663446110078311,
+                7.714950432801774,
+                90.0,
+                116.65281106264005,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21 1": 1.6147778742588574,
+                "P 1 21/m 1": 3.229555748517715
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 47,
+                "f1": 0.8674698795180723
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 12,
+                "H": 22,
+                "O": 11
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "stereo": true
+          },
+          "total_seconds": 1.9327359970193356
+        },
+        "pbso4": {
+          "expanded_sites": 24,
+          "max_ASE_Gemmi_distance_A": 1.1164105791290323e-15,
+          "reconstructed_profile_relative_l2": 1.570255633252689e-12,
+          "reconstructed_Rwp_percent": 7.843452912016163,
+          "absolute_Rwp_difference_pp": 1.5933920849420247e-12,
+          "original_check": {
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "sign": [
+              -1.0,
+              -1.0,
+              -1.0
+            ],
+            "shift": [
+              0.0,
+              0.5,
+              0.0
+            ],
+            "sites": 24,
+            "rms_A": 0.052739607859381886,
+            "element_rms_A": {
+              "O": 0.06428342894710407,
+              "Pb": 0.004694301367971256,
+              "S": 0.011718532708723122
+            },
+            "max_A": 0.07421121541048015,
+            "selection": "full cell, reference metric"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/cpd/PbSO4-Wyckoff.cif",
+              "identifier": "cpd/PbSO4-Wyckoff.cif",
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 24,
+            "rms_A": 0.052761786572709996,
+            "max_A": 0.0742417923846541,
+            "element_rms_A": {
+              "O": 0.06431039237037671,
+              "Pb": 0.004696206379658512,
+              "S": 0.011725020783675806
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 14953785,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 3,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P n a m",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0011141304465905756,
+              "representative": "P n m a",
+              "groups": [
+                "P n m a"
+              ],
+              "cell": [
+                8.487077129446108,
+                5.401560776994742,
+                6.966950485336917,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": {
+                "observed": 3,
+                "matched": 3,
+                "predicted": 6,
+                "f1": 0.6666666666666666
+              }
+            },
+            "prior": null,
+            "leading_groups": [
+              "P n a 21",
+              "P n m a"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "coordination": true
+          },
+          "total_seconds": 0.4591789790429175
+        },
+        "y2o3": {
+          "expanded_sites": 80,
+          "max_ASE_Gemmi_distance_A": 1.765885159414854e-15,
+          "reconstructed_profile_relative_l2": 2.1576799837373797e-12,
+          "reconstructed_Rwp_percent": 3.9223715127035543,
+          "absolute_Rwp_difference_pp": 1.7674750552032492e-13,
+          "reference": {
+            "source": {
+              "path": "examples/validation/cod/1513300.cif",
+              "identifier": "COD 1513300",
+              "doi": "10.1107/S0909049505039208",
+              "temperature_K": 295.0,
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 80,
+            "rms_A": 0.004897834820483136,
+            "max_A": 0.00619777228388648,
+            "element_rms_A": {
+              "O": 0.006197772283884575,
+              "Y": 0.0015340772136730753
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 36,
+            "classes": 17,
+            "hypotheses": 525,
+            "failed_classes": 0,
+            "observed": 27,
+            "held_out": 0,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "I a -3",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 4.912151432368513e-05,
+              "representative": "I a -3",
+              "groups": [
+                "I a -3"
+              ],
+              "cell": [
+                10.6035258876738,
+                10.6035258876738,
+                10.6035258876738,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": null
+            },
+            "prior": null,
+            "leading_groups": [
+              "I a -3"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true
+          },
+          "total_seconds": 0.48752775485627353
+        },
+        "rutile": {
+          "expanded_sites": 6,
+          "max_ASE_Gemmi_distance_A": 0.0,
+          "reconstructed_profile_relative_l2": 2.9962299154978096e-13,
+          "reconstructed_Rwp_percent": 13.71808882807989,
+          "absolute_Rwp_difference_pp": 3.161915174132446e-13,
+          "original_check": {
+            "axes": [
+              0,
+              1,
+              2
+            ],
+            "sign": [
+              -1.0,
+              1.0,
+              -1.0
+            ],
+            "shift": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "sites": 6,
+            "rms_A": 0.0029959608101640537,
+            "element_rms_A": {
+              "O": 0.0036692876371386147,
+              "Ti": 0.0
+            },
+            "max_A": 0.003669287637139156,
+            "selection": "full cell, reference metric"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/rutile.cif",
+              "identifier": "rutile.cif",
+              "orbit_check_max_A": 0.0
+            },
+            "sites": 6,
+            "rms_A": 0.0029953410651361433,
+            "max_A": 0.003668528607594111,
+            "element_rms_A": {
+              "O": 0.003668528607594111,
+              "Ti": 0.0
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 68,
+            "classes": 31,
+            "hypotheses": 123711,
+            "failed_classes": 0,
+            "observed": 15,
+            "held_out": 0,
+            "metric_rank_f1": 3,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 5,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 42/m n m",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0008908356496968828,
+              "representative": "P 42 n m",
+              "groups": [
+                "P 42 n m",
+                "P -4 n 2",
+                "P 42/m n m"
+              ],
+              "cell": [
+                4.590977960182926,
+                4.590977960182926,
+                2.9566873014029786,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {},
+              "held_out": null
+            },
+            "prior": null,
+            "leading_groups": [
+              "P -4 n 2",
+              "P 42 n m",
+              "P 42/m n m"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "coordination": true
+          },
+          "total_seconds": 0.21502021700143814
+        },
+        "rod": {
+          "expanded_sites": 152,
+          "max_ASE_Gemmi_distance_A": 2.749602884984537e-15,
+          "reconstructed_profile_relative_l2": 8.266874629538189e-14,
+          "reconstructed_Rwp_percent": 5.428865477668701,
+          "absolute_Rwp_difference_pp": 2.3359092438113294e-13,
+          "original_check": {
+            "rms_A": 0.09338657582361404,
+            "max_A": 0.1668844771909737,
+            "operation": "x,y,z",
+            "sign": -1,
+            "origin": [
+              0.5,
+              0.5,
+              1.225209895311347
+            ],
+            "sites": 21,
+            "assignments": [
+              {
+                "label": "C1",
+                "reference": "C3",
+                "distance_A": 0.09030396439250811
+              },
+              {
+                "label": "N2",
+                "reference": "N1",
+                "distance_A": 0.054310578089080276
+              },
+              {
+                "label": "C3",
+                "reference": "C4",
+                "distance_A": 0.09522317693254945
+              },
+              {
+                "label": "C4",
+                "reference": "C14",
+                "distance_A": 0.09235200667630666
+              },
+              {
+                "label": "C5",
+                "reference": "C13",
+                "distance_A": 0.11461535805284476
+              },
+              {
+                "label": "C6",
+                "reference": "C12",
+                "distance_A": 0.12353531853428576
+              },
+              {
+                "label": "C7",
+                "reference": "C11",
+                "distance_A": 0.09338423413382911
+              },
+              {
+                "label": "C8",
+                "reference": "C1",
+                "distance_A": 0.14782620019948176
+              },
+              {
+                "label": "C9",
+                "reference": "C2",
+                "distance_A": 0.08366191161901732
+              },
+              {
+                "label": "C10",
+                "reference": "C21",
+                "distance_A": 0.06391601902248008
+              },
+              {
+                "label": "C11",
+                "reference": "C22",
+                "distance_A": 0.012339105244090435
+              },
+              {
+                "label": "C12",
+                "reference": "C23",
+                "distance_A": 0.023552530008976714
+              },
+              {
+                "label": "C13",
+                "reference": "C24",
+                "distance_A": 0.08785122473824597
+              },
+              {
+                "label": "C14",
+                "reference": "C5",
+                "distance_A": 0.0955958918768685
+              },
+              {
+                "label": "O15",
+                "reference": "O2",
+                "distance_A": 0.11283328179539848
+              },
+              {
+                "label": "O16",
+                "reference": "O1",
+                "distance_A": 0.06124956300603297
+              },
+              {
+                "label": "C17",
+                "reference": "C6",
+                "distance_A": 0.1668844771909737
+              },
+              {
+                "label": "C18",
+                "reference": "C25",
+                "distance_A": 0.043949331575807965
+              },
+              {
+                "label": "C19",
+                "reference": "C26",
+                "distance_A": 0.028658957851673897
+              },
+              {
+                "label": "C20",
+                "reference": "C16",
+                "distance_A": 0.08104256298251611
+              },
+              {
+                "label": "C21",
+                "reference": "C15",
+                "distance_A": 0.11475378835979907
+              }
+            ],
+            "selection": "non-H asymmetric unit"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/validation/rod.csv",
+              "identifier": "validation/rod.csv"
+            },
+            "sites": 84,
+            "rms_A": 0.0933865758236143,
+            "max_A": 0.16688447719097615,
+            "element_rms_A": {
+              "C": 0.0953675946837444,
+              "N": 0.05431057808908205,
+              "O": 0.0907823177968856
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 59,
+            "classes": 44,
+            "hypotheses": 240525600,
+            "failed_classes": 0,
+            "observed": 18,
+            "held_out": 2,
+            "metric_rank_f1": 6,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 20,
+            "group_rank_recall": 8,
+            "group_rank_selected": 1,
+            "expected_group": "P n a 21",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0006684644699598765,
+              "representative": "P n a 21",
+              "groups": [
+                "P n a 21"
+              ],
+              "cell": [
+                6.1269851876490815,
+                7.468699939251824,
+                33.00656738436194,
+                90.0,
+                90.0,
+                90.0
+              ],
+              "predicted_densities": {
+                "P n a 21": 1.2283984390986546
+              },
+              "held_out": {
+                "observed": 2,
+                "matched": 2,
+                "predicted": 8,
+                "f1": 0.4
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 18,
+                "N": 1,
+                "H": 17,
+                "O": 2
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P n a 21"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "reference_rms": true
+          },
+          "total_seconds": 1.328915606951341
+        },
+        "cimetidine": {
+          "expanded_sites": 132,
+          "max_ASE_Gemmi_distance_A": 4.323599222266481e-15,
+          "reconstructed_profile_relative_l2": 8.080045253616944e-13,
+          "reconstructed_Rwp_percent": 8.125862022234623,
+          "absolute_Rwp_difference_pp": 1.9060308886764687e-12,
+          "original_check": {
+            "rms_A": 0.0909838781339476,
+            "max_A": 0.1776802840394196,
+            "operation": "-x,-y,-z",
+            "sign": 1,
+            "origin": [
+              0.0,
+              0.5,
+              0.5
+            ],
+            "sites": 17,
+            "assignments": [
+              {
+                "label": "C1",
+                "reference": "wC08",
+                "distance_A": 0.1776802840394196
+              },
+              {
+                "label": "C2",
+                "reference": "wC01",
+                "distance_A": 0.10067867297001742
+              },
+              {
+                "label": "N3",
+                "reference": "wN2",
+                "distance_A": 0.026665601984463258
+              },
+              {
+                "label": "C4",
+                "reference": "wC10",
+                "distance_A": 0.08647466139390302
+              },
+              {
+                "label": "N5",
+                "reference": "wN4",
+                "distance_A": 0.03876841224734051
+              },
+              {
+                "label": "C6",
+                "reference": "wC06",
+                "distance_A": 0.03823405163893917
+              },
+              {
+                "label": "C7",
+                "reference": "wC05",
+                "distance_A": 0.0356691421733568
+              },
+              {
+                "label": "S8",
+                "reference": "wS1",
+                "distance_A": 0.029542072077076056
+              },
+              {
+                "label": "C9",
+                "reference": "wC03",
+                "distance_A": 0.053201072655960246
+              },
+              {
+                "label": "C10",
+                "reference": "wC07",
+                "distance_A": 0.1564195043532898
+              },
+              {
+                "label": "N11",
+                "reference": "wN3",
+                "distance_A": 0.032248758158035566
+              },
+              {
+                "label": "C12",
+                "reference": "wC04",
+                "distance_A": 0.1460085679472548
+              },
+              {
+                "label": "N13",
+                "reference": "wN5",
+                "distance_A": 0.05377863189298316
+              },
+              {
+                "label": "C14",
+                "reference": "wC02",
+                "distance_A": 0.06628522346161216
+              },
+              {
+                "label": "N15",
+                "reference": "wN6",
+                "distance_A": 0.10378883908027677
+              },
+              {
+                "label": "N16",
+                "reference": "wN1",
+                "distance_A": 0.09031564826004504
+              },
+              {
+                "label": "C17",
+                "reference": "wC09",
+                "distance_A": 0.09925249568574085
+              }
+            ],
+            "selection": "non-H asymmetric unit"
+          },
+          "reference": {
+            "source": {
+              "path": "examples/validation/cimetidine.csv",
+              "identifier": "validation/cimetidine.csv"
+            },
+            "sites": 68,
+            "rms_A": 0.09098387813394769,
+            "max_A": 0.1776802840394199,
+            "element_rms_A": {
+              "C": 0.10713504661674476,
+              "N": 0.06464674161246627,
+              "S": 0.029542072077076015
+            },
+            "determinant": 1,
+            "selection": "full non-H cell, solved metric",
+            "secondary": []
+          },
+          "rank": {
+            "groups_searched": 13,
+            "classes": 6,
+            "hypotheses": 27423410,
+            "failed_classes": 0,
+            "observed": 28,
+            "held_out": 36,
+            "metric_rank_f1": 1,
+            "metric_rank_recall": 1,
+            "metric_rank_selected": 1,
+            "group_rank_f1": 1,
+            "group_rank_recall": 1,
+            "group_rank_selected": 1,
+            "expected_group": "P 1 21/a 1",
+            "matching": {
+              "rank": 1,
+              "relative_metric_error": 0.0006016892443741686,
+              "representative": "P 1 21/c 1",
+              "groups": [
+                "P 1 21/c 1"
+              ],
+              "cell": [
+                6.823519291264492,
+                18.81566615237652,
+                10.392189796343974,
+                90.0,
+                106.4344609561505,
+                90.0
+              ],
+              "predicted_densities": {
+                "P 1 21/c 1": 1.3097095065499358
+              },
+              "held_out": {
+                "observed": 36,
+                "matched": 36,
+                "predicted": 75,
+                "f1": 0.6486486486486487
+              }
+            },
+            "prior": {
+              "formula": {
+                "C": 10,
+                "H": 16,
+                "N": 6,
+                "S": 1
+              },
+              "density_g_cm3": [
+                1.0,
+                1.9
+              ],
+              "zprime": 1
+            },
+            "leading_groups": [
+              "P 1 21/c 1"
+            ]
+          },
+          "checks": {
+            "fit": true,
+            "pawley": true,
+            "indexing": true,
+            "composition": true,
+            "saved_profile": true,
+            "restraints": true,
+            "heavy_contacts": true,
+            "reference_rms": true
+          },
+          "total_seconds": 2.666171984979883
+        }
+      },
+      "series": {
+        "forward_models": 22,
+        "reverse_models": 20,
+        "max_reverse_Rw_delta_pp": 3.0427689878820274e-07,
+        "cdse_long_window_diameter_nm": [
+          3.02986588553055,
+          3.032034362675877
+        ],
+        "joint_ni_Rw_percent": 6.094613950206082,
+        "RMC": {
+          "sf6": 0.15770440965420623,
+          "srtio3": 0.007919630209112532,
+          "gapo4": 0.0005290316765206228
+        }
+      },
+      "pdffit2": {
+        "max_forward_L2": 1.0907683142964064e-13,
+        "scan_max_Rw_difference_pp": 1.9895196601282805e-13,
+        "scan_speedup": 1042.7109881459346
+      },
+      "saxs": {
+        "power": {
+          "median_nm": 12.214197436444858,
+          "rwp_percent": 33.461410844654935,
+          "held_out_percent": 36.35019232921513,
+          "held_out_points": 280
+        },
+        "interaction": {
+          "median_nm": 13.863186083592666,
+          "rwp_percent": 7.162119632601457,
+          "held_out_percent": 8.41647086684847,
+          "held_out_points": 280
+        }
+      },
+      "windows": {
+        "ni": {
+          "direct_transform_L2": 1.0796645215083967e-14,
+          "matched_Rw_percent": 4.737019132146494,
+          "mismatch_Rw_percent": 5.016409049566842,
+          "sites": 1
+        },
+        "si-ni": {
+          "direct_transform_L2": 1.633580340452812e-14,
+          "matched_Rw_percent": 7.51007757039296,
+          "mismatch_Rw_percent": 7.577378191579872,
+          "sites": 2
+        },
+        "ceo2": {
+          "direct_transform_L2": 1.2889593026275835e-14,
+          "matched_Rw_percent": 9.277392188438188,
+          "mismatch_Rw_percent": 9.594980873348863,
+          "sites": 2
+        },
+        "pt": {
+          "direct_transform_L2": 2.473431380105188e-14,
+          "matched_Rw_percent": 6.413498595531794,
+          "mismatch_Rw_percent": 6.378446550562988,
+          "sites": 1
+        },
+        "sapphire": {
+          "direct_transform_L2": 6.1318705240792935e-15,
+          "matched_Rw_percent": 4.6928908824205395,
+          "mismatch_Rw_percent": 8.527982586497176,
+          "sites": 2
+        },
+        "batio3": {
+          "direct_transform_L2": 1.1599164066757788e-14,
+          "matched_Rw_percent": 8.066493493655463,
+          "mismatch_Rw_percent": 8.369492418582864,
+          "sites": 4
+        }
+      },
+      "G_reference_L2": {
+        "au-dna": 3.3193016386573373e-06,
+        "batio3": 1.4283060049671174e-06,
+        "ceo2": 1.3125318224771984e-06,
+        "menthol": 1.0331855343412835e-06,
+        "ni": 1.3004194440754085e-06,
+        "pt": 1.2366833757881588e-06,
+        "sapphire": 6.424896652185606e-05,
+        "si-ni": 1.3126436159391515e-06
+      },
+      "holdouts": {
+        "batio3": {
+          "cubic": {
+            "full_Rw_percent": 13.334099343620778,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 11.959120006693476,
+            "train_bounds": [],
+            "test_Rw_percent": 25.104012614864974
+          },
+          "tetragonal": {
+            "full_Rw_percent": 8.72365539377371,
+            "full_bounds": [
+              "measured.BaTiO3.O2.Uiso",
+              "measured.BaTiO3.pdf.delta2"
+            ],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 8.695269800371944,
+            "train_bounds": [
+              "measured.BaTiO3.O1.z",
+              "measured.BaTiO3.O1.Uiso"
+            ],
+            "test_Rw_percent": 17.478231943756334
+          }
+        },
+        "si-ni": {
+          "si": {
+            "full_Rw_percent": 46.52485574088476,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 48.27226792648494,
+            "train_bounds": [
+              "@qbroad"
+            ],
+            "test_Rw_percent": 51.139180712129914
+          },
+          "si-ni": {
+            "full_Rw_percent": 9.915057135642224,
+            "full_bounds": [],
+            "train_range_A": [
+              1.55,
+              15
+            ],
+            "test_range_A": [
+              15.5,
+              25
+            ],
+            "train_Rw_percent": 9.143098105075117,
+            "train_bounds": [],
+            "test_Rw_percent": 15.919194789091156
+          }
+        }
+      },
+      "cpd_joint_Rwp_percent": 5.58452668062041,
+      "molecular_fits": 10,
+      "TOF_unique_points": 36654,
+      "TOF_domain_nm": {
+        "size": 27.044016298869018,
+        "size_strain": 28.67241627648098
+      },
+      "Debye_vs_direct_L2": 5.332645690496207e-16
+    }
+  },
+  "tests": {
+    "macos": 78,
+    "workstation": 138
+  },
+  "totals": {
+    "structures": 30,
+    "unique_powder_materials": 9,
+    "powder_measurements_per_variant": 10,
+    "coordinate_main_count": 30,
+    "coordinate_main_min_RMSD_A": 0.0029953410651361433,
+    "coordinate_main_max_RMSD_A": 0.0933865758820454,
+    "coordinate_secondary_count": 9,
+    "coordinate_secondary_max_RMSD_A": 0.8812407651452859,
+    "sugar_fixed_coordinate_curves": 21,
+    "bragg_pdf_fits": 120,
+    "bragg_pdf_max_reload_L2": 1.7523399619882348e-13,
+    "profile_tables": 678,
+    "expanded_cifs": 492,
+    "max_ASE_Gemmi_distance_A": 7.340187752491027e-15,
+    "max_structure_reload_L2": 8.835900921654655e-12,
+    "native_max_L2": 4.13294374080982e-07,
+    "native_max_delta_pp": 5.707438258895081e-06,
+    "cuda_vs_workstation_cpu_max_L2": 1.686968841543888e-07,
+    "cuda_vs_workstation_cpu_max_delta_pp": 3.0618543469529413e-06
+  }
+}
