@@ -1,5 +1,7 @@
 # PowderCore 0.1.0
 
+[BSD-3-Clause 开源许可](LICENSE) · [第三方声明](THIRD_PARTY.md) · [数据来源](examples/SOURCES.md)
+
 从粉末峰位搜索晶胞并求解结构，从一维总散射强度得到原子对分布函数 G(r)，再用晶体模型、分子内距离或多相模型拟合。CPU 和 CUDA 共用 JSON 输入、物理单位和输出格式。
 
 **[下载 v0.1.0](https://github.com/owenxyzhang-seseTJ/PowderCore/releases/tag/v0.1.0)** · 查看全部结果时，下载并解压 [完整实验包](https://github.com/owenxyzhang-seseTJ/PowderCore/releases/download/v0.1.0/PowderCore-0.1.0-lab.zip)，在浏览器中打开 `results/report.html`。包内含电子密度与差值密度数组、实测数据、源码及两个平台的 wheel。用 Git 克隆后可直接从源码编译，或将发布页中匹配平台的 wheel 下载到 `wheels/` 目录。
@@ -100,3 +102,11 @@ python -m powdercore report work/transform -o work/transform.html
 同时有角度谱与 G(r) 时，用 `bragg-pdf`。顶层 `variables` 写两侧共享的结构参数，`bragg.variables` 和 `gr.variables` 写各自独立的仪器或结构参数。`gr.range` 定义计算网格，`gr.fit_range` 选取参与精修的 r 段，`gr.holdout` 可另指定待预测段。两类实验各自归一化后按 `weight` 合并。示例将中子 PDF 拟合到 12 Å，以同一振幅预测 12.5–19.5 Å，见[按窗口和权重比较](results/coupled.csv)。
 
 结构求解配置写明了空间群、片段或位点与配位先验。九个公开样品用于检验这些条件下的解结构能力。查看独立坐标偏差、不同模型留出预测和原程序回算，见[实测核验](docs/validation.md)。
+
+## 4　开源与引用
+
+PowderCore 自研代码采用 [BSD-3-Clause](LICENSE) 许可证。使用示例数据和参考结构时，请按[样品清单](examples/SOURCES.md)引用数据提供者与原始论文。第三方代码及运行库的许可见[第三方声明](THIRD_PARTY.md)。
+
+随示例提供的 GSAS-II 教程与测试数据采用[原项目声明](examples/GSAS-II-LICENSE.txt)，其中要求保留以下致谢。
+
+> This product includes software produced by UChicago Argonne, LLC under Contract No. DE-AC02-06CH11357 with the Department of Energy.
