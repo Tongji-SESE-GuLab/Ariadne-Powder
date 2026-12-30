@@ -13,9 +13,9 @@ dependencies = ["numpy>=1.26,<3", "scipy>=1.13,<2", "gemmi>=0.7.3,<0.8", "thread
 readme = "README.md"
 
 [project.urls]
-Repository = "https://github.com/owenxyzhang-seseTJ/PowderCore"
-Documentation = "https://github.com/owenxyzhang-seseTJ/PowderCore/blob/main/docs/reproduce.md"
-Issues = "https://github.com/owenxyzhang-seseTJ/PowderCore/issues"
+Repository = "https://github.com/Tongji-SESE-GuLab/Ariadne-powder"
+Documentation = "https://github.com/Tongji-SESE-GuLab/Ariadne-powder/blob/main/docs/reproduce.md"
+Issues = "https://github.com/Tongji-SESE-GuLab/Ariadne-powder/issues"
 
 [project.optional-dependencies]
 test = ["pytest>=8", "threadpoolctl>=3"]

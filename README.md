@@ -1,10 +1,10 @@
-# PowderCore 0.1.0
+# Ariadne powder
 
 [BSD-3-Clause 开源许可](LICENSE) · [第三方声明](THIRD_PARTY.md) · [数据来源](examples/SOURCES.md)
 
-从粉末峰位搜索晶胞并求解结构，从一维总散射强度得到原子对分布函数 G(r)，再用晶体模型、分子内距离或多相模型拟合。CPU 和 CUDA 共用 JSON 输入、物理单位和输出格式。
+Ariadne powder 采用 PowderCore 计算引擎。从粉末峰位搜索晶胞并求解结构，从一维总散射强度得到原子对分布函数 G(r)，再用晶体模型、分子内距离或多相模型拟合。CPU 和 CUDA 共用 JSON 输入、物理单位和输出格式。
 
-**[下载 v0.1.0](https://github.com/owenxyzhang-seseTJ/PowderCore/releases/tag/v0.1.0)** · 查看全部结果时，下载并解压 [完整实验包](https://github.com/owenxyzhang-seseTJ/PowderCore/releases/download/v0.1.0/PowderCore-0.1.0-lab.zip)，在浏览器中打开 `results/report.html`。包内含电子密度与差值密度数组、实测数据、源码及两个平台的 wheel。用 Git 克隆后可直接从源码编译，或将发布页中匹配平台的 wheel 下载到 `wheels/` 目录。
+**[下载 v0.1.0](https://github.com/Tongji-SESE-GuLab/Ariadne-powder/releases/tag/v0.1.0)** · 查看全部结果时，下载并解压 [完整实验包](https://github.com/Tongji-SESE-GuLab/Ariadne-powder/releases/download/v0.1.0/PowderCore-0.1.0-lab.zip)，在浏览器中打开 `results/report.html`。包内含电子密度与差值密度数组、实测数据、源码及两个平台的 wheel。用 Git 克隆后可直接从源码编译，或将发布页中匹配平台的 wheel 下载到 `wheels/` 目录。
 
 [离线实测报告](results/report.html)包含 135 个视图，可拖选谱段、旋转分子和查看配位。点击“坐标对照”可切换原子模型并检查差值谱。要打开对应 CIF、参数文件和全精度谱线，请保留整个结果目录。
 
@@ -14,7 +14,7 @@
 
 ## 1　安装
 
-在源码或完整实验包的根目录操作。Python 3.10 及以上。建议使用独立虚拟环境。
+Python 包名和命令行名称均为 `powdercore`。使用 Python 3.10 及以上版本，在源码或完整实验包的根目录创建独立虚拟环境。
 
 ```bash
 python3 -m venv .venv
