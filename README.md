@@ -1,12 +1,12 @@
-# Ariadne powder
+# Ariadne Powder
 
 **English** · [简体中文](README.zh-CN.md)
 
 [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY.md) · [Data sources](examples/SOURCES.md)
 
-Ariadne powder uses the PowderCore engine to index powder patterns, solve crystal structures and refine them against measured diffraction data. It also converts one-dimensional total scattering intensities into the atomic pair distribution function G(r). You can fit G(r) with a crystal structure, a set of intramolecular distances or a mixture of phases. The CPU and CUDA backends use the same JSON inputs, physical units and output formats.
+Ariadne Powder uses the PowderCore engine to index powder patterns, solve crystal structures and refine them against measured diffraction data. It also converts one-dimensional total scattering intensities into the atomic pair distribution function G(r). You can fit G(r) with a crystal structure, a set of intramolecular distances or a mixture of phases. The CPU and CUDA backends use the same JSON inputs, physical units and output formats.
 
-**[Download v0.1.1](https://github.com/Tongji-SESE-GuLab/Ariadne-powder/releases/tag/v0.1.1)** · To explore the results, extract the [full experimental bundle](https://github.com/Tongji-SESE-GuLab/Ariadne-powder/releases/download/v0.1.1/Ariadne-powder-0.1.1-lab.zip) and open `results/report.html` in your browser. The bundle includes measured data, electron-density and difference-density maps, source code and wheels for both platforms. After cloning the repository, you can build from source or download the wheel for your platform into `wheels/`.
+**[Download v0.1.1](https://github.com/Tongji-SESE-GuLab/Ariadne-Powder/releases/tag/v0.1.1)** · To explore the results, extract the [full experimental bundle](https://github.com/Tongji-SESE-GuLab/Ariadne-Powder/releases/download/v0.1.1/Ariadne-powder-0.1.1-lab.zip) and open `results/report.html` in your browser. The bundle includes measured data, electron-density and difference-density maps, source code and wheels for both platforms. After cloning the repository, you can build from source or download the wheel for your platform into `wheels/`.
 
 The [offline report](results/report.html) has 135 interactive views. Drag across a pattern to zoom in, rotate molecules to inspect coordination, or use the coordinate comparison control to switch models and inspect difference curves. Keep the `results/` directory intact so that links to CIFs, parameter files and full-resolution profiles work.
 
@@ -124,7 +124,7 @@ Each configuration records its space group, molecular fragments or site assignme
 
 ## 4. License and attribution
 
-The original Ariadne powder and PowderCore code is available under the [MIT License](LICENSE). When using experimental data or reference structures, cite the providers and original publications in the [sample inventory](examples/SOURCES.md). See the [third-party notices](THIRD_PARTY.md) for the terms covering bundled code and runtimes.
+The original Ariadne Powder and PowderCore code is available under the [MIT License](LICENSE). When using experimental data or reference structures, cite the providers and original publications in the [sample inventory](examples/SOURCES.md). See the [third-party notices](THIRD_PARTY.md) for the terms covering bundled code and runtimes.
 
 The GSAS-II tutorial and test data come with the [original project license](examples/GSAS-II-LICENSE.txt), which requires the following acknowledgment.
 

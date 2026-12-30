@@ -1,4 +1,4 @@
-# Ariadne powder 实测核验
+# Ariadne Powder 实测核验
 
 [离线报告](../results/report.html) · [审计 JSON](../results/audit.json) · [谱线明细](../results/profiles.csv) · [跨后端明细](../results/cross_backend.csv) · [原始数据说明](../examples/SOURCES.md)
 

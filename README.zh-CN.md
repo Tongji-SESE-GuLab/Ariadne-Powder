@@ -1,12 +1,12 @@
-# Ariadne powder
+# Ariadne Powder
 
 [English](README.md) · **简体中文**
 
 [MIT 开源许可](LICENSE) · [第三方声明](THIRD_PARTY.md) · [数据来源](examples/SOURCES.md)
 
-Ariadne powder 使用 PowderCore 引擎从粉末峰位搜索晶胞、求解晶体结构，也能从一维总散射强度得到原子对分布函数 G(r)，再用晶体模型、分子内距离或多相模型拟合。CPU 和 CUDA 共用 JSON 输入、物理单位和输出格式。
+Ariadne Powder 使用 PowderCore 引擎从粉末峰位搜索晶胞、求解晶体结构，也能从一维总散射强度得到原子对分布函数 G(r)，再用晶体模型、分子内距离或多相模型拟合。CPU 和 CUDA 共用 JSON 输入、物理单位和输出格式。
 
-**[下载 v0.1.1](https://github.com/Tongji-SESE-GuLab/Ariadne-powder/releases/tag/v0.1.1)** · 查看全部结果时，下载并解压 [完整实验包](https://github.com/Tongji-SESE-GuLab/Ariadne-powder/releases/download/v0.1.1/Ariadne-powder-0.1.1-lab.zip)，在浏览器中打开 `results/report.html`。包内含电子密度与差值密度数组、实测数据、源码及两个平台的 wheel。用 Git 克隆后可直接从源码编译，或将发布页中匹配平台的 wheel 下载到 `wheels/` 目录。
+**[下载 v0.1.1](https://github.com/Tongji-SESE-GuLab/Ariadne-Powder/releases/tag/v0.1.1)** · 查看全部结果时，下载并解压 [完整实验包](https://github.com/Tongji-SESE-GuLab/Ariadne-Powder/releases/download/v0.1.1/Ariadne-powder-0.1.1-lab.zip)，在浏览器中打开 `results/report.html`。包内含电子密度与差值密度数组、实测数据、源码及两个平台的 wheel。用 Git 克隆后可直接从源码编译，或将发布页中匹配平台的 wheel 下载到 `wheels/` 目录。
 
 [离线实测报告](results/report.html)包含 135 个视图，可拖选谱段、旋转分子和查看配位。点击“坐标对照”可切换原子模型并检查差值谱。要打开对应 CIF、参数文件和全精度谱线，请保留整个结果目录。
 
@@ -115,7 +115,7 @@ python -m powdercore report work/transform -o work/transform.html
 
 ## 4　开源与引用
 
-Ariadne powder 和 PowderCore 引擎的自研代码采用 [MIT](LICENSE) 许可证。使用示例数据和参考结构时，请按[样品清单](examples/SOURCES.md)引用数据提供者与原始论文。第三方代码及运行库的许可见[第三方声明](THIRD_PARTY.md)。
+Ariadne Powder 和 PowderCore 引擎的自研代码采用 [MIT](LICENSE) 许可证。使用示例数据和参考结构时，请按[样品清单](examples/SOURCES.md)引用数据提供者与原始论文。第三方代码及运行库的许可见[第三方声明](THIRD_PARTY.md)。
 
 随示例提供的 GSAS-II 教程与测试数据采用[原项目声明](examples/GSAS-II-LICENSE.txt)，其中要求保留以下致谢。
 
