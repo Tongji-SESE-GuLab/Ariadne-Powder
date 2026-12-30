@@ -1,4 +1,4 @@
-include LICENSE THIRD_PARTY.md README.md MANIFEST.in pyproject.toml setup.py
+include LICENSE THIRD_PARTY.md README.md README.zh-CN.md MANIFEST.in pyproject.toml setup.py
 recursive-include native *.h *.cpp
 recursive-include src/powdercore *.cu *.cuh *.h *.js *.css *.html *.txt
 recursive-include tests *.py *.json
