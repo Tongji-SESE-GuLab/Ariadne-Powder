@@ -1,7 +1,7 @@
 # Third-party notices
 
-PowderCore contributors release the original Python, C++ and CUDA code, tests,
-benchmark scripts and report interface under the [BSD 3-Clause License](LICENSE).
+Ariadne powder uses the PowderCore engine. Its contributors release the original Python, C++ and CUDA code, tests,
+benchmark scripts and report interface under the [MIT License](LICENSE).
 The following components and scientific records retain their original notices.
 
 ## Numerical code and packaged runtimes

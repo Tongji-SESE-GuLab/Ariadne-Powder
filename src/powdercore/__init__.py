@@ -16,7 +16,7 @@ from .joint import JointPDF, PDFDataset, PDFPhase
 from .bragg_pdf import BraggPDF
 from .scattering import debye, normalized_sq, pdf_transform
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "Bond",

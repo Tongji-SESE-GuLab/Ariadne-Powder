@@ -4,9 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "powdercore"
-version = "0.1.0"
-description = "Symmetry-aware powder diffraction, small-angle and total scattering analysis"
-license = "BSD-3-Clause"
+version = "0.1.1"
+description = "Ariadne powder for powder structure solution, diffraction and total scattering analysis on CPU and CUDA"
+license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY.md", "examples/GSAS-II-LICENSE.txt"]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "scipy>=1.13,<2", "gemmi>=0.7.3,<0.8", "threadpoolctl>=3", "periodictable>=2.0,<3"]

@@ -1,8 +1,8 @@
-# PowderCore 0.1.0 实测核验
+# Ariadne powder 实测核验
 
 [离线报告](../results/report.html) · [审计 JSON](../results/audit.json) · [谱线明细](../results/profiles.csv) · [跨后端明细](../results/cross_backend.csv) · [原始数据说明](../examples/SOURCES.md)
 
-九种材料、十条实测粉末谱在 Mac CPU、工作站 CPU 和 CUDA 上各完成一次结构求解。30 份终解均在求解结束后用外部坐标比对。两条蔗糖谱和一条乳糖谱各有第二套参考。总散射部分用八份 PDFgetX 参考核对约化，用 PDFfit2 核对六组相同参数正演和三组完整精修。下文材料数据取 Mac CPU，程序间比较取同一台机器，所有误差表保留原精度。
+本页保留 PowderCore 0.1.0 的原始实测记录。九种材料、十条实测粉末谱在 Mac CPU、工作站 CPU 和 CUDA 上各完成一次结构求解。30 份终解均在求解结束后用外部坐标比对。两条蔗糖谱和一条乳糖谱各有第二套参考。总散射部分用八份 PDFgetX 参考核对约化，用 PDFfit2 核对六组相同参数正演和三组完整精修。下文材料数据取 Mac CPU，程序间比较取同一台机器，所有误差表保留原精度。
 
 ## 1　粉末解结构
 
